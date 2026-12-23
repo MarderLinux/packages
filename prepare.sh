@@ -20,10 +20,13 @@ read -r _ _ channel arch _ < "$from/index"
 mkdir "$to"
 online=$(mktemp)
 trap 'rm -f "$online"' EXIT
-curl -fsSL --retry 3 -o "$online" "$address/$channel-$arch/index" 2>/dev/null || {
-	: > "$online"
-	echo "Nothing is online in $channel-$arch yet."
-}
+code=$(curl -sSL --retry 3 -o "$online" -w '%{http_code}' "$address/$channel-$arch/index") || code="error $?"
+case $code in
+	# 37: a file:// address without a file
+	404|"error 37") : > "$online"; echo "Nothing is online in $channel-$arch yet." ;;
+	200|000) ;;
+	*) die "cannot find out what is online ($code)" ;;
+esac
 
 tab=$(printf '\t')
 count=0

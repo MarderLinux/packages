@@ -32,6 +32,21 @@ server=https://github.com/MothLinuxServer/packages/releases/download/{channel}-{
 
 The public keys are in [keys](keys). The private key is not on GitHub.
 
+## For maintainers
+
+`prepare.sh` collects what is not online yet from a [signed repository](https://github.com/MothLinuxServer/MothLinuxServer/blob/main/docs/repositories.md). The result is pushed to the branch `incoming`:
+
+```sh
+./prepare.sh rolling delivery
+cd delivery
+git init -b incoming
+git add -A
+git commit -m "New packages"
+git push https://github.com/MothLinuxServer/packages incoming
+```
+
+The workflow checks everything, uploads the packages and puts the new index online last. Then it removes the branch.
+
 ## Licenses and sources
 
 Every package keeps the license of its software, see `/usr/share/licenses` on an installed system. The recipe of a package names the address and the checksum of its source. The exact source archives are in the release `sources`.

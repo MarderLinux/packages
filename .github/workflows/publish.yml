@@ -1,0 +1,64 @@
+name: Publish
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # The script and the keys always come from main, never from the new files
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: tools
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: new
+      - name: Check signature and checksums
+        id: check
+        run: |
+          rm -rf new/.git
+          read -r _ _ channel arch _ < new/index
+          case $channel-$arch in rolling-x86_64|stable-x86_64) ;; *) echo "unknown target" >&2; exit 1 ;; esac
+          tag=$channel-$arch
+          gh release view "$tag" >/dev/null 2>&1 ||
+            gh release create "$tag" --target main --title "$tag" --notes "Packages for emperor. Do not download them by hand, see the README."
+          gh release view "$tag" --json assets --jq '.assets[] | select(.digest != null) | .name + " " + (.digest | sub("sha256:"; ""))' > new/.published
+          mkdir old
+          gh release download "$tag" --pattern index --dir old || : > old/index
+          [ "$(sh tools/receive.sh new tools/keys)" = "$tag" ]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Upload the packages first and the index last
+        env:
+          TAG: ${{ steps.check.outputs.tag }}
+        run: |
+          cd new
+          find . -maxdepth 1 -name '*.moth.tar.zst' -printf '%f\n' | sort > ../upload
+          while read -r file; do
+            grep -q "^$file " .published || gh release upload "$TAG" "$file"
+          done < ../upload
+          gh release upload "$TAG" index.sig index --clobber
+      - name: Remove packages that neither this nor the last index names
+        env:
+          TAG: ${{ steps.check.outputs.tag }}
+        run: |
+          names() { tail -n +2 "$1" | awk -F '\t' '{ print $1 "-" $2 "-" $3 ".moth.tar.zst" }'; }
+          { names new/index; names old/index; } | sort -u > keep
+          gh release view "$TAG" --json assets --jq '.assets[].name' | grep '\.moth\.tar\.zst$' | sort > have || true
+          comm -13 keep have | while read -r file; do gh release delete-asset "$TAG" "$file" --yes; done
+      - name: Remove the branch with the new files
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"

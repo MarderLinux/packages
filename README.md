@@ -11,6 +11,8 @@ sudo emperor update
 sudo emperor install nginx
 ```
 
+KDE Plasma is one package that brings everything it needs: `sudo emperor install marder-plasma`
+
 ## Channels
 
 | Release | For |

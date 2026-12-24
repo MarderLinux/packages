@@ -20,11 +20,11 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       # The script and the keys always come from main, never from the new files
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           ref: main
           path: tools
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           ref: ${{ github.sha }}
           path: new

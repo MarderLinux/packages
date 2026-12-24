@@ -1,0 +1,44 @@
+#!/bin/sh
+# Tests sources.sh with small files on this computer: test-sources.sh
+set -u
+here=$(cd "$(dirname "$0")" && pwd)
+t=$(mktemp -d)
+trap 'rm -rf "$t"' EXIT
+cd "$t" || exit 1
+mkdir web store
+passed=0 failed=0
+result() { if [ "$1" = 0 ]; then passed=$((passed + 1)); echo "ok      $2"; else failed=$((failed + 1)); echo "FAILED  $2"; cat out; fi; }
+says() { grep -qF "$1" out; }
+
+# recipe NAME FILE..., version 1.0-1
+recipe() {
+	mkdir -p "recipes/$1"; echo 1.0 > "recipes/$1/version"; echo 1 > "recipes/$1/release"
+	r=recipes/$1; shift
+	for f in "$@"; do
+		mkdir -p "web/${f%/*}"; echo "content of $f" > "web/$f"
+		echo "file://$t/web/$f" >> "$r/sources"
+		sha256sum "web/$f" | cut -d ' ' -f 1 >> "$r/checksums"
+	done
+}
+recipe app a/v1.tar.gz a/fix+more.patch
+recipe lib b/v1.tar.gz
+recipe own
+mkdir recipes/lib-part; echo lib > recipes/lib-part/part-of
+{ echo "emperor-index 1 rolling x86_64 1"; for n in app lib lib-part own; do printf '%s\t1.0-1\tx86_64\n' $n; done; } > index
+run() { sh "$here/sources.sh" recipes index stored cp -t store > out 2>&1; }
+
+: > stored; run; result $? "all sources"
+[ "$(ls store | wc -l)" = 3 ]; result $? "files with the same name stay apart, parts add nothing"
+says "3 new sources, 3 in total"; result $? "counts them"
+[ -z "$(ls store | grep '+')" ]; result $? "no character that GitHub would change"
+ls store > stored; rm store/*; run; result $? "nothing new"
+[ -z "$(ls store)" ]; result $? "fetches nothing again"
+: > stored; echo changed > web/b/v1.tar.gz; ! run; result $? "a changed source is an error"
+says "wrong checksum"; result $? "and named"
+[ "$(ls store | wc -l)" = 2 ]; result $? "the others are stored"
+rm web/b/v1.tar.gz; ! run; result $? "a missing source is an error"
+says "cannot fetch"; result $? "and named"
+echo 2 > recipes/app/release; ! run; result $? "a recipe of another version is an error"
+says "another version"; result $? "and named"
+echo "$passed passed, $failed failed"
+[ "$failed" = 0 ]

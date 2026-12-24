@@ -32,7 +32,7 @@ done
 [ -n "$good" ] || die "the signature of the index does not belong to a known key"
 
 read -r magic format channel arch time _ < index
-[ "$magic $format" = "moth-index 1" ] || die "this is not an index"
+[ "$magic $format" = "emperor-index 1" ] || die "this is not an index"
 case $channel in rolling|stable) ;; *) die "unknown channel $channel" ;; esac
 case $arch in x86_64) ;; *) die "unknown processor type $arch" ;; esac
 case $time in ''|*[!0-9]*) die "the index has no time" ;; esac
@@ -57,7 +57,7 @@ tail -n +2 index > "$work/list"
 : > "$work/upload"
 missing=0
 while IFS=$tab read -r name version type want _; do
-	file=$name-$version-$type.moth.tar.zst
+	file=$name-$version-$type.emperor.tar.zst
 	case $file in *[!A-Za-z0-9._+-]*|.*) die "bad file name: $file" ;; esac
 	echo "$file" >> "$work/names"
 	if [ -f "$file" ]; then

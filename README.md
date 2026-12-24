@@ -1,6 +1,6 @@
-# Packages of MothLinuxServer and Moth OS
+# Packages of MarderLinuxServer and MarderLinuxOS
 
-Ready-made packages for [MothLinuxServer](https://github.com/MothLinuxServer/MothLinuxServer). They are built from the original sources with the [recipes](https://github.com/MothLinuxServer/MothLinuxServer/tree/main/recipes) of the project.
+Ready-made packages for [MarderLinuxServer](https://github.com/MarderLinux/MarderLinuxServer). They are built from the original sources with the [recipes](https://github.com/MarderLinux/MarderLinuxServer/tree/main/recipes) of the project.
 
 > **Status: early development.** Use them for tests, not for data you cannot lose.
 
@@ -21,7 +21,7 @@ sudo emperor install nginx
 `emperor channel` shows and changes the channel. The setting in `/etc/emperor/emperor.conf` is:
 
 ```
-server=https://github.com/MothLinuxServer/packages/releases/download/{channel}-{arch}
+server=https://github.com/MarderLinux/packages/releases/download/{channel}-{arch}
 ```
 
 ## Why you can trust a package
@@ -34,7 +34,7 @@ The public keys are in [keys](keys). The private key is not on GitHub.
 
 ## For maintainers
 
-`prepare.sh` collects what is not online yet from a [signed repository](https://github.com/MothLinuxServer/MothLinuxServer/blob/main/docs/repositories.md). The result is pushed to the branch `incoming`:
+`prepare.sh` collects what is not online yet from a [signed repository](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/repositories.md). The result is pushed to the branch `incoming`:
 
 ```sh
 ./prepare.sh rolling delivery
@@ -42,7 +42,7 @@ cd delivery
 git init -b incoming
 git add -A
 git commit -m "New packages"
-git push https://github.com/MothLinuxServer/packages incoming
+git push https://github.com/MarderLinux/packages incoming
 ```
 
 The workflow checks everything, uploads the packages and puts the new index online last. Then it removes the branch.

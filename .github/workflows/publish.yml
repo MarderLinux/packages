@@ -62,9 +62,9 @@ jobs:
         env:
           TAG: ${{ steps.check.outputs.tag }}
         run: |
-          names() { tail -n +2 "$1" | awk -F '\t' '{ print $1 "-" $2 "-" $3 ".moth.tar.zst" }'; }
+          names() { tail -n +2 "$1" | awk -F '\t' '{ print $1 "-" $2 "-" $3 ".emperor.tar.zst" }'; }
           { names new/index; names online/index; } | sort -u > keep
-          gh release view "$TAG" --json assets --jq '.assets[].name' | grep '\.moth\.tar\.zst$' | sort > have || true
+          gh release view "$TAG" --json assets --jq '.assets[].name' | grep '\.emperor\.tar\.zst$' | sort > have || true
           comm -13 keep have | while read -r file; do gh release delete-asset "$TAG" "$file" --yes; done
       - name: Remove the branch with the new files
         run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"

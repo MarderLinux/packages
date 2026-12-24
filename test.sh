@@ -9,17 +9,17 @@ mkdir keys base
 for k in a b; do openssl genpkey -algorithm ed25519 -out $k.key 2>/dev/null; done
 openssl pkey -in a.key -pubout -out keys/a.pem
 sum() { sha256sum "$1" | cut -d ' ' -f 1; }
-app=app-1.0-1-x86_64.moth.tar.zst
-lib=lib-2.0-1-x86_64.moth.tar.zst
+app=app-1.0-1-x86_64.emperor.tar.zst
+lib=lib-2.0-1-x86_64.emperor.tar.zst
 seq 1 90000 > base/$app
 seq 1 500 > base/$lib
 
 # index DIRECTORY TIME KEY
 index() {
 	{
-		echo "moth-index 1 rolling x86_64 $2"
+		echo "emperor-index 1 rolling x86_64 $2"
 		for n in app-1.0-1 lib-2.0-1; do
-			f=$n-x86_64.moth.tar.zst
+			f=$n-x86_64.emperor.tar.zst
 			printf '%s\t%s\tx86_64\t%s\t1\n' "${n%%-*}" "${n#*-}" "$(sum "base/$f")"
 		done
 	} > "$1/index"
@@ -49,7 +49,7 @@ fresh; echo "$lib $(sum work/$lib)" > online/published; rm work/$lib; yes "a pac
 [ "$(cat online/upload)" = $app ]; result $? "does not upload it again"
 fresh; echo "$lib 0000" > online/published; no "another content" "other content under a published name"
 fresh; echo x > work/evil.sh; no "not in the index" "a file that is not in the index"
-fresh; echo x > work/.x.moth.tar.zst; no "not a normal file" "a hidden file"
+fresh; echo x > work/.x.emperor.tar.zst; no "not a normal file" "a hidden file"
 fresh; echo evil.sh > work/.names; no "not a normal file" "a hidden list of names"
 fresh; rm work/$lib; ln -s ../base/$lib work/$lib; no "not a normal file" "a link instead of a package"
 fresh; mkdir work/sub; no "not a normal file" "a directory"

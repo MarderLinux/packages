@@ -11,7 +11,7 @@ export LC_ALL=C
 
 [ $# = 2 ] || [ $# = 3 ] || { echo "usage: prepare.sh REPOSITORY OUTPUT [ADDRESS]" >&2; exit 1; }
 here=$(cd "$(dirname "$0")" && pwd)
-from=$1 to=$2 address=${3:-https://github.com/MothLinuxServer/packages/releases/download}
+from=$1 to=$2 address=${3:-https://github.com/MarderLinux/packages/releases/download}
 limit=${LIMIT:-94371840}
 die() { echo "error: $*" >&2; exit 1; }
 
@@ -32,7 +32,7 @@ tab=$(printf '\t')
 count=0
 sed 1d "$from/index" > "$to/.list"
 while IFS=$tab read -r name version type sum size _; do
-	file=$name-$version-$type.moth.tar.zst
+	file=$name-$version-$type.emperor.tar.zst
 	! cut -f 1-4 "$online" | grep -qxF "$name$tab$version$tab$type$tab$sum" || continue
 	count=$((count + 1))
 	if [ "$size" -gt "$limit" ]; then

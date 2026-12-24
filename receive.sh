@@ -74,8 +74,9 @@ for file in *; do
 	case $file in index|index.sig) continue ;; esac
 	grep -qxF "$file" "$work/names" || die "$file is not in the index"
 done
-# A published file never changes its content
+# A published package never changes its content, only the index does
 while read -r file have; do
+	case $file in index|index.sig) continue ;; esac
 	[ ! -f "$file" ] || [ "$(sum "$file")" = "$have" ] || die "$file is online with another content, raise the release"
 done < "$online/published"
 cp "$work/upload" "$online/upload"

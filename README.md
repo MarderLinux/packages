@@ -1,6 +1,6 @@
-# Packages of MarderLinuxServer and MarderLinuxOS
+# Packages of MarderLinux
 
-Ready-made packages for [MarderLinuxServer](https://github.com/MarderLinux/MarderLinuxServer). They are built from the original sources with the [recipes](https://github.com/MarderLinux/MarderLinuxServer/tree/main/recipes) of the project.
+Ready-made packages for [MarderLinuxServer](https://github.com/MarderLinux/MarderLinuxServer) and [MarderLinuxOS](https://github.com/MarderLinux/MarderLinuxDesktop). They are built from the original sources with the [recipes](https://github.com/MarderLinux/MarderLinuxServer/tree/main/recipes) of the project.
 
 > **Status: early development.** Use them for tests, not for data you cannot lose.
 

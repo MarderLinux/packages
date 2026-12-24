@@ -13,6 +13,8 @@ sudo emperor install nginx
 
 KDE Plasma is one package that brings everything it needs: `sudo emperor install marder-plasma`
 
+[Programs](https://github.com/MarderLinux/MarderLinuxServer/blob/main/docs/programs/README.md) has short pages that explain how to start and set up the most important ones.
+
 ## Channels
 
 | Release | For |

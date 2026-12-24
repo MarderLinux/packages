@@ -45,6 +45,8 @@ git commit -m "New packages"
 git push https://github.com/MarderLinux/packages incoming
 ```
 
+GitHub refuses very large pushes. Push a big delivery to another branch in several commits of about 60 MB, and create `incoming` from it at the end.
+
 The workflow checks everything, uploads the packages and puts the new index online last. Then it removes the branch.
 
 ## Licenses and sources

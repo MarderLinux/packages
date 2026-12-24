@@ -33,10 +33,11 @@ sed 1d "$index" | cut -f 1-2 | while IFS=$tab read -r name version; do
 done | sort -u > "$work/list"
 
 stored=0
+cat "$published" > "$work/stored"
 while IFS=$tab read -r sum url; do
 	# The checksum in the name keeps files apart that are called the same
 	file=$(echo "$sum" | cut -c 1-12)-$(echo "${url##*/}" | tr -c 'A-Za-z0-9._\n-' _)
-	! grep -qxF "$file" "$published" || continue
+	! grep -qxF "$file" "$work/stored" || continue
 	if ! curl -fsSL --retry 3 --max-time 1200 -o "$work/$file" "$url"; then
 		echo "cannot fetch $url" >&2
 		echo "$url" >> "$work/bad"
@@ -45,6 +46,8 @@ while IFS=$tab read -r sum url; do
 		echo "$url" >> "$work/bad"
 	else
 		"$@" "$work/$file" < /dev/null
+		# Two recipes may use the same file from different addresses
+		echo "$file" >> "$work/stored"
 		stored=$((stored + 1))
 	fi
 	rm -f "$work/$file"

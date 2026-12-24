@@ -30,6 +30,15 @@ server=https://github.com/MarderLinux/packages/releases/download/{channel}-{arch
 - The list contains the SHA-256 checksum of every package, and emperor checks it before it installs anything.
 - Before new packages appear here, `receive.sh` checks the same things again. A published file never changes its content.
 
+You can check the signature of the list yourself with OpenSSL 3:
+
+```sh
+address=https://github.com/MarderLinux/packages/releases/download/rolling-x86_64
+curl -LO $address/index -LO $address/index.sig
+curl -LO https://raw.githubusercontent.com/MarderLinux/packages/main/keys/marder.pem
+openssl pkeyutl -verify -rawin -pubin -inkey marder.pem -in index -sigfile index.sig
+```
+
 The public keys are in [keys](keys). The private key is not on GitHub.
 
 ## For maintainers

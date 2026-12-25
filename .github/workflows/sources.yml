@@ -1,10 +1,10 @@
 name: Sources
 
-# Starts when the file "recipes" in main names another commit of the recipes
+# Starts when the file "recipes" in main names another commit of the recipes, or when the scripts change
 on:
   push:
     branches: [main]
-    paths: [recipes]
+    paths: [recipes, sources.sh, store.sh]
   workflow_dispatch:
 
 permissions:
@@ -40,8 +40,6 @@ jobs:
           persist-credentials: false
       - name: Fetch, check and store the sources
         run: |
-          gh release view sources >/dev/null 2>&1 ||
-            gh release create sources --target main --title sources --notes "The source archives of the packages, as their authors published them. The recipes and patches are in https://github.com/MarderLinux/MarderLinuxServer."
-          gh release view sources --json assets --jq '.assets[].name' > stored
+          sh tools/store.sh list place > stored
           gh release download rolling-x86_64 --pattern index
-          sh tools/sources.sh distribution/recipes index stored gh release upload sources
+          sh tools/sources.sh distribution/recipes index stored sh tools/store.sh add place

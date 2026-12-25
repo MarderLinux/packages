@@ -1,5 +1,5 @@
 #!/bin/sh
-# Tests sources.sh with small files on this computer: test-sources.sh
+# Tests sources.sh and store.sh with small files on this computer: test-sources.sh
 set -u
 here=$(cd "$(dirname "$0")" && pwd)
 t=$(mktemp -d)
@@ -43,5 +43,25 @@ rm web/b/v1.tar.gz; ! run; result $? "a missing source is an error"
 says "cannot fetch"; result $? "and named"
 echo 2 > recipes/app/release; ! run; result $? "a recipe of another version is an error"
 says "another version"; result $? "and named"
+
+# A small gh that keeps releases as directories
+mkdir bin releases
+cat > bin/gh <<'EOF'
+#!/bin/sh
+d=$GH_TEST/$3
+case $2 in
+view) [ -d "$d" ] || exit 1; [ "${4:-}" != --json ] || ls "$d" ;;
+create) mkdir "$d" ;;
+upload) [ "$(ls "$d" | wc -l)" -lt 3 ] && cp "$4" "$d/" ;;
+esac
+EOF
+chmod 755 bin/gh
+store() { PATH=$t/bin:$PATH GH_TEST=$t/releases LIMIT=3 sh "$here/store.sh" "$@"; }
+store list place > names; result $? "the first release is created"
+[ ! -s names ] && [ "$(cat place)" = "1 0" ]; result $? "and is empty"
+ok=0; for n in 1 2 3 4 5 6 7; do echo $n > "f$n"; store add place "f$n" || ok=1; done; result $ok "more files than one release can hold"
+[ "$(ls releases | tr '\n' ' ')" = "sources sources-2 sources-3 " ]; result $? "are in several releases"
+store list place | sort > names; [ "$(tr '\n' ' ' < names)" = "f1 f2 f3 f4 f5 f6 f7 " ]; result $? "the list has all of them"
+[ "$(cat place)" = "3 1" ]; result $? "and the next file goes to the last release"
 echo "$passed passed, $failed failed"
 [ "$failed" = 0 ]

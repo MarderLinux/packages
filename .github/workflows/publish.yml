@@ -39,10 +39,19 @@ jobs:
           tag=$channel-$arch
           gh release view "$tag" >/dev/null 2>&1 ||
             gh release create "$tag" --target main --title "$tag" --notes "Packages for emperor. Do not download them by hand, see the README."
-          gh release view "$tag" --json assets --jq '.assets[] | select(.digest != null) | .name + " " + (.digest | sub("sha256:"; ""))' > online/published
+          # The packages are in several releases: number, name, checksum and id of every file
+          : > assets
+          number=1
+          release=$tag
+          while id=$(gh api "repos/$GH_REPO/releases/tags/$release" --jq .id 2>/dev/null); do
+            gh api --paginate "repos/$GH_REPO/releases/$id/assets?per_page=100" --jq '.[] | "'$number' " + .name + " " + ((.digest // "-") | sub("sha256:"; "")) + " " + (.id | tostring)' >> assets
+            number=$((number + 1))
+            release=$tag-$number
+          done
+          awk '$3 != "-" { print $2, $3 }' assets > online/published
+          awk '$2 ~ /[.]emperor[.]tar[.]zst$/ { print $1, $2 }' assets > online/files
           # Only a release without an index is new, a failed download is an error
-          gh release view "$tag" --json assets --jq '.assets[].name' > assets
-          if grep -qx index assets; then
+          if grep -q '^1 index ' assets; then
             gh release download "$tag" --pattern index --dir online
           else
             : > online/index
@@ -53,18 +62,29 @@ jobs:
         env:
           TAG: ${{ steps.check.outputs.tag }}
         run: |
-          cd new
-          while read -r file; do
-            gh release upload "$TAG" "$file"
-          done < ../online/upload
-          gh release upload "$TAG" index.sig index --clobber
-      - name: Remove packages that neither this nor the last index names
-        env:
-          TAG: ${{ steps.check.outputs.tag }}
-        run: |
-          names() { tail -n +2 "$1" | awk -F '\t' '{ print $1 "-" $2 "-" $3 ".emperor.tar.zst" }'; }
-          { names new/index; names online/index; } | sort -u > keep
-          gh release view "$TAG" --json assets --jq '.assets[].name' | grep '\.emperor\.tar\.zst$' | sort > have || true
-          comm -13 keep have | while read -r file; do gh release delete-asset "$TAG" "$file" --yes; done
+          sh tools/plan.sh new/index online tools/first > plan
+          cut -d ' ' -f 1 plan | sort | uniq -c
+          release() { [ "$1" = 1 ] && echo "$TAG" || echo "$TAG-$1"; }
+          remove() { gh api -X DELETE "repos/$GH_REPO/releases/assets/$(awk -v n="$1" -v f="$2" '$1 == n && $2 == f { print $4 }' assets)"; }
+          for number in $(awk '$1 == "move" { print $3 } $1 == "upload" { print $2 }' plan | sort -u); do
+            gh release view "$(release "$number")" >/dev/null 2>&1 ||
+              gh release create "$(release "$number")" --latest=false --target main --title "$(release "$number")" --notes "More packages of $TAG, which has room for 1000 files. emperor finds them by itself."
+          done
+          awk '$1 == "delete" { print $2, $3 }' plan | while read -r number file; do remove "$number" "$file"; done
+          mkdir moving
+          awk '$1 == "move" { print $4 }' plan | split -l 25 - moves-
+          for list in moves-*; do
+            [ -s "$list" ] || continue
+            gh release download "$TAG" --dir moving $(sed 's/^/--pattern /' "$list")
+            for number in $(grep -wFf "$list" plan | cut -d ' ' -f 3 | sort -u); do
+              (cd moving && gh release upload "$(release "$number")" --clobber $(awk -v n="$number" '$1 == "move" && $3 == n { print $4 }' ../plan | grep -xFf "../$list"))
+            done
+            while read -r file; do remove 1 "$file"; done < "$list"
+            rm -f moving/*
+          done
+          for number in $(awk '$1 == "upload" { print $2 }' plan | sort -u); do
+            awk -v n="$number" '$1 == "upload" && $2 == n { print $3 }' plan | (cd new && xargs -n 20 gh release upload "$(release "$number")" --clobber)
+          done
+          (cd new && gh release upload "$TAG" index.sig index --clobber)
       - name: Remove the branch with the new files
         run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"

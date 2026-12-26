@@ -22,6 +22,8 @@ KDE Plasma is one package that brings everything it needs: `sudo emperor install
 | `rolling-x86_64` | New versions as soon as they are built and tested |
 | `stable-x86_64` | Fewer, longer-tested updates |
 
+GitHub allows 1000 files in one release. The other packages are in `rolling-x86_64-2`, `stable-x86_64-2` and so on. emperor looks there by itself since 1.0-19. If an older one says that it cannot fetch a package, update it first: `sudo emperor update && sudo emperor install emperor`
+
 `emperor channel` shows and changes the channel. The setting in `/etc/emperor/emperor.conf` is:
 
 ```

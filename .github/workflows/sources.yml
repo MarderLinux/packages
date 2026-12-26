@@ -1,6 +1,6 @@
 name: Sources
 
-# Starts when the file "recipes" in main names another commit of the recipes, or when the scripts change
+# Starts when the file "recipes" in main names other commits of the recipes, or when the scripts change
 on:
   push:
     branches: [main]
@@ -26,20 +26,35 @@ jobs:
         with:
           path: tools
           persist-credentials: false
-      - name: Read the commit of the recipes
+      - name: Read the commits of the recipes
         id: commit
         run: |
-          read -r commit < tools/recipes
-          echo "$commit" | grep -qxE '[0-9a-f]{40}'
-          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          for name in MarderLinuxServer MarderLinuxDesktop MarderLinuxLight; do
+            commit=$(awk -v n="$name" '$1 == n { print $2 }' tools/recipes)
+            echo "$commit" | grep -qxE '[0-9a-f]{40}'
+            echo "$name=$commit" >> "$GITHUB_OUTPUT"
+          done
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
         with:
           repository: MarderLinux/MarderLinuxServer
-          ref: ${{ steps.commit.outputs.commit }}
-          path: distribution
+          ref: ${{ steps.commit.outputs.MarderLinuxServer }}
+          path: MarderLinuxServer
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: MarderLinux/MarderLinuxDesktop
+          ref: ${{ steps.commit.outputs.MarderLinuxDesktop }}
+          path: MarderLinuxDesktop
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: MarderLinux/MarderLinuxLight
+          ref: ${{ steps.commit.outputs.MarderLinuxLight }}
+          path: MarderLinuxLight
           persist-credentials: false
       - name: Fetch, check and store the sources
         run: |
+          sh MarderLinuxServer/bootstrap/collect.sh distribution
           sh tools/store.sh list place > stored
           gh release download rolling-x86_64 --pattern index
           sh tools/sources.sh distribution/recipes index stored sh tools/store.sh add place

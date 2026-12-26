@@ -1,0 +1,1059 @@
+emperor-index 1 rolling x86_64 1798296332
+7zip	26.06-1	x86_64	cd3e312d00cfcc00fa64f0e9d8c4202e9f63c6dd78d1cd6c1892c5daa26bd3c7	1307744	gcc-libs glibc	Packs and unpacks 7z, zip and many other archives
+aardvark-dns	2.1.0-1	x86_64	7ee4f2f6374738a828d5ac0e057274c33d2804b80a025ca901fd55f6c9bb0900	917801	gcc-libs glibc	Names for containers
+abduco	0.6-1	x86_64	6f7103df0e6ae53b32b66972b7e723a061430279f819d3d1a4f4eefb5be3c718	13670	glibc	Terminal session manager
+abseil-cpp	20260817.0-1	x86_64	c6fd7607b3eb48998fe979f5a350ea27780807aa74a773c5817c563d79937f6c	1472714	glibc gcc-libs	C++ common libraries
+accountsservice	26.27.3-1	x86_64	b42dd032529a95f77f5692d230915176c1491f8090e30d923eec91c0cccb0725	172574	dbus glib glibc json-c libxcrypt polkit shadow systemd	Names and pictures of the users
+acl	2.4.0-1	x86_64	12f1fd1c8ec2fde321ef2124a3a19ce5bc03cf2009bd51da9b6829c2ab1cbef5	105301	attr glibc	Tools for access lists of files
+acpi	1.8-1	x86_64	5a97342405c5d927137a18eafa9430f9d2da3ce7b59d36ca55ba9cd63395d431	18526	glibc	Display battery and thermal information
+acpica	20250807-1	x86_64	1e7523c1b46883902ecbe71478da5df90cec3783d55ebc3b3478f0aefb9db62b	891170	glibc	ACPI compiler and utilities
+alsa-lib	1.2.16.1-1	x86_64	0cd34d1339c305f2c9e191dc683b82c4b0fcde4cdb7d2ab76d3255f2e343c47f	618350	alsa-topology-conf alsa-ucm-conf glibc	Library for sound
+alsa-topology-conf	1.2.5.1-1	x86_64	f22d72ef5ea7e5be8e90cc529b0e71e9b661dea191e1c73e5c4bd9090e306305	12677	filesystem	Settings for sound chips with processors of their own
+alsa-ucm-conf	1.2.16.1-1	x86_64	1b0099fd19dbfe6b456b1c85b6f42f1a299bc0a78d5f07f1489a0a47d73a9f7d	127777	filesystem	Settings for the sound chips of laptops
+alsa-utils	1.2.16-1	x86_64	adb8cdbcb5f34c855d05ba7b7ce7752bb052f1c9be2e3e291c1136df04e9d8a0	1308875	alsa-lib bash glibc ncurses	Volume and tests for sound cards
+aml	1.0.0-1	x86_64	34162b68da8494ec60baaa552621fb4014949a0e68e7c631aad0b145f2e43d92	15960	glibc	Event loop for small programs
+angband	4.2.5-2	x86_64	a1509e431521aa57f1320ddefc7501aaa6f34b34cb777d4dc1f049ef1786ae72	23487155	glibc ncurses	Terminal dungeon exploration game
+apache	2.4.72-2	x86_64	14f34c186bbb83b81fea8ffa416aee7adea814e091c4cdcd1f50841693ee601a	1562118	apr apr-util brotli expat gcc-libs glibc libxcrypt libxml2 logrotate openssl pcre2 zlib	Web server with .htaccess
+apparmor	4.1.8-2	x86_64	4014aff85184dd6e93eb5bd34432dddb3abc8641285fabdcfc8eb3d7c08c189d	643715	libapparmor glibc	AppArmor policy parser
+apparmor-profiles	4.1.8-1	any	0336f6535850e6c321f282eb23935a3a386dd8c2f5a6f79a3b51b5bc7d157b8b	104212	apparmor	Example AppArmor policy profiles
+apparmor-utils	4.1.8-2	x86_64	891d81662fe0ccb8c6565d24ecba6cfe23de305a4ec34ee9d757f10ab782d7d7	410669	python-libapparmor python perl bash	AppArmor policy management utilities
+appstream	1.2.4-1	x86_64	df97e57e5ad8e13a75c4028b2c16b87a13b2f21b9155c7ba3023a19da4d18b19	1317882	curl gcc-libs glib glibc libfyaml libxml2 libxmlb qt6-base systemd-libs zstd	Descriptions of programs for app stores
+apr	1.7.6-1	x86_64	b720e3bf1ba3ac18902df57da4dd2a1ce73391eb0d1cd3ace687203b95a6c6b0	307884	glibc libxcrypt util-linux	Basic library of the Apache web server
+apr-util	1.6.6-1	x86_64	ebec6eeac6d6ac20d2313c0179ce9a9e4be373b12429a375edf2c541be62e6e8	163119	apr expat gdbm glibc libxcrypt openssl	More basic functions for the Apache web server
+aria2	1.37.0-1	x86_64	e2a0a6f922ef307d9c22da71d2fbe9b82b40d97681066789d6399b69e85bc3f3	1320710	ca-certificates expat gcc-libs glibc openssl zlib	Downloads files over several connections at once
+ark	26.12.0-1	x86_64	519477b2c0ee2129c386f9dc3f34ca7a8bfa4a95b940cd20338a755eaa251643	1772846	7zip breeze-icons gcc-libs glibc kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kfilemetadata ki18n kiconthemes kio kjobwidgets kparts kpty kservice kwidgetsaddons kwindowsystem kxmlgui libarchive libzip qt6-base zlib	Opens and creates archives such as zip
+at-spi2-core	2.62.2-1	x86_64	3ac2bf1fa7fad2088338d2bf9db53019a8474403c28104af7c8ee62002fa1b0b	542057	dbus glib glibc libx11 libxi libxtst systemd-libs	Help for people who cannot see or type well
+attica	6.33.0-1	x86_64	9d07b49bf8c6b4ed0cde75825f3dc21f2e9b9be5e0a09281a51fd2389155f450	249153	gcc-libs glibc qt6-base	Qt library that implements the Open Collaboration Services API
+attr	2.6.0-1	x86_64	8389f8b319a859570d18849f46a42deda437afd7c5912faab96e3cda95da7918	67029	glibc	Tools for extended attributes of files
+audit	4.2.1-2	x86_64	cc2445c01ddcedbd6dc90d888943c8b0a15759f1b082ad0e8e5cb9587e71b9d0	430242	glibc libcap-ng bash	Linux auditing tools
+aurorae	6.8.4-1	x86_64	5dc70073a52ae25e4adb09214793069fcab579e0c4037b79eb9f363465b7d82c	232151	bash gcc-libs glibc kcmutils kcolorscheme kconfig kcoreaddons kdecoration ki18n kirigami knewstuff kpackage ksvg qt6-base qt6-declarative qt6-tools	A themeable window decoration for KWin
+autoconf	2.73-1	x86_64	81c88fbaf8d8e2b20be9f423d19d239e976b6911554ca30eee31639cf6058303	693969	m4 perl	Creates configure scripts
+autoconf-archive	2026.11.11-1	x86_64	59276a166300fb71a56585ac26cce44409f8fc10ee1930e467474640c9eddcb8	474532	autoconf	Additional Autoconf macros
+automake	1.18.1-1	x86_64	dcd70e508bc75e38b551b73225088da94bee72021d4f126c98e4c823b17f520c	634984	autoconf bash perl	Creates Makefiles for configure scripts
+autossh	1.4g-1	x86_64	5074236ce77efa0eb1643cf4c4e927dc363a19c4e6b66fdf871631422ec0fe2a	24538	glibc openssh	Restart SSH sessions automatically
+avahi	0.9rc5-2	x86_64	d301b718803e9a2953e3d6db8e6ce453c6ca33f95e399f335d3e792cdb09e6c9	410236	dbus expat gdbm glibc libcap libdaemon systemd systemd-libs	Finds printers and other devices in the local network
+baloo	6.33.0-1	x86_64	bd62082d50b92c6283241fcbf2cc0b1d329cba08cff256e3e459af01453a5bb1	771364	gcc-libs glibc kconfig kcoreaddons kcrash kdbusaddons kfilemetadata ki18n kidletime kio lmdb qt6-base solid	A framework for searching and managing metadata
+baloo-widgets	26.12.0-1	x86_64	d85b6df513cc3e2a98fbcd172579e57bb1c59d12e25a40c317a095aee5195ca7	201060	baloo gcc-libs glibc kconfig kcoreaddons kfilemetadata ki18n kio kservice kwidgetsaddons qt6-base	Widgets for Baloo
+base	1.0-5	x86_64	b7f662c11b8e359f33ab386b4e39b70ecc36a436e21ba0cd77bf3d9b5180c29a	1255	acl bash bzip2 ca-certificates coreutils dbus diffutils dosfstools e2fsprogs emperor file filesystem findutils gawk glibc grep grub gzip iana-etc iproute2 iputils kbd kmod less linux nano nftables pam procps runuser sed shadow sudo systemd tar tzdata util-linux xz zstd	Everything a system needs to start
+bash	5.3-3	x86_64	e4a9cd57c98fc35f8b92c40747ec6ef6746d70b00359b980c7a6c21723aba035	2212793	glibc ncurses	Shell
+bash-completion	2.19.0-1	x86_64	088551268881c19ac9a80d8b7034fe19b2193497a6c6ea9431a9327736d67c53	248073	bash	Completes commands with the Tab key
+bat	0.27.0-2	x86_64	24d6192a87e8fbfa6ce12d78b46c08d307b4c384395408e5c682a591d7c6bc25	3369761	glibc gcc-libs less oniguruma	bat command line utility
+bc	1.08.2-1	x86_64	1e9081623433d045b35a464b5819cbf7836101b3151ba8207e10d7cf85df3c40	102817	glibc	Calculator
+bcg729	1.1.2-1	x86_64	256bfe9764095b951b4e75f7f2be495605c7129bd27eff076e142023fefcd4b6	88079	glibc	G.729 audio codec library
+bind	9.20.32-2	x86_64	0da2a5b4fdbc0c27141812c5844eaa4043a5c6286738956923363db2e0575379	2377806	glibc jemalloc json-c libcap liburcu libuv libxml2 lmdb openssl readline systemd zlib	Name server, and dig to ask name servers
+binutils	2.47-2	x86_64	2333994deec1c02b0003787369552edf7674c2377fec77698a8f55a53f463a10	6044489	flex glibc zlib zstd	Assembler, linker and tools for programs
+bison	3.8.2-1	x86_64	bc52a992781453d2a03487d33412ea43419b01704bf83befa89677dae0dc5a35	825467	glibc m4	Parser generator
+bluedevil	6.8.4-1	x86_64	f76e827aa83f058a718a44d16219b5933cfa7db2ccd2950ac00e93e85c40a781	854369	bluez-qt gcc-libs glibc kcmutils kconfig kcoreaddons kdbusaddons kdeclarative ki18n kio kirigami kjobwidgets knotifications kservice ksvg kwidgetsaddons kwindowsystem libplasma qt6-base qt6-declarative	Integrate the Bluetooth technology within KDE workspace and applications
+bluez	5.88-2	x86_64	31c3583937d650d40d6c1e6516853233f7ed713c7e3c1131268c8f9402197d60	1716143	dbus glib glibc libical readline systemd-libs	Bluetooth
+bluez-qt	6.33.0-2	x86_64	d43a71833bab1e0716de6000c62c40250815af93784eec0e932d463e76cd2f83	483417	bluez gcc-libs glibc qt6-base qt6-declarative	Qt wrapper for Bluez 5 DBus API
+bmon	5.0-1	x86_64	19d977ff4c06014e0d8878a72ebb76b5dfde3ced9fbbd97736cd1db0915268c7	59914	confuse glibc libnl ncurses	Shows the traffic of the network cards
+boost	1.92.0-2	x86_64	7b41a19d2c5e3868f14f65f3a8e65a0dbb3b721b4c12aae4945c262250df7439	16686650	bzip2 gcc-libs glibc icu openssl xz zlib zstd	Libraries for C++
+borgbackup	1.4.5-2	x86_64	8f6d203f7a6643e541b1a44014fac3a0abcc50711efb344595b58f91242add77	869602	python python-msgpack python-packaging openssl lz4 zstd xxhash acl	Deduplicating backup program
+breeze	6.8.4-1	x86_64	a2b8aa5054179fc62f532b5a3dff6f0ff4cae0077f2ce2b8ed2b0e682e773d0b	41336602	breeze-icons frameworkintegration gcc-libs glibc kcmutils kcolorscheme kconfig kcoreaddons kdecoration kguiaddons ki18n kiconthemes kirigami kwidgetsaddons kwindowsystem qt6-base qt6-declarative qt6-svg	Artwork, styles and assets for the Breeze visual style for the Plasma Desktop
+breeze-icons	6.33.0-1	x86_64	facacdaae0d74271d78f8c71090304319985bb6655e1c4089a0c2120d2325ea1	8153900	glibc qt6-base	Breeze icon theme
+brightnessctl	0.5.1-1	x86_64	b804efa5f2d9f2af23d3b8484850ecbcac054da548d5ee912b3106727e941a5f	10620	glibc systemd-libs	Changes the brightness of the screen
+brotli	1.2.1-1	x86_64	6b3605607ff8d6a21b65324f8cff59e7f3f4e016a02ea1660bebd268c416a7bc	442054	glibc	Compression for websites
+bsd-games	3.3-2	x86_64	61634ab017b225205cc3f3e11a3fd9ab65d776c84aa7b9622a754acf12d4f2f6	239314	glibc ncurses perl	Collection of terminal games
+btop	1.4.8-1	x86_64	d077a4a3355b03927928f043893ceaf645b3343d1f25eee6dd4201413d0ac157	721551	gcc-libs glibc	Shows processor, memory, disks, network and programs
+btrfs-progs	7.3-1	x86_64	8b65b7a8175131b82f7f8decf739f8c47051e3aa20ec69e9ce57980d6175a21f	999783	glibc systemd-libs util-linux zlib zstd	Tools for Btrfs file systems
+bubblewrap	0.13.1-1	x86_64	c860ffb678e58e8634f9c2d1eb30306920d2ba1844afde9d0d59db66ab0375ac	47419	glibc libcap	Runs a program without access to the rest of the system
+buffyboard	3.2.0-4	x86_64	ad7e7def9c93a5871b10eeb870899af02c4901445c68c073c247992131ac47a7	787734	glibc inih libinput libxkbcommon systemd-libs	Keyboard on the touchscreen for the text console
+buildah	1.46.1-1	x86_64	e80ce7b3cb5d55e013954941f43c9c1d88d7b06ff2142f960a52f15b676f4106	12491335	glibc libseccomp runc	Build OCI container images
+bzip2	1.0.8-1	x86_64	038a36737d86df90101e64aa4cae99d8f08d406882753913f26fbd3c100a4a8f	69676	glibc	Compression program and library
+c-ares	1.34.9-1	x86_64	2bbfff2856c1ab5f327e42a2d31303033fac107988cb222fad03430ad959fd96	219553	glibc gcc-libs	Asynchronous DNS resolver library
+ca-certificates	20261203-1	x86_64	106ebd5788279946198471c52b6157ab4c3bb1c765d0823e18105acbbd933719	124482	openssl	Certificates of public authorities
+cabextract	1.12-2	x86_64	c5b723088521882eb1bd2ebcc4b97e9baed36bd098f7a48a219fa772af7df246	56937	glibc	Extract Microsoft cabinet archives
+cairo	1.18.6-3	x86_64	4cfe92981a204914ae4e50fd1531c2817bbed858d13862b433aed6c7aded75be	783375	fontconfig freetype glib glibc libpng libx11 libxext libxrender lzo pixman zlib	Draws lines, shapes and text
+cairomm	1.18.1-1	x86_64	71331a5604d188c3aac1507bcfecd27e988392c2580010f423de3e9bb8a64e39	116095	cairo libsigc++	Cairo C++ bindings
+capstone	5.0.9-1	x86_64	fb5be2b536364335268a7b57919409bb98528baeb52d508c7605d9d75567fe04	3465196	glibc	Multi-architecture disassembly library
+catatonit	0.2.1-1	x86_64	2675f12f05973b6d8d6880f3cc0d2efb0591695521ecfc9411c238f34e2a3ddf	350149	-	First process inside a container
+catch2	3.16.1-1	x86_64	b8a8c10fba7732412385401299f14f37de46c54183578183acf8f4f0b5e17c29	758168	glibc gcc-libs	C++ testing framework
+ccache	4.13.6-2	x86_64	dd87aa3e5ae2ee63cb44db157fe005cd37164f69b4abda1aa864a1b0d091de5e	733355	glibc gcc-libs xxhash zstd	Compiler cache
+cereal	1.3.2-1	any	5a8887f8aefafb3dfcb693f42a4b4fefc450fac4fabe083663f594de4efd4cc8	211467	-	C++ serialization library
+certbot	5.12.1-2	any	aaf3d4f9ae5b6c89b801ab3821c5fa5b79c5c2b8454c6ed3ff7229f8a16d119c	269348	python python-acme python-configargparse python-configobj python-cryptography python-distro python-josepy python-parsedatetime python-pyrfc3339	certbot Python package
+certbot-nginx	5.12.1-2	any	1e47ee96232b1ca099deb8ed5df4c4e2f50d2368ceb283dab0d42a434c02b4db	5207	python certbot nginx python-pyparsing	certbot-nginx Python package
+chrpath	0.18-1	x86_64	1b34e59a5cb7e6f99bdb8b0cb4962b8e9cf9895cca8aa580d936ee650481d43d	26052	glibc	Change embedded runtime library paths
+cifs-utils	7.9-1	x86_64	7943d57ffd78e3b4073f3fe3034047c097c2b88d4ff029d39a694555be05521e	45339	glibc keyutils libcap-ng talloc	Mounts shared directories of Windows and Samba
+cjson	1.7.19-1	x86_64	41f5bc7d29ae895c4df53c5ccb23309063513b1b6397d8bf7d9459f0c10743e4	36608	glibc	Small JSON library for C
+ck	0.7.2-1	x86_64	bea3e1cdeaac20cd580d761d5f588cb7e4f0195b7952f2bd3f37ec94aaa4ce53	325252	glibc	Concurrency primitives library
+cli11	2.7.2-1	any	2c083fde521c684791c044269529094f6090e968756bfeb28cb9bda36eee6496	96427	-	C++ command line interface library
+clinfo	3.0.23.01.25-1	x86_64	970372c72db14d66cacf952c38ef1695f3ebb97c63fa8abb35e5d412788ddef2	64793	glibc ocl-icd	List OpenCL platform information
+cmake	4.5.2-1	x86_64	043b1dc7670099ae5099a4bf0b0d1bdbd82f165536ea0e883f410df77a33c95d	22248386	bzip2 curl expat gcc-libs glibc xz zlib zstd	Build tool
+cmatrix	2.0-1	x86_64	b95c344f2d9588a1d9e8f995e86659a7d4c7d243a6d2d9dd015ce3ff2e4ca4ce	22106	glibc ncurses	Display a terminal matrix animation
+colordiff	1.0.22-3	x86_64	7f58292a9a166f70f2e501f4ec643314dc1ee881b2bd1fc864fc576b26bba04c	13533	perl diffutils less	Colorize diff output
+confuse	3.4-1	x86_64	4d7a8bdc16e0cafa0d6b69ac711a2ece0a08df81367a8cb572a00ee3fec3c154	59021	glibc	Library for reading settings files
+conmon	2.2.1-1	x86_64	1de12beae324d1a194ffa1fd7d78d5d8fa96c61cf670c4e7b32a60f7e4e0850d	49806	glib glibc libseccomp systemd-libs	Watches running containers
+containerd	2.4.4-1	x86_64	8cfa2318490bcc748408d6533bd82b0cdc6fd419a8c47bb775f9a0d60e0a9ab6	26051225	glibc libseccomp runc	Container runtime daemon
+coreutils	9.12-1	x86_64	11c65af755a7e96cc724100fc2820c270c8b8f72be3219722c951d12a1058413	3386889	glibc openssl	Basic file and text programs
+corrosion	0.6.1-1	x86_64	a7a6d0c0c0bd29dcc9f325d3aa57013df2b4459fb1fab651e689e79979634817	38230	cmake rust	Builds Rust code from CMake
+cowsay	3.04-1	x86_64	39a6fdb0552f843177efbe2ae2d5c59bcc15daee79c07f3d7507faa684352c9c	29603	perl	Print text in an ASCII speech bubble
+cppzmq	4.11.0-1	any	06d7270ecdfc0c9a0eac61deb347ca1e678ff281e15fb6b6f56ed0693e36f5f1	25316	zeromq	C++ bindings for ZeroMQ
+crun	1.32-2	x86_64	f7cde503f1b822ff68dc8bfed1ff55ada38b5e3b854f752eda4448385caa377a	365725	glibc json-c libcap libseccomp systemd-libs	Starts containers
+cryptsetup	2.8.9-1	x86_64	d285ceac17a020ee5519883a7d8c89ae881be65ba906775bcbcadec8480b4e84	493962	gcc-libs glibc json-c lvm2 openssl popt util-linux	Encrypts disks with LUKS
+cups	2.4.21-1	x86_64	0fde9148d92534bd3a9b7d20ed433acd732ec79f993a78f432f90e05c198dcea	5860102	acl avahi dbus gcc-libs glibc libusb libxcrypt openssl pam systemd systemd-libs zlib	Prints, with nearly every printer of the last years without a driver
+cups-filters	2.0.1-1	x86_64	c06c382ddcea879d28e92d724feb916a1589eb463c3de403cf2a1af88a7bfd7a	167650	bash cups gcc-libs glibc libcupsfilters libppd	Prints PDF files and pictures, and finds printers without drivers
+curl	8.24.0-2	x86_64	c727a039e00b9d67d44d1d046cc867f907e05c2b8b7e95fa38c2b98449ec2fe3	1061980	ca-certificates glibc libidn2 nghttp2 openssl zlib zstd	Transfers files over the network
+cxx-rust-cssparser	1.1.0-1	x86_64	71c660f3a347280f62c9da81edfe07f66ca17ab9850bf771003f84e2d0a2819b	851178	gcc-libs glibc	Reads style sheets
+cxxopts	3.3.1-1	any	b9534cfe13b44663e6a4a237c7da82b22e7b4c7e122b71e3c0ef02582df664f7	16550	-	C++ command line option parser
+dav1d	1.5.5-1	x86_64	92294da003ae533fafebe91c63f225a144881f1a655c2c9ffac559446da67200	743659	glibc	Plays AV1 videos
+dbus	1.16.6-2	x86_64	95bde7fdcb3e2d354923c02d3e531025e537c045e3b4dfceed3cc4e297736f98	435907	glibc expat systemd-libs	Messages between programs
+dehydrated	0.7.2-1	x86_64	e7c0846638605211e76c6a745e8fd3ed6d382afa9a79c9f40c7c63647e625a90	26911	bash coreutils curl diffutils grep openssl sed	Gets free certificates for HTTPS from Let's Encrypt
+dejavu-fonts	2.37-1	x86_64	81b9d90876205170c0c0f756593fb1784b7b2b53ad6b0ef78fd5058b15e7a90d	3040183	fontconfig	Fonts with many characters
+desktop-file-utils	0.29-1	x86_64	79175bd40bce03ff6d35cb3d84b908853b26157b09adb1310a161d13048ad5ba	62358	glib glibc	Lists which programs open which files
+development	1.0-2	x86_64	549804d96d0e2ca1c6ce3aec4c33ea7566079e47daefd9b6e9c1eacb278f8ccd	298	autoconf automake bc binutils bison flex gcc gettext gperf libtool linux-headers m4 make meson ninja patch perl pkgconf python texinfo	Tools to build programs and packages
+dhex	0.69-3	x86_64	18ec22acf846e295f31e37dfb84c37f5cace356de02f11f97c275b304cf188ca	57118	glibc ncurses	Terminal hex editor
+dialog	1.3.20260721-1	x86_64	39434bc5c5feccf9748b1e8f7932823400417ee50c69f5df938a795b319caf94	212844	glibc ncurses	Terminal dialog boxes
+diffutils	3.12-1	x86_64	82175d823ca6a595e8114f12ff674207ae6867b137d64d33dd961542ebc7f183	389673	glibc	Compares files
+discover	6.8.4-2	x86_64	ba7323e53bd40d4c447947e18e6cbeba6ab2c375e992413c46ad48c2ef173a6b	1732840	appstream attica flatpak gcc-libs glib glibc karchive kcmutils kconfig kcoreaddons kcrash kdbusaddons ki18n kiconthemes kidletime kio kirigami kirigami-addons knewstuff knotifications kstatusnotifieritem kuserfeedback kxmlgui purpose qcoro qt6-base qt6-declarative	App store of KDE Plasma for Flathub
+dmidecode	3.7-1	x86_64	8932832e1f9fd3f1c15189330881b80d7df6b0697179dd222771de1e8078463a	97095	glibc	Read hardware information from DMI
+dnsmasq	2.93-2	x86_64	b7ce741595ffe86a7de672f7c88cc8b128d6fd56b5f050ca94892d44a984c36c	308842	glibc	Small DNS and DHCP server
+docbook-xml	4.5-1	x86_64	e8b6480ffa289c83b0819ecc226008dc42c65ec0750c46048f79ddd6f0e69053	71437	filesystem	Rules for manuals in DocBook XML
+docbook-xsl	1.79.2-2	x86_64	7843acbba5e0a211460eed361e96b3b75bc22472a2d17b1a491fd070ab1c9aaa	955462	docbook-xml libxslt	Turns DocBook manuals into web pages and man pages
+dolphin	26.12.0-1	x86_64	af58904e7138eefd0ce9d826db38a6a1b03bd1e83efe8031e03b1fd13a1859f6	7636524	baloo baloo-widgets gcc-libs glibc kbookmarks kcmutils kcodecs kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kfilemetadata kguiaddons ki18n kiconthemes kio kjobwidgets knewstuff knotifications kparts kservice ktextwidgets kuserfeedback kwidgetsaddons kwindowsystem kxmlgui qt6-base qt6-multimedia solid	KDE File Manager
+dos2unix	7.5.8-1	x86_64	54f746ddda629545250822db6283395c845959a829a1afb91c85d51915d6f4de	77557	glibc	Convert text file line endings
+dosbox-staging	0.82.2-1	x86_64	788e67fe1b01282bf8b2797be06aedbf63fe63f7a735037150cf841011d6dc84	3303233	sdl2-compat iir opusfile libpng zlib speexdsp libglvnd alsa-lib glibc gcc-libs	DOS emulator for running DOS applications
+dosfstools	4.2-1	x86_64	3a996eacb4a52d4ff4f37699b72123e686d6585b57974bfb2d23119870a0d129	142069	glibc	Tools for FAT file systems
+double-conversion	3.4.0-1	x86_64	2522e2afde79ae44e4005663ba11971ff6e1908d3b59687e723000929d27363c	60607	gcc-libs glibc	Converts between numbers and text
+doxygen	1.18.0-1	x86_64	2eb986dc8ef9918dd076f0db24630b6fa5f6360a3806bcf31d780f784d9e94e6	7824777	glibc gcc-libs libxml2 python	Generate documentation from source code
+dtach	0.9-1	x86_64	18c4d9ea988048e4bd4c71096206aa82fc89f5aef253cd47a0d7fc10f3d8c3e1	18894	glibc	Detach and reattach terminal sessions
+dtc	1.7.2-3	x86_64	9feb411d8c392f37ae6f5974973e08bb4c2908dc3216c8849513d4df05e2ef84	126094	glibc bash diffutils	Device tree compiler and library
+duckdb	1.5.6-1	x86_64	8f8336c8ade684a3a82d3550d03e8ec5c13199c2b52302f6bb708bf13a01faa3	50387491	glibc gcc-libs	Embedded analytical database
+duktape	2.7.0-1	x86_64	aa74d7878273c513d5e0188486aeeec8e8f18fee9c5e336edc3860323bf572b2	193243	glibc	Small JavaScript interpreter
+dunst	1.13.2-1	x86_64	a9f0c930420253d6928407395bb9233046a51f6d1a002fa67d19fb624d3cf4d2	129575	glibc glib gdk-pixbuf pango cairo wayland libnotify dbus bash	Desktop notification daemon
+duplicity	3.1.0-3	x86_64	800d12b95832be707a2a583360dc972a2c7b8c10790389f99f96ed4251074fdc	966766	python python-fasteners python-pexpect librsync gnupg bash	Encrypted incremental backups
+e2fsprogs	1.47.4-1	x86_64	787a7bd9e836dd9110a75d4d8ed942b1ecc3337b00324732072cd7abf809c4f7	779426	glibc util-linux	Tools for ext4 file systems
+eigen	5.0.1-3	x86_64	d29112c25b8434220ee1aa9950ad3c3cc33451ac53db588dfb0a26973b66f454	1335170	glibc gcc-libs	C++ linear algebra library
+elfutils	0.197-1	x86_64	41273cb97b366a3616a4ec9d532d84fa5bae6bca49aabe923d0c9bda9a4dfd0e	1164983	gcc-libs glibc zlib xz zstd bzip2	Library and tools for ELF files
+ell	0.83-1	x86_64	f212fa488b652338a99684861c808ed3ac8e56bdc1c8e6177ed750230c81824b	311442	glibc	Small library for network programs
+emacs	31.1-3	x86_64	8a15c66e706f31044272b2420e698159e878264634b42758073cb2932bddb194	53575925	glibc gcc-libs ncurses gnutls gmp libxml2 sqlite bash systemd-libs	Extensible terminal text editor
+emperor	1.0-18	x86_64	77f0e99d57d73201650259cd61071dc2a93a9d8a36bb878eb4d78564c9132589	19792	bash coreutils curl findutils gawk grep openssl sed tar util-linux zstd	Package manager
+enet	1.3.18-1	x86_64	2851f73fbbdcce6c95414a1a053bc7216511ae3cbd5abe75dfec0da96eb74fd6	38235	glibc	Reliable UDP networking library
+entr	5.9-1	x86_64	d7eebc8b4bae7186b1ca2873b928a5fa240a6a873e4adbb3e09ee08859aa8e2f	15222	glibc	Run commands when files change
+espeak-ng	1.52.0-3	x86_64	80ba39deb67d9e598906d619b7cdca51dc3cbe2f170d2a78f41488d9441ad5bf	8495567	glibc gcc-libs pcaudiolib libsonic	Speech synthesizer
+etckeeper	1.18.23-1	any	4cbde0c8b995d39f5fef74c6b7e427da4af8553d20aaef239a6fc2f31b367cda	18371	git bash coreutils perl	Track changes in /etc with Git
+ethtool	7.2-1	x86_64	e0340f5b1ee24e5fd1bbc210e0eaaba0b9045f80f4bd7c4b2850d3d9d76ab0d3	355898	glibc libmnl	Shows and changes settings of network cards
+exfatprogs	1.4.5-2	x86_64	abfde331a31297e4fd85faf12de9d15b526c9de89426aad0ab674fd7b4108edf	140409	glibc util-linux	Creates and checks exFAT on USB sticks and memory cards
+exiftool	13.68-2	x86_64	a137a1d10b6a2ae6c2b676425ca27f46e0a5d18b566ccda8ffff17650abce5bc	5448461	perl coreutils	Read and write image metadata
+exiv2	0.28.9-1	x86_64	03ea7f8072b17b1f9245c4f49da2327806336d7d23ae1545ce03bee47cfb52d9	1559500	brotli expat gcc-libs glibc inih zlib	Reads the details of photos
+exo	4.20.0-1	x86_64	75444c4e39cf5cf6fd19834839ed5f9ee32d0b0c1cab7ea3b78ac7c431796cdb	387227	glibc glib gtk3 libxfce4util libxfce4ui	Extensions for Xfce applications
+expat	2.11.0-1	x86_64	8640a07559d5e7de671d8d118ba6545ceb9727336f47fe28100aa20635519212	162291	glibc	XML library
+extra-cmake-modules	6.33.0-1	x86_64	d1d9f9454a47e37d346bc694eb0d5c0990b0086393b9fb542fa9ec1e3b0ed211	174914	cmake glibc	Extra modules and scripts for CMake
+eza	0.23.5-1	x86_64	18c2ad61890642fd345da1fb569498891db37e9da4dcb6ad068cc149392ef291	1100792	glibc gcc-libs openssl zlib zstd	eza command line utility
+fail2ban	1.1.1-3	x86_64	9b28f99f86119e3ead283415d0257424e84f296ce75e12e2775ea7fa606d85c9	244009	nftables python python-systemd systemd	Locks out computers that guess passwords
+fastfetch	2.73.1-3	x86_64	8ae91ff46ce4cbbf18e6fc4a118ba73b23fb5d35990fb294cf6bf4e3be5ed0de	871426	glibc hwdata zlib	Shows the system and its logo
+fcft	3.3.3-1	x86_64	80da6ee6e136a08ca7bdbf70740080ee11b60e8f6a375a95a2a0490b342d0de0	36000	fontconfig freetype glibc harfbuzz pixman utf8proc	Loads fonts for foot
+fd	10.5.2-1	x86_64	03e7a07b30d2cfc468400a84d5526e50b8ff364483171b7493d257f01c247b97	1333925	gcc-libs glibc	Finds files, simpler than find
+fdupes	2.4.0-1	x86_64	4c61959577abaa15fa9f8bb8281769b6b8fb5a7ecde7e2a050cef10e89154620	52363	glibc ncurses pcre2 sqlite	Find duplicate files
+ffmpeg	9.1-3	x86_64	a1f8daa0e6d00be44f9b53a52da34b42ca0d8d4967044c535cc68ae03a0a15fb	14185298	alsa-lib bzip2 curl dav1d fontconfig freetype fribidi glibc harfbuzz libass libdrm libpulse libva libvpx libwebp openh264 openssl opus xz zlib	Plays, records and converts almost every video and sound
+ffmpegthumbs	26.12.0-1	x86_64	6c758310f889b5d21dcd11ba8a273533bf7534b18237c062049299fbdc5c3eef	48895	ffmpeg gcc-libs glibc kconfig kcoreaddons kio qt6-base	Small pictures of videos in the file manager
+fftw	3.3.11-3	x86_64	09329478c9cdae85fcd8a580df13ad9283880a26a6e62f82e17e64e4f492a006	4871356	glibc bash	Discrete Fourier transform library
+file	5.48-1	x86_64	b85f7e79b43eda12ad89a0bad43caf27fd1b8adb9474fee58cc4acff60ba8427	497857	glibc zlib	Recognizes file types
+filelight	26.12.0-1	x86_64	58cd520672c6b05796338bbca4bbb914943f2418a3eceba4265d0720237abfd1	900152	gcc-libs glibc kcolorscheme kconfig kcoreaddons kcrash ki18n kio kirigami kirigami-addons kwidgetsaddons qqc2-desktop-style qt6-base qt6-declarative	Shows what fills the disk
+filesystem	1.0-6	x86_64	47cf803180d2bd8c994f14ff78e0e1d85dc91b55d6b966c1eb65ddc5ae9a2eda	2795	-	Directories and basic settings
+findutils	4.11.0-1	x86_64	3bf468f16f5d5321a1bcca41408ec2a16bd19337119197ec6d7339ea192f20ff	557584	glibc	Finds files
+fio	3.43-3	x86_64	4c3b248e24c1cb56fa6c2a7277767432d5e40bfcf85ee18ef1415e290815dcd2	568199	glibc gcc-libs zlib curl python bash coreutils	Flexible I/O benchmark
+fira-code	6.2-1	any	960449fd23b57c8475fdeaa2d2bb18fade3e1310cb930fab7b8553e5922c6ed0	463550	-	Monospace font with programming ligatures
+firefox	162.0.2-1	x86_64	06642b15effa78443a1faa8c5ebad81e46ce336851d5cafba682e06cabfd7c46	113811127	alsa-lib at-spi2-core cairo dbus dejavu-fonts ffmpeg fontconfig freetype gcc-libs gdk-pixbuf glib glibc gtk3 hicolor-icon-theme libpulse libx11 libxcb libxcomposite libxdamage libxext libxfixes libxrandr pango	Web browser, as built by Mozilla
+firmware-graphics	20261124-5	x86_64	97f8880c44d7d6dba832ddd77e41500eefa50a326fcd1d0f8909b621e08d905d	54274129	filesystem	Firmware for graphics from AMD and Intel, not free software
+firmware-network	20261124-5	x86_64	ab93df6b57f930438e955766ddae5936a7503fcc78bcfb38515003555b209438	2673874	filesystem	Firmware for wired network cards, not free software
+firmware-nvidia	20261124-5	x86_64	c1299f0114774688762b61f971e32a150887b007e90568f5954750a959b84d3e	113114545	filesystem	Firmware for graphics from NVIDIA, not free software
+firmware-sound	20261124-5	x86_64	b55b7157751b7326194a7ee0801470b63fa4d5c85ae488bf27f5be970571df76	9141557	filesystem	Firmware for sound chips, not free software
+firmware-sound-intel	2026.09.2-1	x86_64	0df4210cefed465001f1d44b4ce1a3ad5eb714b0a0c64073a6abbb537fce5cee	4061431	filesystem	Firmware for sound in newer Intel laptops, not free software
+firmware-wireless	20261124-5	x86_64	45179b7d70ebdca9c99403a6ea32f1b7cd546b7b5bdfd505d9fd15a0068ebfdc	113555403	filesystem wireless-regdb	Firmware for WiFi and Bluetooth, not free software
+firmware-wireless-intel	20261124-5	x86_64	9520b9fe7990daf1ee205c13f6f7fbdcbdb2cf2a5f4831404a68a5e5024331d6	136481375	filesystem wireless-regdb	Firmware for WiFi and Bluetooth from Intel, not free software
+flac	1.5.0-1	x86_64	be2607915c189f1fd9f90f236ab053511d97bb0828a6c6dcec644eb022af2073	771731	glibc gcc-libs libogg	Free lossless audio codec
+flameshot	15.0.0-2	x86_64	e927fa579184f8dee98014998822c78bc53fc564e753eda73116a2b5d682be13	1071300	glibc gcc-libs qt6-base qt6-svg	Screenshot utility for the desktop
+flatpak	1.18.6-1	x86_64	9921ca133a91d7a9c3947e37fd59e80d6997e6c356ab33ca1209bf93baa26af9	1998314	appstream bubblewrap curl dbus fuse3 gdk-pixbuf glib glibc gnupg gpgme json-glib libarchive libseccomp libxau libxml2 ostree polkit systemd-libs wayland xdg-dbus-proxy xdg-desktop-portal zstd	Programs from Flathub, each in a sandbox of its own
+flatpak-kcm	6.8.4-1	x86_64	d9a003b58237a6451f5d8599857102a8a826a83c185a3871e3f5407ad0a3266f	296679	flatpak gcc-libs glib glibc kcmutils kconfig kcoreaddons ki18n kirigami kitemmodels kservice qt6-base qt6-declarative	Rights of Flatpak programs in System Settings
+flex	2.6.4-1	x86_64	3899bbee94874f9e75f891f586fa356f42725bdf774cf2b42dd6137cb8ec3974	328367	glibc m4	Scanner generator
+fltk	1.3.11-4	x86_64	e31ea89db90346f4696a0c6841d8dfdf2abbf9478d760516d42ac07cdf4b4820	1267204	glibc gcc-libs cairo libjpeg-turbo libpng libx11 libxext libxft libxinerama mesa bash libsm	Cross platform C++ graphical toolkit
+fmt	12.2.1-1	x86_64	e84b388bddee37e52bcc5cf94fa1ef2f7eafe8f6b30c926120ca01bfdb37c0f3	217741	gcc-libs glibc	Formats text in C++
+font-util	1.4.2-1	x86_64	1e540e86956a915bb4d867e064d3ca1d17ef903cfbed2c450ccb6f2257768694	35280	perl	X.Org font build utilities
+fontconfig	2.18.4-1	x86_64	6956e515b883b57d771dce370d1701cc0a8713421d002957b36277e434733197	239805	expat freetype glibc	Finds the installed fonts
+foot	1.29.0-4	x86_64	cd114917b8f4a82753ffd9513773b80c8a3a48b77497523ca30e54ad2cc9e297	287937	dejavu-fonts fcft fontconfig glibc libxkbcommon ncurses pixman utf8proc wayland	Fast terminal for Wayland
+frameworkintegration	6.33.0-1	x86_64	b3973b68e7f8ed5fafece63b2795b37e0b6b1eb24cceccf47ec38f48b32ae73e	89876	gcc-libs glibc kcolorscheme kconfig ki18n kiconthemes knewstuff knotifications kwidgetsaddons qt6-base	Framework providing components to allow applications to integrate with a KDE Workspace
+freerdp	3.34.2-2	x86_64	76a5909efe28f5774d3459e4a7f92fbce8f72c3b9f6be5cf57c26efae10605e6	2625344	cjson gcc-libs glibc icu openssl opus systemd-libs zlib	Library for remote desktops with RDP
+freetds	1.5.14-1	x86_64	33f70ba623b9ceeb0aec95a96ab4a5431ebd96617960760c31c1cb79a8e151de	1453998	glibc openssl unixodbc readline	Tabular Data Stream client libraries
+freetype	2.15.0-1	x86_64	424733070314292e69bd7aaa4f561d9c7f8ae5060c69199b6215adfad33a9d30	586816	bzip2 glibc libpng zlib	Draws the letters of fonts
+fribidi	1.0.18-1	x86_64	24e7080d32ace7833f28b356d9498cab565214efe5f509f31e3eb7263b796cd5	51064	glibc	Text from right to left
+fuse3	3.18.3-1	x86_64	dd61de8ddc666fcc275794f4e3aa668974f812bb60cee505664421116f3f6b00	160058	glibc	File systems that normal programs provide
+fuzzel	1.15.1-2	x86_64	17c89b87b9cb84fdd2eb4b6fa6438fb73dd8ea0de8ba7ed189b7dee138894c6d	163832	fcft fontconfig glibc libpng libxkbcommon pixman wayland	Finds and starts programs
+gamemode	1.8.2-3	x86_64	70daba9220d3ba8988d5b3fd5691510065ae374aa64b45c28550c28358365043	87927	dbus systemd-libs inih glibc bash	Game performance optimization daemon and client
+garcon	4.20.0-1	x86_64	0faa035d865278572cf3f8e6d192f3dad2b7d41833c2529f7e7f2ef932bbef72	181173	glibc glib gtk3 libxfce4util libxfce4ui	Desktop menu library for Xfce
+gawk	5.4.2-1	x86_64	0c3d39f4de0ecf3d0a03b97ba316f775fc820dfa7f4f84638a41c5f303cca3da	1530228	glibc	Text processing language
+gcc	16.2.0-1	x86_64	5db682b5dd8c2b4dd4a595087f52086a50c287f8753c7dc1771546c3c04f7a20	84198536	glibc gcc-libs binutils zlib zstd	Compiler for C and C++
+gcc-libs	16.2.0-1	x86_64	2de3c3da9eb795ee9baee4b1f8a2642839aa5324da7770b4c0089b4f07d2e14e	1376228	glibc	Libraries that compiled programs need
+gdb	16.3-3	x86_64	2e0b305cf8556b7015ac662327e46387eccc09ccef1e4510be359ba8bc59f567	5933314	glibc gcc-libs expat gmp mpfr ncurses readline zlib zstd xz bash	GNU debugger
+gdbm	1.26-1	x86_64	2f910cd64c6716e96edd8e7ff7ee4c822cc7feb346bb904abc5a141d1d67550e	195805	glibc readline	Small database library
+gdk-pixbuf	2.44.8-1	x86_64	084890456abeefa2d00cec9fe4778c54b231322c4961570818001ac2b562e7b0	525464	glib glibc libjpeg-turbo libpng libtiff shared-mime-info	Loads pictures for GTK programs
+gettext	1.0-1	x86_64	a3f86b6420846f6a6ccfa1fecda66b10b8359a41ac0a0672b2b21aa828961839	5093683	glibc gcc-libs ncurses	Translations for programs
+git	2.98.0-1	x86_64	0f46348c93183ce50d230cda9c7a80b56cb40147eb6eae06cc05200bde1d3945	5829241	glibc curl expat openssl pcre2 perl zlib	Version control
+git-crypt	0.7.0-1	x86_64	965b0448a225dc4345ef1a636640c51979e97dbd22224903f4b1395d7752b76f	100751	glibc gcc-libs openssl git	Transparent file encryption for Git
+glew	2.3.1-2	x86_64	844b7a81ebbe29eca21bbc4531346490d99f4ee1adfd6bd92ae23d76e4b65c6b	367669	glibc mesa libx11 libxext libxmu libxi	OpenGL extension loader
+glfw	3.5.1-2	x86_64	4e3c15c672c4ee6782788cccd8a446954c105e31e7b28fd87f193e09ab6e0e0d	142859	glibc libx11 libxrandr libxinerama libxcursor libxi libxext	Window and input library
+glib	2.90.3-1	x86_64	1efb14440c25f32d676b14edce41570ad7e01e71128b9b6a31a1d4830839502b	3933215	elfutils glibc libffi pcre2 util-linux zlib	Base library of many desktop programs
+glib-networking	2.90.1-3	x86_64	d98969aa514f620dfa497e08179f129cd1e3630d45e89475c30a84d73e8b021e	176866	glibc glib gnutls libgcrypt ca-certificates	Network modules for GLib
+glibc	2.44-3	x86_64	7a85cc07c788ecbd097eca222dbd55f5d01edfe9215f5336dad0b935618839da	13029823	filesystem linux-headers	C library
+glibmm	2.90.0-1	x86_64	851aad9ec97ad8ed08b0efae0d78eab817f1e5bafbc3516bfd839f84309464d1	1354165	glib libsigc++	GLib C++ bindings
+glslang	1.4.370.0-1	x86_64	d18182cf3592f12c0861c59d1dce079dd4cd872e0f7e87c8cee05476f7cc9fc4	1664511	gcc-libs glibc spirv-tools	Compiler for graphics programs
+gmp	6.3.0-1	x86_64	8d31ff1fe8729eecba17ba5f13471b991a1f2cc4e3901fbd1f3f0fe1a70b96fd	480414	gcc-libs glibc	Calculates with numbers of any size
+gnuchess	6.3.0-2	x86_64	003f24a20a38e9ec8b0d19244b736165a6174472590a293bccfd3b63fe15f3cf	282932	glibc gcc-libs readline ncurses bash	Chess engine and terminal interface
+gnupg	2.5.25-1	x86_64	deda8b93b242aec19621b5dfaa76f7bfae08c64975cdf8f2fb12e18b24f4f4f9	3068594	bzip2 glibc gnutls libassuan libgcrypt libgpg-error libksba libusb npth pinentry readline sqlite zlib	Encrypts and signs files and messages
+gnutls	3.8.14-1	x86_64	b150f76c75595724827c5a9c2051843353f3f013c56c6143f5205679855a36cf	1406276	brotli ca-certificates gcc-libs glibc gmp libtasn1 libunistring nettle zlib zstd	Library for encrypted connections
+go	1.27.5-1	x86_64	2689d4c155c8d38ab8c91c33fe02c32951c9de18a4c4bd240bdf729327b73354	60267837	ca-certificates gcc glibc	Compiler for Go
+gperf	3.3-1	x86_64	59438cba5aa3f53a0ddabf5517b88b24ac1d5184fdc0d933dd23f944ed4d3f47	97287	glibc gcc-libs	Generator for hash functions
+gpgme	2.3.1-1	x86_64	3d26675290f4496b3da3a9e4efdc0785c420917763f1db07552c862bcdf812c5	363867	glibc gnupg libassuan libgpg-error	Library for using GnuPG
+graphene	1.10.8-1	x86_64	91fd06b444518d2379662f8128056cb2de59b7d77dc77e3b56d8acbf5ef9ec3a	73696	glib	graphene
+graphicsmagick	1.3.50-2	x86_64	659d91e04d5fe5c16f0017a453710d3795265b9a97d381ecd83bd2c6199a1675	3878450	glibc gcc-libs libjpeg-turbo libpng libtiff libwebp libxml2 freetype zlib bash	Image processing utilities
+grep	3.12-1	x86_64	ee116991276b2c0099789a2d14a0f79275af505123479257e4c6c8a363740c16	272159	glibc	Searches text
+grim	1.5.0-1	x86_64	bfcd4bd0145ef13205fc8ab0fc08c56fc63341e5c84f23dc7ccb87eb89724eb3	18458	glibc libpng pixman wayland	Takes pictures of the screen
+groff	1.25.0-1	x86_64	44aaf967ff57da7b47631ac017f9854a7d02196561faceb4a4df4bbffd11de62	5789635	gcc-libs glibc perl	Formats text and manual pages
+grpc	1.85.4-3	x86_64	1add3dff1c34473f3ff70928863081d84dfa48722ba304357bb57814ae354db1	11796717	glibc gcc-libs abseil-cpp c-ares protobuf re2 openssl zlib systemd-libs	Remote procedure call framework
+grub	2.16-1	x86_64	5ed67e5b6ba37e090c774eab491e3da88673a99bba045d33295d2b5b0e2bd802	547146	-	Boot loader for computers without UEFI
+gsl	2.8-2	x86_64	ac6a3f1ce83f23b4f79c618c3909af2a06175419ce76c19b86a66666bf205d81	1860962	glibc bash	GNU scientific library
+gst-plugins-base	1.28.10-1	x86_64	4519949eac15788289f5b563a297d8d908d6d54cf7e26c2ed46ef60ac40c4066	2137873	alsa-lib glib glibc gstreamer libdrm opus pango zlib	Basic parts of GStreamer
+gstreamer	1.28.10-1	x86_64	22714a370c161bc84e088af7903939f2afb0a37d28d415cc0d6e9a126d7c4d2e	1803594	glib glibc libcap	Moves video and sound between programs
+gtest	1.18.0-1	x86_64	fe7a51ba5a73b689ff5996266debc81e11680caa5e4517773b610f66240b61ae	444705	glibc gcc-libs	C++ testing framework
+gtk-layer-shell	0.10.1-1	x86_64	436881ca4a76e618613422c92f6a62ae9f3a18c22eb88cbd2cd4aa8a2463e356	85155	glib glibc gtk3 wayland	Lets GTK programs draw panels at the edge of the screen
+gtk-vnc	1.5.0-1	x86_64	4b6bbfb2ecf1433c475e085408a9a8c7ad03c26bc6c6a579e6496d48d61b8dd4	135530	glibc glib gtk3 gnutls libgcrypt libgpg-error libx11 zlib expat	GTK VNC client widget
+gtk3	3.24.52-1	x86_64	4a7abdcf7fee7f064b6b8d83fb3f508eff882657a29d01adcd7ea412c7ca14cd	9854897	at-spi2-core cairo dejavu-fonts desktop-file-utils fontconfig freetype fribidi gdk-pixbuf glib glibc harfbuzz hicolor-icon-theme libepoxy libx11 libxcomposite libxcursor libxdamage libxext libxfixes libxi libxinerama libxkbcommon libxrandr libxrender pango shared-mime-info wayland	Windows and buttons of many programs such as Firefox
+gtk4	4.24.2-2	x86_64	07be4802bd9c516f39452906562a14563d212e9a125584bd56bd493ee89596b5	11519781	glib graphene cairo pango gdk-pixbuf harfbuzz libepoxy libx11 libxext libxi libxinerama libxkbcommon wayland at-spi2-core fontconfig freetype libxcomposite libxcursor libxdamage libxfixes libxrandr	GTK toolkit
+gtkmm4	4.24.0-1	x86_64	ac6b407b3315c49ea4ac03d22131da122b436402dc50c3d54d3207b6c300781d	1994654	gtk4 glibmm cairomm pangomm gdk-pixbuf	GTK4 C++ bindings
+gwenview	26.12.0-1	x86_64	220a020fb4832537707c09549f74bcc10ad06e89c25e297c8dd7f2a1cc56cd07	7662701	baloo exiv2 gcc-libs glibc kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash kfilemetadata kguiaddons ki18n kiconthemes kimageannotator kio kitemmodels kitemviews kjobwidgets knotifications kparts kservice kwidgetsaddons kwindowsystem kxmlgui lcms2 libjpeg-turbo libpng libtiff libx11 plasma-activities qt6-base qt6-multimedia qt6-svg solid wayland	Shows and crops pictures
+gzip	1.15-1	x86_64	d52d04b941ba10cb5294eea933a15edadbeaad3fda7d0269474a8ede429d3014	109439	glibc bash	Compression program
+hack	3.003-1	any	cc4226728a50c9c36c2131160402ae5721b0fadc01de3f7d3aaba484ceeb54e0	414685	-	Monospace typeface for source code
+haproxy	3.5.2-1	x86_64	4bbbff0a9a30a3089d1937808190e7e041cf744f45fb9bde0d8102e8f6f7c1ac	2614307	glibc libxcrypt openssl pcre2 zlib	Shares connections between several servers
+harfbuzz	15.2.0-1	x86_64	1454763a75be0c7fb856f38f86068c41201b9639a55d85f9e3a11055e9623962	1925557	freetype gcc-libs glib glibc libpng zlib	Puts letters together to words
+hdf5	2.2.0-4	x86_64	09b79868ac58568320e296da90bbf6a2301ea6720d085c7df6437da85105e19b	5557080	glibc gcc-libs zlib bash coreutils pkgconf	Hierarchical data format library
+hdparm	9.65-1	x86_64	a48919d716bb370d8e1d9956f74c9e10657176d7bac845546a8d9b164c767ed8	81596	glibc	Settings and tests of disks
+help2man	1.49.3-1	x86_64	5ccb57c4e12676dd410c35f1fb5cc8d8f5590bc7d986bc703e7ceecc3ee5400d	26620	perl coreutils	Generate manual pages from program help
+hicolor-icon-theme	0.18-1	x86_64	9abae69734903d5bdeab3d5ea23ae471855c82f60f69b361742fcb8ac9dca4c6	19804	filesystem	Directories for the icons of programs
+hidapi	0.15.0-1	x86_64	c223dd1e1a26639c931a895546ec7d0159a58e2585fd25c3d61649f466a509be	48015	glibc libusb systemd-libs	USB HID access library
+highway	1.4.0-1	x86_64	9385eff5532ce420777a348fa12b94084e1faecad65c8f900b1fdfd3cafaea65	1493053	gcc-libs glibc	Library for fast calculations on many numbers at once
+hiredis	1.3.0-2	x86_64	f3b9b27a9a3bd11cb49e497af0685fbd7ae13723bad04d248de98c6cf8bc7304	67900	glibc gcc-libs openssl	C client for Redis
+htop	3.5.3-1	x86_64	eca5f7ffe6fdaa161b4a4dc1673f8285b7d28702681eac9b8c34d03c70e8130e	193531	glibc libcap ncurses	Shows running processes
+httpie	3.2.4-1	any	f25a882137bcdd471949f6f6a06f2385fd02fed188df7b66442c34d0b3919fed	86868	python python-pip python-charset-normalizer python-defusedxml python-requests python-pysocks python-pygments python-requests-toolbelt python-multidict python-setuptools python-rich	Command line HTTP client
+hunspell	1.7.6-1	x86_64	ced178a59eaf7403822305bddf92dc57b8950cbf70ad82b55123f30040035254	489005	gcc-libs glibc	Spell checker
+hunspell-es	2.9-4	any	e6bf1ecc40967be9ce947b402b42977bb616a748308058396cd2eb4b34940a7e	236594	hunspell	Spanish Hunspell dictionaries
+hwdata	0.414-1	x86_64	8a3d4cb954b5a805a86db2c506b2f5d7582c96c014b543dbf07a2cfce1cfa00e	1981326	filesystem	Names of PCI and USB devices
+iana-etc	20261218-1	x86_64	a671c0b18e09f3cd33cb1be9fc93af21341e3b34612458bcdff25c77bf9b38d3	127452	filesystem	Names of network protocols and services
+iceauth	1.0.11-1	x86_64	cf52092919feacf23fd420cb1791e380c7f186b448732290d2e4ea3b1529a559	17730	glibc libice libxau	Manage X11 ICE authentication records
+icu	78.3-1	x86_64	3d3cb73f53ae0705886fe50055916cfa8251696460c185028bed60acf7cc51d7	14196700	gcc-libs glibc	Unicode library
+iftop	1.0_pre4-1	x86_64	156194dce54c46ece67c2e2366eafd3576a23a910e60b407b8512e75637efb90	44654	glibc libpcap ncurses	Display bandwidth usage by connection
+iio-sensor-proxy	3.9-1	x86_64	2769544e328d7b6e94a1c4e30f3a278aefc4f1f19f1a0a643f39e241a2c76ae0	54113	glib glibc libgudev polkit systemd	Tells the desktop how a tablet is held and how bright the room is
+iir	1.11.1-1	x86_64	7905092a3ddee17adfa88ea0b2372da0a0fc4e1772e8abb9ada89486eccf9121	35930	glibc gcc-libs	Infinite impulse response filter library
+imagemagick	7.1.2.38-2	x86_64	3685a8d66ff39e88e94ca169e38dda434d63e3de4fc875a0ae464f5f247c0597	8721693	glibc gcc-libs libjpeg-turbo libpng libtiff libwebp libxml2 freetype zlib bash	Image processing tools and libraries
+imath	3.2.3-1	x86_64	958265ce9b3f0ccc7cfce5992654cfa1e4e6b7f13a0208915c20f68127db4f11	297621	glibc gcc-libs	Vector and matrix math library
+inih	63-1	x86_64	3c60bd365ae71ce5826e020e6fd350012a39efdf9f1438141c9f1175a970dedc	24120	gcc-libs glibc	Library that reads INI files
+initramfs	1.0-6	x86_64	e762d4941679332dbd9d8b40cfde4a67c559ebd98ccbec4b905e4af43437d5bb	5783	bash coreutils cryptsetup findutils gawk gcc-libs glibc gzip kbd sed util-linux zstd	Unlocks an encrypted system disk at the start
+inotify-tools	4.25.9.0-1	x86_64	c2361b7c405f22ed26982434935b58eea5f3100cf5ba6f152603df7495493d3d	119967	glibc gcc-libs	Monitor filesystem changes
+installer	1.0-28	x86_64	64084d7d57cecf622425de9effa80a2fd4bf57fe7dc0d93683e050ff429c5f87	11519	bash buffyboard coreutils cryptsetup dosfstools e2fsprogs emperor kbd util-linux	Text installer
+inter	4.1-1	any	d1729f1672b0f912e3c3bbf7b29cc6e05cfd47d1828118d5ab8bb0262dec414c	848769	-	Typeface for user interfaces
+intltool	0.51.0-2	x86_64	857d76b269677a0641ecf89dff2f7d56b50a5b7c4186c094e5b3eb089b886e80	43948	perl perl-xml-parser gettext bash	Translation tools for application resources
+inxi	3.3.39.1-2	x86_64	eac747e769396e5f72c61000ed7951922d5d916decf31ab52a63cc05f03c97df	396204	perl coreutils	Display system information
+ioping	1.3-1	x86_64	f62a131b6f24e7c3663dec28c3e6ce729601bdc0fb97de58ae4d11147e2200a1	31771	glibc	Measure storage latency
+iotop-c	1.33-2	x86_64	86a2a6ccc2c439d149d94d76ee1759e99e81c869293674a1995d961a5dd74700	79651	glibc ncurses	Monitor per-process disk I/O
+iperf	3.22.2-1	x86_64	0e9edb39635858915b1f0772e1dfb4582f178934360e4438768acd5de41b74e5	118663	glibc openssl	Measures the speed of a network
+ipmitool	1.8.19-2	x86_64	cf807cead5eca1068279be616e0c4952b10ce0d90aa52547cfc52c81200ae042	514692	glibc openssl readline systemd-libs	Controls the remote management of servers
+iproute2	7.4.0-1	x86_64	ae6fb7e86cf9fe29ecca9b21ed643acb7fabeaad4db109efb0fbae0d453ac862	1032011	glibc libcap elfutils libmnl zlib	Network tools
+iptables	1.8.13-2	x86_64	a4d491bdb4de5bd22f9398368e04c61862deab0ac44b0fbc71926d0eb67204b6	440392	glibc libmnl libnftnl bash	Packet filtering tools with nftables backend
+iputils	20250605-1	x86_64	ce89e1fc7aee78b75d1c7a7ab4efb631a5539fd1379ee5b69c89ce05c696d8fd	56732	glibc libcap	Tests network connections
+irqbalance	1.9.5-3	x86_64	70f084996265f095cfe485ae0da764e85243cc1dc3a4250ba8e77acd902b4952	56010	glibc glib libcap-ng	Distribute hardware interrupts across CPUs
+iso-codes	4.20.1-1	x86_64	eb523203112b8c1b8a539fbf9885541d8db9fcc2069665ce1759a577ce6a15e8	4984895	glibc	ISO country and language codes
+iw	6.17-2	x86_64	89f7c16630865336c02cd254e9ba6b6840557e06d974c09b2d10723d34e15c97	130664	glibc libnl	Configure wireless network interfaces
+iwd	3.12-4	x86_64	cb266134f689efdee7fc0c165be03d31b3c8c4eea582a3b9d83798b489935bc6	666684	dbus ell glibc readline	Connects to WiFi networks
+jansson	2.15.1-1	x86_64	55c062c84035d0557bb2f998394eb3efaa3872dfc5a878deb6b2e616b9c16e6b	68432	glibc	Library for JSON
+jbig2dec	0.20-1	x86_64	db21c066d87c5778f6aa34fe01043e7e337c1dbf7a7e82b079cb10ced3c2057f	86539	glibc libpng zlib	JBIG2 image decoding library
+jemalloc	5.4.0-1	x86_64	565c037fb9771f701703d15dbab31db301d09a242c21caf765297aa2b860a61b	356588	gcc-libs glibc	Memory management for programs with many threads
+jetbrains-mono	2.304-1	any	cf42caaaea23167356bd16ccebaa22c155c269fdd1084799fda51426c3a7c0de	811094	-	Monospace font for programming
+joe	4.8-1	x86_64	bec32908cb2fcb288dd24329ce3304bd652b2f648b954f28c9ad3c204f77c3e5	632183	glibc ncurses	Terminal text editor
+jq	1.8.2-2	x86_64	aba3b0d214f551e5590836e4d00421917b906d82d59bdba83331a67856ca4d56	253264	glibc oniguruma	Reads and changes JSON
+json-c	0.19-1	x86_64	5c1b8aa3250833de1b2e9e49284edb528e4644e6b89e70add246b2f1b33f51c7	67563	glibc	JSON library
+json-glib	1.10.8-1	x86_64	ac8bc6d2715f8063a434089cb72813033906c45de12230bae1c84027bc75ab45	169280	glib glibc	Reads and writes JSON for GLib programs
+kactivitymanagerd	6.8.4-1	x86_64	35451e22f15d263c1a7d007c3f36fc93320a3624f73eb37c50bf1bc5cc6359d6	282273	gcc-libs glibc kconfig kcoreaddons kcrash kglobalaccel ki18n kio kservice kxmlgui qt6-base	System service to manage user activities and track the usage patterns
+kanshi	1.9.0-1	x86_64	059ae6ae6ccfa2501aa98536cf5f74e4a6f08da5948967a039bd4ba826c6aa63	16529	glibc wayland libscfg	Wayland output configuration daemon
+karchive	6.33.0-1	x86_64	c880ea00852950df7dbaedc951058cccb6bac4f0e8423f705fde5c4e35c7552d	264330	bzip2 gcc-libs glibc openssl qt6-base xz zlib zstd	Qt addon providing access to numerous types of archives
+kate	26.12.0-1	x86_64	bfaa877ad4d0cd232ac142e23b3c1ec3188f78f96138c6692867d04afa5fc664	12668989	gcc-libs glibc karchive kbookmarks kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kguiaddons ki18n kiconthemes kio knewstuff kparts kservice ktexteditor kuserfeedback kwidgetsaddons kwindowsystem kxmlgui qt6-base syntax-highlighting	Text editor for programmers, and the small editor KWrite
+kauth	6.33.0-1	x86_64	70b311e94571a118703aad09c21a9ea01802e05598ad9c4e82544dcd3049afd0	151533	gcc-libs glibc kcoreaddons kwindowsystem polkit-qt qt6-base	Abstraction to system policy and authentication features
+kbd	2.10.0-1	x86_64	7a7c5665b908ab2479d9af5323c6f8943b7b5478f37d305464c7fe407b69c649	1198622	glibc pam	Keyboard layouts and console fonts
+kbookmarks	6.33.0-1	x86_64	e6095a8e6c96bc209096c33c75b625e2b08cbba06acc1506b202439e389c7a09	160927	gcc-libs glibc kconfig kcoreaddons kwidgetsaddons qt6-base	Support for bookmarks and the XBEL format
+kcalc	26.12.0-1	x86_64	8dcb901f3fe1b521e9966e53c240676a2bfc593afc500852ba430564f8740299	860851	gcc-libs glibc gmp kcolorscheme kconfig kconfigwidgets kcoreaddons kcrash kguiaddons ki18n kiconthemes knotifications kwidgetsaddons kxmlgui libmpc mpfr qt6-base	Calculator
+kcmutils	6.33.0-1	x86_64	5efca2d80a37e0aa3b2d6038361a8fe86c247fc96945a236ba146de9465d9c79	412350	gcc-libs glibc kconfig kconfigwidgets kcoreaddons kguiaddons ki18n kio kirigami kitemviews kservice kwidgetsaddons kxmlgui qt6-base qt6-declarative	Utilities for interacting with KCModules
+kcodecs	6.33.0-1	x86_64	48c9bfe3263530cf083b2cd7b3fdf034e08ad57d72ed00f86912d934d60ce46a	243036	gcc-libs glibc qt6-base	Provide a collection of methods to manipulate strings using various encodings
+kcolorpicker	0.3.1-1	x86_64	55bcfa8830259cd41cb37c3be2d7e6510cab6e739349534639e65f9f2ce5cb52	31826	gcc-libs glibc qt6-base	Button for choosing colours
+kcolorscheme	6.33.0-1	x86_64	300e8045f94a0333f5d6a694232030b6c2ac1de48c6168ff6af298f92c547f7b	89645	gcc-libs glibc kconfig kguiaddons ki18n qt6-base	Classes to read and interact with KColorScheme
+kcompletion	6.33.0-1	x86_64	32d301c90e2f8abcba1d30a69c41e1e9ca80c40cc520f0c3e857c2a7c8a3e689	176311	gcc-libs glibc kcodecs kconfig kwidgetsaddons qt6-base	Text completion helpers and widgets
+kconfig	6.33.0-1	x86_64	d724ed02cc7b71908615db12ed3085869660a78b7581c17da6d45c300858819f	704891	gcc-libs glibc qt6-base qt6-declarative	Configuration system
+kconfigwidgets	6.33.0-1	x86_64	4d24ddbe60fec5223c18980c281c8d9671a35006fca27820ecb5bc79116a1c5f	430333	gcc-libs glibc kcodecs kcolorscheme kconfig kcoreaddons ki18n kwidgetsaddons qt6-base	Widgets for KConfig
+kcoreaddons	6.33.0-2	x86_64	cd7dcc0d621a2123dd49783bc269fbcc5f02374ab06eab9cfe64af047e17f0be	721089	gcc-libs glibc qt6-base qt6-declarative systemd-libs util-linux	Addons to QtCore
+kcrash	6.33.0-1	x86_64	2cb4db59a8f966f4b45689f0b5c8acf16ab281609bbf9a4d3b5b2431ce8d3989	46255	gcc-libs glibc kcoreaddons libx11 qt6-base	Support for application crash analysis and bug report from apps
+kdbusaddons	6.33.0-1	x86_64	2216261738c2840cf816d7b12dfd3a84766f44b66ed47e9dfd2b60262d8d65df	101858	gcc-libs glibc qt6-base	Addons to QtDBus
+kde-cli-tools	6.8.4-1	x86_64	2f6c3e237767efb2b19f2e629088bc2e16f79ca76e19912229dee1bea2a8a32a	983748	bash gcc-libs glibc kcmutils kcompletion kconfig kcoreaddons kdesu ki18n kiconthemes kio kparts kservice kwidgetsaddons kwindowsystem qt6-base qt6-svg	Tools based on KDE Frameworks to better interact with the system
+kdeclarative	6.33.0-1	x86_64	6f101340991d354f1536fdef10aa16d530f848edb610a073219f578ce0683a7c	267522	gcc-libs glibc kconfig kglobalaccel kguiaddons ki18n kwidgetsaddons qt6-base qt6-declarative	Provides integration of QML and KDE Frameworks
+kdecoration	6.8.4-1	x86_64	9aea02bd8fb81ca53dc881ce910f1b441cf27e8d23d918152f032bdb198c84b2	132548	gcc-libs glibc ki18n qt6-base	Plugin based library to create window decorations
+kded	6.33.0-1	x86_64	6a88532113a85dbe59cad2ac1f269b35262deffce12d93a889136cb7292698e3	80844	gcc-libs glibc kconfig kcoreaddons kcrash kdbusaddons kservice qt6-base	Extensible deamon for providing system level services
+kdesu	6.33.0-1	x86_64	b681a279f33d9c28a59c553b571edc6623616d4fd191eb9b2d7be7ff24788633	102839	gcc-libs glibc kconfig kcoreaddons ki18n kpty libx11 qt6-base	Integration with su for elevated privileges
+kdnssd	6.33.0-1	x86_64	612867b3f7af13cb73b05dcf1098f6d86c1762c57060d025db8dcdd04a0b26a3	129066	avahi gcc-libs glibc qt6-base	KDE programs find services in the local network
+kdoctools	6.33.0-1	x86_64	3c59cd23b2e26af623683a6d026c183b27bd2bccd3ce4ab3ad2abe6f26691f7c	458006	docbook-xsl glibc karchive libxml2 libxslt qt6-base	Builds the manuals of KDE programs
+kdsoap	2.3.0-1	x86_64	a76e26a718d70c103849e14809ff6e53ba0aae5705503642b6a8e977a415575a	629693	gcc-libs glibc qt6-base	Library for SOAP services with Qt
+kdsoap-ws-discovery-client	0.4.0-1	x86_64	012577fee8ddc035595bfb8a047de9f0555d9ec09edbd76ac587d33622384efc	111387	gcc-libs glibc kdsoap qt6-base	Library that finds Windows computers in the network
+keyutils	1.6.3-1	x86_64	8cf1a0b1f4bc1175f2a1f7c37a73070079ca5b912f3f6f608ac4ea713a840c9d	92864	glibc	Manages keys inside the kernel
+kfilemetadata	6.33.0-1	x86_64	d86b90c599000ba428fb86fc98e04d0f60f6f1687d8ce9c0218a4635b8fc9d27	341142	exiv2 ffmpeg gcc-libs glibc karchive kcodecs kconfig kcoreaddons ki18n poppler qt6-base taglib	A library for extracting file metadata
+kglobalaccel	6.33.0-1	x86_64	7a5c448b86be9000d97f0598c4efcaeed45e0562d9e047ebf6e3089134499dea	135110	gcc-libs glibc qt6-base	Add support for global workspace shortcuts
+kglobalacceld	6.8.4-1	x86_64	1671c1676cce97ae5d66b54c45b1b3a7dab909a7117eba3b7ce26818d66c82ee	179851	gcc-libs glibc kconfig kcoreaddons kglobalaccel kio kjobwidgets kservice qt6-base	Daemon providing Global Keyboard Shortcut (Accelerator) functionality
+kguiaddons	6.33.0-2	x86_64	2a15ee729ff8184de581819e903df63d63eb7ccead7159a56cffa7b2164403a7	244672	gcc-libs glibc libx11 qt6-base qt6-declarative wayland	Addons to QtGui
+kholidays	6.33.0-2	x86_64	74484913a79e86c9b0a4c823551210760a76e1d6d38d54486845d8fd530ee5da	403088	gcc-libs glibc qt6-base qt6-declarative	KDE library for regional holiday information
+ki18n	6.33.0-2	x86_64	0c1107236cb326d50e1211bc8863d6a2dd20550d39d1352c526ccd23abf50012	3576867	gcc-libs glibc qt6-base qt6-declarative	Translations for KDE programs
+kiconthemes	6.33.0-1	x86_64	291a37f3d7de9c6dede3dfc1f962481e06e70cc79a4c103e6ea134f8ee6bd84c	243868	breeze-icons gcc-libs glibc karchive kcolorscheme kconfig ki18n kwidgetsaddons qt6-base qt6-svg	Support for icon themes
+kidletime	6.33.0-1	x86_64	e2cbdc66f20938f1010a2ebebd6e1e4748f4b6fa3c5ceccc30605d57a1181e87	86384	gcc-libs glibc qt6-base	Monitoring user activity
+kimageannotator	0.7.2-1	x86_64	90bcfb88cd82297340b4f8cfdace04f82ee420ee564cd68a2e21be5f283ae4b7	648993	gcc-libs glibc kcolorpicker libx11 qt6-base qt6-svg	Draws arrows and text on images
+kimageformats	6.33.0-2	x86_64	f8805a203e2b76329c7811ccad2a77bdc329cd2e00a8771f33d530215db5a0b7	544683	gcc-libs glibc karchive openjpeg2 qt6-base	Image format plugins for Qt 6
+kinfocenter	6.8.4-1	x86_64	4c89d2921ce2072e588edcf60690313deff93717f6fa2c339a5d126b49a41aac	1140431	bash gcc-libs glibc iproute2 kauth kcmutils kconfig kcoreaddons kdeclarative ki18n kio kirigami kservice libdisplay-info libdrm libglvnd libpulse libusb lm-sensors qt6-base qt6-declarative qt6-graphs solid systemd-libs systemsettings	A utility that provides information about a computer system
+kio	6.33.0-2	x86_64	7b582b5ba8109846722347d6a28127b3ff0aa6c7f89281ff69c1d6e6bc4fdf99	5064466	gcc-libs glibc karchive kbookmarks kcolorscheme kcompletion kconfig kcoreaddons kcrash kdbusaddons kdoctools kguiaddons ki18n kiconthemes kitemviews kjobwidgets kservice kwallet kwidgetsaddons kwindowsystem libxml2 libxslt qt6-base solid util-linux	Resource and network access abstraction
+kio-extras	26.12.0-2	x86_64	43c439d22fc0ce0855d32b72f307e612486aa6a51f9117b9b470693bc195053a	2020915	gcc-libs glibc karchive kcmutils kconfig kcoreaddons kdbusaddons kdnssd kdsoap-ws-discovery-client ki18n kio knotifications kservice kwidgetsaddons libkexiv2 libmtp libssh libtirpc libxcursor plasma-activities plasma-activities-stats qcoro qt6-base qt6-svg samba-libs solid syntax-highlighting taglib	Previews of files, and SFTP and more in the file manager
+kirigami	6.33.0-1	x86_64	1f200cf3dc4adf1de8a58301d9ca4e1575f25d869e7628f7a2db8f135605b787	1923328	gcc-libs glibc qt6-base qt6-declarative qt6-svg	A QtQuick based components set
+kirigami-addons	1.16.2-1	x86_64	15c4208f62829bf6a72f915769f6f0a32743a47edb893f3f73394541e607345c	3266577	gcc-libs glibc kcolorscheme kconfig kcoreaddons kcrash kglobalaccel kguiaddons ki18n kiconthemes kirigami kitemmodels ksvg qt6-base qt6-declarative qt6-multimedia sonnet	Add-ons for the Kirigami framework
+kitemmodels	6.33.0-2	x86_64	36776eee5adf1d106044099117f479a545db7250b15252df7da1a692477ee5b7	218771	gcc-libs glibc qt6-base qt6-declarative	Models for Qt Model/View system
+kitemviews	6.33.0-1	x86_64	facbfc8d2a049301850064bf16db23ff6b60fd3a0546a11c2c8163bb9432c153	172405	gcc-libs glibc qt6-base	Widget addons for Qt Model/View
+kjobwidgets	6.33.0-1	x86_64	24daa2a99b59cf26d01fff27e5b4a74aa800323816a3027563c4558c7e367273	195735	gcc-libs glibc kcoreaddons knotifications kwidgetsaddons qt6-base	Widgets for tracking KJob instances
+kmenuedit	6.8.4-1	x86_64	0f9a4b04ab651006bee7d7fa9b9b5ab8faeca590c96566bb24fe8f404ceaf46f	1142070	gcc-libs glibc kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kglobalaccel ki18n kiconthemes kio kitemviews kservice kwidgetsaddons kwindowsystem kxmlgui qt6-base sonnet	KDE menu editor
+kmod	34.4-1	x86_64	c0e9563b3c5b8dcc4270ce98de751dbbfe37f0d166c714341e3ffb2333cd6c26	121055	glibc zlib xz zstd openssl	Loads kernel modules
+knewstuff	6.33.0-1	x86_64	0f8a7976984cd302a7091162abb277ca7d9151952485815f221786b9dd3ced9b	961561	attica gcc-libs glibc karchive kcmutils kconfig kcoreaddons ki18n kirigami kpackage kwidgetsaddons qt6-base qt6-declarative syndication	Support for downloading application assets from the network
+knighttime	6.8.4-1	x86_64	0245890c317024d69447977c039170bf3fab43f1ad3b237798c456b3fe621700	106278	gcc-libs glibc kconfig kcoreaddons kdbusaddons kholidays qt6-base qt6-positioning	Helpers for scheduling the dark-light cycle
+knotifications	6.33.0-1	x86_64	fb84ee3d0fe51ce0876882ff1db12dec0adc36030409e5507131fb4276f440cb	163779	gcc-libs glibc kconfig libcanberra qt6-base	Abstraction for system notifications
+knotifyconfig	6.33.0-1	x86_64	f952cd51356d8eb01677efa52e8e128885cc6524ff6d234587ab6e3f4a3fcfb6	84466	gcc-libs glibc kconfig ki18n kio libcanberra qt6-base	Configuration system for KNotify
+konsole	26.12.0-1	x86_64	49d5b9459a4d1b4b9fea5d6fff2b78ef527bfa30f6e9e56a6976524b0947a3b6	2946787	bash gcc-libs glibc icu kbookmarks kcolorscheme kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kglobalaccel kguiaddons ki18n kiconthemes kio knewstuff knotifications knotifyconfig kparts kpty kservice ktextwidgets kwidgetsaddons kwindowsystem kxmlgui libssh libxkbcommon qt6-base qt6-multimedia	KDE terminal emulator
+kpackage	6.33.0-1	x86_64	7e5661d973c84d34df04b660675845778639854f3e2bb47c7977ad755057e031	229944	gcc-libs glibc karchive kcoreaddons ki18n qt6-base	Framework that lets applications manage user installable packages of non-binary assets
+kparts	6.33.0-1	x86_64	2ac51bde4ed58736f1f4240d8d20f0fae4b93c4eff192dbdaff26cf1d4211995	213973	gcc-libs glibc kconfig kcoreaddons ki18n kio kwidgetsaddons kxmlgui qt6-base	Document centric plugin system
+kpipewire	6.8.4-1	x86_64	dc448679f851bb835bd05b711a2d6f20083e9aeae5d68f0a5ae33768185919c8	234682	ffmpeg gcc-libs glibc kcoreaddons ki18n libdrm libepoxy libva mesa pipewire qt6-base qt6-declarative	Components relating to pipewire use in Plasma
+kpmcore	26.12.0-1	x86_64	c9d1e9083ce71bb2474ecc7ea9160ec8f37b4d41524807355836ac545aaeabd4	1096603	gcc-libs glibc kcoreaddons ki18n kwidgetsaddons polkit-qt qt6-base smartmontools util-linux	Works on disks for the partition manager
+kpty	6.33.0-1	x86_64	02ba1cda56c4007992d58350726cb56c9a396566766cc1723def7a78ae292228	69565	gcc-libs glibc kcoreaddons ki18n qt6-base	Pty abstraction
+kquickcharts	6.33.0-1	x86_64	25b8f1f56935399f1be70dda6ba3fc1b6bf328839b61a053cd115cd6edcb1ba8	272443	gcc-libs glibc kirigami qt6-base qt6-declarative	A QtQuick plugin providing high-performance charts
+kquickimageeditor	0.7.0.1-1	x86_64	9f65e98be78ea595ae3532f3f678f32aed226dcfb2e6ff8d06a2ccc1b7feb868	724172	gcc-libs glibc highway kconfig kirigami qt6-base qt6-declarative	Parts for programs that edit pictures
+krdp	6.8.4-2	x86_64	e02f0336879823b61ba38b51fa88e685874217e6cc989e6c52cf6505bc9d3fa2	350877	freerdp gcc-libs glibc kcmutils kconfig kcoreaddons kcrash kdbusaddons kguiaddons ki18n kirigami kirigami-addons kpipewire kstatusnotifieritem libei libxkbcommon openssl pam qt6-base qt6-declarative qt6-wayland qtkeychain systemd wayland xdg-desktop-portal-kde	Shows the desktop of KDE Plasma on another computer
+krunner	6.33.0-1	x86_64	f8643d5f85a03909d83a3a29b2c0e4bdfe24dfa21f3659d4f8bd7153a8649e68	276309	gcc-libs glibc kconfig kcoreaddons ki18n kitemmodels kwindowsystem qt6-base	Framework for providing different actions given a string query
+kscreen	6.8.4-1	x86_64	4edfac2e1747b78bc6e6fecf4d5dc09c424f643d3e0e1569b669111b17963be6	2185995	gcc-libs glibc kcmutils kconfig kcoreaddons kcrash ki18n kimageformats kirigami kitemmodels ksvg kwindowsystem layer-shell-qt libkscreen libplasma plasma5support qt6-base qt6-declarative wayland	KDE screen management software
+kscreenlocker	6.8.4-2	x86_64	4a74200c7580099761553e564fbcebe8eeb422655c290554e0c7479ee052e117	372857	gcc-libs glibc kcmutils kconfig kcoreaddons kcrash kdeclarative kglobalaccel ki18n kidletime kio kirigami knotifications kpackage ksvg kwindowsystem kxmlgui layer-shell-qt libkscreen libplasma pam qt6-base qt6-declarative	Library and components for secure lock screen architecture
+kservice	6.33.0-1	x86_64	82b79225df4e9f82c2687f29f4539a23379024a55784af65e04a5b17b3155c55	333914	gcc-libs glibc kconfig kcoreaddons ki18n qt6-base	Advanced plugin and service introspection
+kstatusnotifieritem	6.33.0-1	x86_64	acc609390dc51347b66e9526791d2de38cb427cb4ba84c8e30e2d347a73f0e65	175338	gcc-libs glibc kwindowsystem qt6-base	Implementation of Status Notifier Items
+ksvg	6.33.0-2	x86_64	b5639ef0532388ca09f8e58bb4f867af156e7311ffcbb984c806c0960556f33e	221579	gcc-libs glibc karchive kcolorscheme kconfig kcoreaddons kguiaddons kirigami qt6-base qt6-svg	Components for handling SVGs
+ksystemstats	6.8.4-1	x86_64	fc0f4cd0cc91927ee7c94617684148d264d0b16c3812277552774b906583fe9c	449040	gcc-libs glibc kcoreaddons kcrash ki18n kio libksysguard lm-sensors networkmanager-qt qt6-base solid	A plugin based system monitoring daemon
+ktexteditor	6.33.0-1	x86_64	81be7a6601fb9acfa1c3218ade26d57993f50b43f8f333f1130c354ee8b13aa8	3665964	gcc-libs glibc karchive kauth kcodecs kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kguiaddons ki18n kio kitemviews kparts kwidgetsaddons kxmlgui qt6-base qt6-declarative qt6-speech sonnet syntax-highlighting	Advanced embeddable text editor
+ktextwidgets	6.33.0-1	x86_64	5748b6eb799c46f4b6e028a8682385a91efac21748e5eb1c247f4c04e8f4eefd	370505	gcc-libs glibc kcompletion kconfig ki18n kwidgetsaddons qt6-base qt6-speech sonnet	Advanced text editing widgets
+kunitconversion	6.33.0-1	x86_64	74f1a1c32d770475c0529bd7d14860cb6d09d691872debb84bcc2ce5bf2e1a75	1415180	gcc-libs glibc ki18n qt6-base	Support for unit conversion
+kuserfeedback	6.33.0-2	x86_64	7c773a7eea0b74187e52f56679f9b2f1a53266ab44b7c2a030c379f6cc2907ac	390812	gcc-libs glibc qt6-base qt6-declarative	Framework for collecting user feedback for applications via telemetry and surveys
+kwallet	6.33.0-1	x86_64	2cb72009f235e75997771f656267911022c69096b3466d4d5fe15244693fe09d	621222	glibc kcolorscheme kconfig kcoreaddons kcrash kdbusaddons ki18n knotifications kwidgetsaddons kwindowsystem libgcrypt libsecret qca qt6-base	Stores passwords in an encrypted file
+kwallet-pam	6.8.4-1	x86_64	52a0f4a9e3094402f906b644401045ad69bafebf2a2548c176bed3f67dd38a4a	25013	bash glibc kwallet libgcrypt pam socat	Opens the wallet for passwords with the login
+kwayland	6.8.4-1	x86_64	9cced857c672e9a10aec29577d2b0b37300c4f2ebe021e3509212e2c1b5a0153	324648	gcc-libs glibc qt6-base wayland	Qt-style Client and Server library wrapper for the Wayland libraries
+kwidgetsaddons	6.33.0-1	x86_64	1bbc7f36daa071af879e00eb5b35caa5a4838d25b0cc0dc10d36c74f257e7c8e	2040360	gcc-libs glibc qt6-base	Addons to QtWidgets
+kwin	6.8.4-2	x86_64	775ea0910877db3b717775b6f1d83cc79d6a69f2d1592457cff9ac922e662a82	13072226	aurorae breeze gcc-libs glibc hwdata kauth kcmutils kcolorscheme kconfig kcoreaddons kcrash kdbusaddons kdeclarative kdecoration kglobalaccel kglobalacceld kguiaddons ki18n kidletime kirigami kitemmodels knewstuff knighttime knotifications kpackage kquickcharts krunner kscreenlocker kservice ksvg kwayland kwidgetsaddons kwindowsystem kxmlgui lcms2 libcanberra libdisplay-info libdrm libei libepoxy libevdev libinput libplasma libxcb libxcvt libxkbcommon mesa milou pipewire plasma-activities qt6-5compat qt6-base qt6-declarative qt6-svg qt6-tools systemd-libs vulkan-loader wayland wireplumber xcb-util-keysyms xcb-util-wm	Window manager of Plasma
+kwindowsystem	6.33.0-2	x86_64	7ed0fdd3fabd0ff0bf10b120a9981d4a4b82e5d783b059ecf68497e2236b9437	354519	gcc-libs glibc libx11 libxcb libxfixes qt6-base qt6-declarative wayland xcb-util-keysyms	Access to the windowing system
+kxmlgui	6.33.0-1	x86_64	f45800358720dd385680269e816ea2d34398c5c15eeee36d8839b3f5bf09603a	889427	gcc-libs glibc kconfig kconfigwidgets kcoreaddons kglobalaccel kguiaddons ki18n kiconthemes kitemviews kwidgetsaddons qt6-base	User configurable main windows
+labwc	0.20.3-4	x86_64	aad0753a1a0bac06733699a187ca71af92e6efbad71b18e91358d193d82750a0	288852	cairo glib glibc libinput libpng libxcb libxkbcommon libxml2 pango pixman wayland wlroots xcb-util-wm	Small Wayland desktop with windows
+lame	3.100-1	x86_64	12e58f01996dd3cfd36c92f2f111715c3bcb1d3fed09e7ec27b6caad16c128d9	287863	glibc ncurses	MP3 audio encoder
+layer-shell-qt	6.8.4-2	x86_64	f39d0661ad5bb8d6e45aac9e79d60a8e0354b7b35726bc0861a40d0264054d55	73381	gcc-libs glibc qt6-base qt6-declarative wayland	Qt component to allow applications to make use of the Wayland wl-layer-shell protocol
+lazygit	0.67.0-1	x86_64	64718bbd34931decbaebdb787725d36553a9ed0f8c949d056345c50e449abc21	6907422	glibc git	Terminal interface for Git
+lcms2	2.20-1	x86_64	d03f553d26b38a4d651cb0622cb2d88ae636a5edf0b221517e45d1fff9ec9f10	265645	glibc libjpeg-turbo libtiff	Correct colors for screens and printers
+leptonica	1.87.0-1	x86_64	b95500e01027598b0350d7713f7b8ff2ae2a726fae2fd2781454c908af17e985	1431418	glibc libjpeg-turbo libpng libtiff libwebp openjpeg2 zlib	Library that prepares pictures for reading their text
+less	710-1	x86_64	b98e22782ded22e3a574ef156b455c9f8696cf22814a1f2ad5b7f0097097fe04	193175	glibc ncurses	Shows text page by page
+libaio	0.3.113-1	x86_64	7ee0b19751cc7d5a015ea83d38d64dadbc8567c033196500851cdbe0ed2573eb	15292	glibc	Library for asynchronous input and output
+libaom	3.15.3-1	x86_64	201236669a6230638d7e1842ca5882fff15e2c2036c79af3a3ad2f962baae4b1	6678014	glibc gcc-libs	AV1 video codec library
+libapparmor	4.1.8-1	x86_64	86b9aabbf860bc6411259fb91f0bb2fb2e64bdc0f3bceee16ced50ecbb5761dc	80236	glibc	AppArmor library
+libarchive	3.8.12-1	x86_64	ef09c91049240a78bc1bb07e60603654cc4d5799a7ea3d899565511b8fe1e528	578627	acl bzip2 glibc libxml2 lz4 openssl xz zlib zstd	Reads and writes many kinds of archives
+libass	0.17.5-1	x86_64	8b1e70c843aa3019a7f756249f654297113038f6af82d8dfffbc6a0d0db2f480	142053	fontconfig freetype fribidi glibc harfbuzz libunibreak	Shows subtitles
+libassuan	3.0.0-2	x86_64	7029ea77db2bc4e5faec356e645527f3862d5a3aac24ad7e728fb03306ae21aa	71037	glibc libgpg-error	Library for talking to the programs of GnuPG
+libavif	1.4.2-1	x86_64	5c9b6fecc47b97549f86ff4f43fd1678ce5903c2317cc8e0152f961352b5581f	189718	glibc gcc-libs libaom	AVIF image encoding and decoding library
+libb2	0.98.1-2	x86_64	beb88f75d60932583aa892d4a7840c9a8284ee8d7e97defe6bf0bf4b4fc166c3	20828	glibc gcc-libs	BLAKE2 hashing library
+libblockdev	3.6.0-1	x86_64	f94c2742c2e9d170cd873ae6e23e6e1c5b060b3c984591c561a3d8f79c0253cf	208628	cryptsetup e2fsprogs glib glibc keyutils kmod libbytesize libnvme mdadm systemd-libs util-linux	Library for work on disks
+libbluray	1.5.0-1	x86_64	a6be0785baee74ddf8720a087d8ffca7bac65eab773b2275ff59cb2b4e15c2ac	182189	glibc libudfread fontconfig freetype libxml2	Blu-ray navigation library
+libbpf	1.8.0-1	x86_64	eacf9f2b45a7fd5e236ab60b561e0b3bd54747e1295ac9f622b04c4a665c7a52	330596	glibc elfutils zlib	Linux BPF object library
+libbsd	0.12.2-1	x86_64	e309573d9399d0694af31ab51511b63f68e04089c0beb0195182e064773ce4ee	119388	glibc libmd	BSD compatibility functions
+libburn	1.5.8-1	x86_64	8f38356293fdb18018c0f1d188b1af24ea4ddf60ae88726b1f4a380bddf23337	333116	glibc	Optical disc writing library
+libbytesize	2.12-1	x86_64	d5635542b3191cc8fe051474b8d924821dc8f2fdebc1989c17c10028d9d95350	29485	glibc gmp mpfr pcre2	Calculates with sizes of disks
+libcanberra	0.30-1	x86_64	1289856a48b0cefe88b410ffe950eee1cca321af7fd17be722243bd6815d66f8	77455	alsa-lib glibc libpulse libtool libvorbis sound-theme-freedesktop	Plays sounds for events
+libcap	2.78-1	x86_64	c4fb364380aa3abe025f9caa12988cb9fed005076fb378211b17aa3ac43924dc	89577	glibc	Library for capabilities
+libcap-ng	1.0-1	x86_64	c29a556e2662b4cf00576a9744eefd3b96354ffa869dcc6b87189d70494f28ef	85771	glibc	Library for the capabilities of processes
+libcbor	0.14.0-1	x86_64	c12b3b0b48b44b0a0cdad9d1fff26d7861f34c36d5207254e2405f9e4ab6672a	46738	glibc	Library for the data format CBOR
+libclc	23.1.7-1	x86_64	2af681dc4ca3f40459ea58c51539f5ee087fd3e2cbf6849dd7fb4bfe95e4a2c8	5769859	filesystem	Library for programs on graphics cards
+libcupsfilters	2.2.1-1	x86_64	d3715376e5298902d8125caee9d58d32e42e5e31672cd36d08b91df18cab63d9	616510	cups dbus fontconfig glibc lcms2 libjpeg-turbo libpng libtiff pdfio poppler zlib	Turns documents into the format of a printer
+libdaemon	0.14-1	x86_64	23832c4ffbef05b0ea6cafc0e18248847b00372f30cfdc2f59801e498794e315	30369	glibc	Library for programs that run in the background
+libde265	1.1.3-1	x86_64	1668eeed4d5e0dcbae1f407bbbe0ac7486cadb447e439177386715485ef7f79a	302247	glibc gcc-libs	HEVC video decoder library
+libdisplay-info	0.4.0-1	x86_64	baf3cdc96e54cfa20d202b824a49a82df337c5ae4a9866e5dfdcf18d7a2c34e4	138699	glibc	Reads what a screen can do
+libdotconf	1.4.1-1	x86_64	808b6cc6bde895c839cc66515e5404e01ea4affe88babdd414cf77a4db1667a9	45372	glibc	Configuration file parser
+libdrm	2.4.134-2	x86_64	3de4c2807a0e9ab3ee84b07b30bf909cd46190ead1fec90a26635e74e76f16ff	327283	glibc libpciaccess systemd-libs	Access to the graphics card
+libdvdnav	6.1.1-1	x86_64	97e94389887f15dbf58bf882d4baef9caeba4c64cd8d345e7e164d21af3c94c8	68132	glibc libdvdread	DVD navigation library
+libdvdread	6.1.3-1	x86_64	be7220a3b4f2af1a4a7fc1a2e94d64bcf2de2e20dded741726c6288307ec0ab9	116374	glibc	DVD video reading library
+libedit	20260512.3.1-2	x86_64	8c4b79ef20e200adc2352b24cd74cba0848433f6bf2cd5d56e54bc8d7a46353d	125005	glibc ncurses	BSD line editing library
+libei	1.6.0-1	x86_64	da0bc900684d9b9f82e1e175ad3cccfabc815480a89a6dc34d88f4b7f670408e	137369	glibc libevdev libxkbcommon systemd-libs	Lets programs send keys and mouse movements after a permission
+libepoxy	1.5.10-1	x86_64	d5a28e4b99d7b5b12ce99ea3111e5d319fac82d1e1d5ba82e8b659bb2c3ddd1f	378842	glibc libglvnd libx11	Finds the functions of OpenGL
+liberation-fonts	2.1.5-1	any	2cc28d17f415a4a3cbf5ddffdac0b02d2da8adb9561b3bd32d71f7411e50d023	1709347	-	Metric compatible serif sans and monospace fonts
+libev	4.33-2	x86_64	4a9e1ab394b706eaf0410abd35a5ae354ebee430b06928d829bef52b5eb4b4aa	121161	glibc	Event loop library
+libevdev	1.14.0-1	x86_64	bf07dfbfcb342cb4255f9d597339299dc16132639c7f81b07cd42996499518e0	70300	glibc	Reads input devices
+libevent	2.1.13-1	x86_64	b76e19b3c54bec9b97b6cf3fcc84f82c3c5d5d4f1679d42da541dd5eae36a81d	298909	glibc openssl	Library for event loops
+libffi	3.8.3-1	x86_64	ba475bdc41669337ea0c0e5a5f2044c78a16b4132e3f114063e3e1b26bea4736	61757	glibc	Library for calls between languages
+libfido2	1.17.0-2	x86_64	78151e3a763a480852bc7ff76f219b11ecaab52d3ae36ab2bfd7b6851e2baa8d	153787	glibc libcbor openssl systemd-libs zlib	Library for security keys
+libfontenc	1.1.10-1	x86_64	34bbbc0485acccc80409badf7c4ea441d3ab36009d54971831451b68977b98ec	16039	glibc zlib	X11 library for the encoding of fonts
+libfyaml	0.9.6-1	x86_64	0157f84cc4f3b5c5573a6bd694e9bc29d8eaada214516892e14f771873082edc	525768	glibc	Library for YAML
+libgcrypt	1.12.5-1	x86_64	4407edad79b60ed630a188120e57bbb60a18cd43c4d72b6f7de358411f73a0b9	753807	glibc libgpg-error	Encryption library of GnuPG
+libglvnd	1.7.1-1	x86_64	39b3a65eba27bff393559fdad7520e5b59cb3e6179f1cc920f7c322ce2fb3d6e	420900	glibc libx11 libxext	Chooses the OpenGL driver
+libgpg-error	1.62-1	x86_64	c5dfa8a4564773b697e000c20c24699892de675814b29ea50c44ce5f355aabab	263469	glibc	Error messages of the GnuPG programs
+libgtop	2.41.5-3	x86_64	1dc977d3351542518b48bf0de2b210f1d1759b9b1fd382528c18209746ee7ac8	197689	glibc glib libx11 libxau	System information library
+libgudev	238-1	x86_64	4b2f50ac153c240e5d64d6b0840b52fb0c024a5ed3df0ea7e300c4668f582cd4	28299	glib glibc systemd-libs	Library for devices
+libheif	1.23.7-2	x86_64	f70df1d1630aa8bed661074acc5e8d2ca05765a7b95966888ae1b83ef1ffc744	980465	glibc gcc-libs libde265 libjpeg-turbo libpng dav1d	HEIF image codec library
+libical	3.0.20-1	x86_64	21c89e3d3f9140ca75a8379cba9b17620bc9f0287a7c8cf63f64ae819fb3e46c	345200	gcc-libs glibc icu	Reads and writes calendar files
+libice	1.1.2-1	x86_64	cb2f197fa2836951945b1aa92608ff8f12123263268c6a2c5d81d952f66023be	57596	glibc xorgproto	X11 library for connections between programs
+libidn2	2.3.8-1	x86_64	47c65d42416d1d4ad30c292b7b48875a59a5b55835c9a8e24c3e4cd3b5d1d940	164294	glibc libunistring	Library for international names of domains
+libinput	1.33.1-1	x86_64	d831d063c521c8311ac8cb0dc92f4539b0913f49e487feb33b7a7876acceb1da	413762	glibc libevdev mtdev systemd-libs	Mouse, touchpad and keyboard
+libiscsi	1.19.0-2	x86_64	a08168b1a68c1cb67fbc2bf1921229d9b483d6746c1ec1fdbc0e631cf7f0f6aa	150339	glibc libgcrypt	iSCSI client library and tools
+libisofs	1.5.8-1	x86_64	dffd715e64da29787e40000f75b24067d0288ad22a2c6e4eb6e478ecf8f22f2b	339428	glibc acl zlib	ISO 9660 image creation library
+libjpeg-turbo	3.2.2-1	x86_64	5d39389f0e0c185124a43c44f6458a9c01cb99465018e797ec591b07adf5cb94	667339	glibc	Reads and writes JPEG pictures
+libkexiv2	26.12.0-1	x86_64	3e911e5b43571bf6c0764d7ccdece7fab2e7c4335cd817cea1a3399a8e283557	210081	exiv2 gcc-libs glibc qt6-base	Details of photos for KDE programs
+libksba	1.8.1-1	x86_64	258847c01d554ba4ad5bf3cb6b4092902364d00e97f9a5b7d80252f1e20ca43b	163418	glibc libgpg-error	Library for X.509 certificates
+libkscreen	6.8.4-1	x86_64	76937996d3d1d1ec0f75125c4b5f179b10c264c0393ac8825c861facb555a8cf	341070	gcc-libs glibc libxcb qt6-base wayland	KDE screen management software
+libksysguard	6.8.4-1	x86_64	f0bedfebb23f35e80c69241facd59a8d3021b27c81cc81f26a66bc1c20ff91d1	938026	gcc-libs glibc kauth kconfig kcoreaddons kdeclarative ki18n kirigami kitemmodels knewstuff kpackage kquickcharts kservice libdrm libnl libpcap lm-sensors qt6-5compat qt6-base qt6-declarative solid systemd-libs	Library to retrieve information on the current status of computer hardware
+libliftoff	0.5.0-1	x86_64	896024d8e9228971e39cccd5a785d23cd3389f67acb70aeb7481d7dde4327fd3	19721	glibc libdrm	Wayland library for KMS plane assignment
+liblouis	3.40.0-2	x86_64	1022311530df694af133527a821090b7eda57c27370c1d4c5cf31cb0bc460cd9	3192519	glibc bash perl python	Braille translation library
+libmaxminddb	1.13.3-1	x86_64	77283b8d9a057594601b2d1b3fe70f8db22bab6e807ffa86190597bbedc312bb	35230	glibc gcc-libs	Read MaxMind database files
+libmd	1.3.0-1	x86_64	2d9a5ed4ab3998a7cba44ffca0c2d66c496117abdb1a1b508b04b345a9eea74a	51971	glibc	Message digest functions
+libmemcached	1.1.4-1	x86_64	c984ed117fc6acea1f2f34687243421774eaddc6c77e0b9e279100227ac779e0	304313	glibc gcc-libs	C client for memcached
+libmicrohttpd	1.0.5-2	x86_64	8d6289d4baea80ae52505225849edb5c7b53b1174ca0e0e20f6317c6797a636d	278942	glibc gnutls	Embedded HTTP server library
+libmikmod	3.3.13-2	x86_64	f4539efb5c9028c5a3c04e171c3be1d6ba1781ec010f55273702792982a8fb25	183696	glibc alsa-lib bash	Module music playback library
+libmnl	1.0.5-1	x86_64	c0cccd11f24ba91fd42fb1fb2d23b4b5c5fe7e3bdc9a4efff99e36ab095dce8e	21222	glibc	Library for netlink
+libmodplug	0.8.9.0-1	x86_64	f5329574e0080b7bbba721da11ddad0e539475f46de65a451113c52522b465fb	201875	glibc gcc-libs	Module music playback library
+libmpc	1.4.1-1	x86_64	ce82d2783c17893f05be307a0cb05a582a1d8babedee458f705230dd51d9e758	104099	glibc gmp mpfr	Exact calculation with complex numbers
+libmpdclient	2.27-1	x86_64	9691336c16468c65ccb146dacca4e22e48fe8789b832a220cbac53fec38c809e	96555	glibc	Asynchronous client library for MPD
+libmtp	1.1.23-1	x86_64	e3b15fc57340a218b2c0d756488d52b4fded57548533a59cc8a2914c42a9932f	238184	glibc libusb	Library for files on phones and music players
+libndp	1.9-1	x86_64	ef7aed09c787089876b117ded5bd383c5fbb4f9e5b6c2809498b67d0af67f419	31396	glibc	Finds IPv6 routers
+libnfs	7.0.0-1	x86_64	bb54c2b3862acdf177a2eb0f716793a58722e13ba7cba3b0f3e621fa7f0dd68d	229892	glibc gnutls	NFS client library
+libnftnl	1.3.2-1	x86_64	8a30d32593c34216d31b86ace079f8802bb3656d804cc3f410b77465423265a8	96363	glibc libmnl	Library for firewall rules
+libnl	3.12.0-1	x86_64	777323440e6c119c0031a6641dcd3273360abf44e80ca8c081c70b9fba96f820	439573	glibc	Library for network settings of the kernel
+libnotify	0.8.9-1	x86_64	d6f57751fb10b860a686fead7cb310ca585dfcac0690a476cc93da9a35dbb6bd	42291	glibc glib gdk-pixbuf	Desktop notification client library
+libnvme	1.17-1	x86_64	a2cef91526692405d0d11ecf2d7651c994150965ee20622a0093d54b2be7ac0d	264829	glibc json-c openssl	Library for NVMe disks
+libogg	1.3.6-1	x86_64	9f9f988ab88d44f83b9e353c4e0e6890fe5407b7f6c098f6e838926ed0abc6b2	208477	glibc	Container format for sound and video
+libopenmpt	0.8.10-1	x86_64	6460ae468dd1ed0ef7612439b83a8646d65d6ef2c8d123174214b8dbccadf406	1456279	glibc gcc-libs flac libogg libpulse libsndfile libvorbis mpg123 portaudio zlib	Tracker music playback library
+libosinfo	1.12.0-2	x86_64	84e08199ade09b3a0b904fb111cc3513a3a3fb89f9e64b4a30311def497a0120	190468	glibc glib libsoup3 libxml2 libxslt	Operating system information library
+libpaper	2.2.8-1	x86_64	e9c9fe76b69ab20a471cdd736eef596697950a5447227d60dd36e4d698bbaf7d	54821	glibc	Paper size and format library
+libpcap	1.11.1-1	x86_64	f94a69afb71f7aec04d033cf602da35bbfedfde2be8e7d12b125763b84d422d8	235913	glibc	Library that captures network packets
+libpciaccess	0.19.1-1	x86_64	3e750e5026f59fe6a96dc3e85602a7f4e5929da2c1c25cb59eb54f3e27555281	24613	glibc zlib	Library that finds the cards in a computer
+libpipeline	1.5.8-1	x86_64	a05b215611bb067cab6767b360280aae7938b168ab833cc718354ef95b247fee	58667	glibc	Library that connects programs
+libplacebo	7.387.0-1	x86_64	b690236955b861c47a32d8277650bd095823c18fa18cc5e90645072f39f95a3c	634506	gcc-libs glibc glslang lcms2 vulkan-loader	Shows videos with the graphics card
+libplasma	6.8.4-1	x86_64	6b32767b321cbb2a1d044382f69849a32b527bbde5f042b226414433fced32f0	3253124	gcc-libs glibc kcolorscheme kconfig kcoreaddons kglobalaccel kguiaddons ki18n kiconthemes kio kirigami knotifications kpackage ksvg kwidgetsaddons kwindowsystem plasma-activities qt6-5compat qt6-base qt6-declarative wayland	Plasma library and runtime components
+libpng	1.6.59-2	x86_64	37d786f417dc2dfa929ea7b0ef21b2c46faaa3310ab8dbb611005ec4cb5401f9	255313	glibc zlib	PNG pictures
+libppd	2.1.1-1	x86_64	3bd5992096ce54371040d5192f63d7e0479dee4857f524d644c4e53d73ea121e	358396	cups gcc-libs glibc libcupsfilters poppler zlib	Library for the descriptions of older printers
+libpsl	0.21.5-4	x86_64	921fe03c0d1cf13d0a39c2eaf1c716548c33ed9b97fd1cf93d784b52d056d2c8	73783	glibc libidn2 libunistring python coreutils	Public suffix list library
+libpulse	17.0-1	x86_64	87b5ee1583c10ac5f22fbfc2ba0e3b81416af409b72939c361cd5f41cb244790	857885	dbus glib glibc libsndfile systemd-libs	Sound library that most programs use, with PipeWire behind it
+libqalculate	5.13.2-1	x86_64	2bbc97a6f3b2596464f8ac7e600ec2c027d7222d2957893e744d3e5b118d14ac	3230930	curl gcc-libs glibc gmp icu libxml2 mpfr readline	Calculator
+libretro-mgba	0.10.5-3	x86_64	b8f08028b5ca9df705c63996a326630887257969af890cd17a67f46f0b05ba53	514575	glibc gcc-libs zlib	Game Boy Advance libretro core
+librsvg	2.63.5-1	x86_64	b3901d56b698218f7a7ca7c71085b6d1f56b0b3b5f935ca7ab635c71c9365bab	2205143	cairo fontconfig freetype gcc-libs gdk-pixbuf glib glibc harfbuzz libxml2 pango	Draws SVG pictures and icons in GTK programs
+librsync	2.3.4-2	x86_64	5a9a59975b427e2faccbce154c9f7cac38e699386cf093cfc0adfa3a0feebee1	52226	glibc libb2 popt zlib	Remote delta compression library
+libsamplerate	0.2.2-1	x86_64	b4269ca4594fa6111546566d5d03260d77abf30199a081449c9fa67b5299187b	1419179	glibc	Audio sample rate conversion library
+libscfg	0.2.0-1	x86_64	678d839c8678950f9ddf062bc55ca0fb39e370ca8e727f40c6d09b81c6dec10d	7641	glibc	Configuration file format library
+libseccomp	2.6.2-1	x86_64	6b12b1c2cd6a19d4240fe0a31a602a61469e46bcaf5494e00e7abd99f31bf31c	93324	glibc	Library for system call filters
+libsecret	0.21.8.2-1	x86_64	7ac00b55c70d08369330ebd429f0922e53416d5a382ad049fe22cd8af90b83b2	193545	glib glibc libgcrypt	Library for storing passwords
+libsigc++	3.8.1-1	x86_64	96635a7333abd6ba8176b09f274f6e30b3a7d5608942c74246c8d330a0338ec2	57696	glibc gcc-libs	C++ callback library
+libslirp	4.9.8-1	x86_64	cd6cd1748299d3128d7fc8cb8fef8c71690a1d5edb8ba68f43c4f0d3a4d47dd6	84810	glibc glib	User mode network stack library
+libsm	1.2.6-1	x86_64	da20a688c002d7705db179feb7a03127a99050e45f18f54788f5efc8337bf1f0	21025	glibc libice util-linux	X11 library for sessions
+libsndfile	1.2.2-1	x86_64	572959e66ff9f0c2914bd6ae4369cd88ceb145f0a61a5534cb32fe4796326293	235370	glibc	Reads and writes sound files
+libsodium	1.0.22-1	x86_64	cac4acf5f0876201b26c32775733e4b819592072dbffa206682423df96b21fb4	249589	glibc	Library for encryption and signatures
+libsonic	0.2.0_p20260314-1	x86_64	f8f443720abbcc50b4d7b8d7d25a2ba17927146b12bc30a614c032c0d188224f	23373	glibc	Speech speed conversion library
+libsoup3	3.6.6-1	x86_64	9d40e0fe0903e8dfefdbc42f98003ac8f45470c40b12d5c0b23e0d4033444fd1	352880	glibc glib sqlite nghttp2 brotli libpsl glib-networking	HTTP client and server library
+libspng	0.7.4-1	x86_64	b65e1483af745c2d7ede8345c507098e152584592f9fb6b05c911e7990737741	54924	glibc zlib	PNG decoding library
+libssh	0.12.2-1	x86_64	fb6be05134ddb20ac12e1df03d462676bc12035e2c58ec59b61cdbfc3e8e114e	323546	glibc openssl zlib	Library for connections over SSH
+libssh2	1.11.1-1	x86_64	b7a6d750c54d9d36f0f464f28a1d03ad3bcb0fc5911b5aff533c53cb58f632c2	378197	glibc openssl zlib	SSH client library
+libtasn1	4.21.0-1	x86_64	ba82b9e6cf2a47f39cde015d8c93d23016f3bb0cd0ca89efb17de738e90e7123	106389	glibc	Library for the format of certificates
+libtermkey	0.22-1	x86_64	e4acf49996a982729076baead8166b94aaeac4064bccb2cf2e495100e45e4afd	50327	glibc unibilium	Terminal input decoding library
+libtheora	1.2.0-1	x86_64	6e1ebb3065d96048c61417c46a47e6c85d2a64efc909589449306e896390cfac	375690	glibc libogg libvorbis	Theora video codec library
+libtiff	4.7.2-1	x86_64	707946f0646f7094698e5637a40d4202e86d2ea756e61c7918f91c777550a7a6	510169	gcc-libs glibc libjpeg-turbo xz zlib zstd	Reads and writes TIFF pictures
+libtirpc	1.3.8-1	x86_64	1fcd24911a0f0db5d093d5b32a8b8d7ade881bd088bc93c080d7b0c16850e71f	140071	glibc	Library for remote procedure calls
+libtool	2.6.2-1	x86_64	a03a080e65293ddcd5c1bd98a8a8c4019bfd1b6acbe0b514900f055236c2dfe7	447930	bash glibc	Builds shared libraries on every system
+libtpms	0.10.3-1	x86_64	23c3038bc5bdbcefa3f565a123cc95bb24aaaf49bd4a289e753b3ce6b4e3efa4	437421	glibc openssl	Software TPM library
+libudfread	1.2.0-1	x86_64	e4c14e2f4852548ed29b0bc03285120e5d4663a990c0487835ab8f7156864c72	30412	glibc	UDF filesystem reader library
+libunibreak	7.0-1	x86_64	63db9b0e52c5e5b1a1b71c4412d57789de6d5718b0b78715ff3c107842ccf8f0	33602	glibc	Finds places for line breaks
+libunistring	1.5-1	x86_64	3e3173c41d85fd958ec6dd57876b3028c553de0776019c7ba964ee14aee49a08	838548	glibc	Library for text of all languages
+libunwind	1.8.3-2	x86_64	30a212aa5eabb44cc49403c6206e56a17b667a9128073a6ee5692182d06c4a06	76960	glibc xz zlib	Stack unwinding library
+liburcu	0.15.7-1	x86_64	2a1cb45172b500fc5d8ff009e9d7cdb5aad41852249810966173ca3b0d4a9d03	168002	glibc	Library for data shared between threads
+liburing	2.15-1	x86_64	c293f3fb26128538d4d02cab6a0cd3aff6c82c33c59ab42d770d9f41fb7ac2a5	169643	glibc	Library for fast input and output of Linux
+libusb	1.0.30-1	x86_64	a9a73751746f3a78d86eb64c308f28ca19e98fe23f36ce0428beeaefedb03091	93006	glibc systemd-libs	Library for USB devices
+libuv	1.53.0-1	x86_64	3ef32eeb4fc9add51a10a9e1dbd6d5670cc113ed820d74104813982b6fa091a7	144553	glibc	Input and output without waiting, used by Node.js
+libva	2.24.1-1	x86_64	a4d61bafd5336b110ff33c316ba01611d3d1b5bf6a1edbc6b930cb18c8e5f5ff	223402	glibc libdrm libx11 libxcb libxext libxfixes wayland	Plays videos with the help of the graphics card
+libvdpau	1.5-1	x86_64	e90a76822de2b7d94f0ef1fe3079557e9aa8ebbad1c322a8321f00cbf07a0875	68558	glibc libx11 libxext	Video decoding and presentation interface
+libvncserver	0.9.15-2	x86_64	a60fdce28dbb398c9e11caee4ccb007a3d85042d6d425fbc66d52b56796ec71d	306918	glibc libjpeg-turbo libpng zlib gnutls openssl libgcrypt	VNC server and client libraries
+libvorbis	1.3.7-1	x86_64	bedf391c6ee2e9ae8234f2f2804d9ae1489f18f3a648773aeac823ba14094f1d	351298	glibc libogg	Reads and writes Vorbis sound
+libvpx	1.17.0-2	x86_64	051cca1ac10b93e98470501b30ba8bf503f3f4b0b284fc6bd861fa81a60f8420	1374588	gcc-libs glibc	Plays and creates VP8 and VP9 videos
+libvterm	0.3.3-1	x86_64	8baad25b4bd01e2e1e37d33fc154cb6e75a48849f2399b85495874452edc41f8	59373	glibc	Terminal emulation library
+libwacom	2.20.1-1	x86_64	5be909df483ffbeea422d80c0199de9775dafc373b6f428f57cd727f4421a55b	191525	glib glibc libevdev libgudev	Describes graphics tablets
+libwebp	1.6.0-2	x86_64	2784b9569cede37241a39a2e4462f5efe7a735d8c5b7198a2cbda059597ac4df	530447	glibc libjpeg-turbo libpng libtiff	Reads and writes WebP pictures
+libwebsockets	4.3.5-4	x86_64	3c61ddf687a5ea0eb60866191e0eba73ee97aaadf959d8e60bdf809d2f698d92	398502	glibc openssl zlib libcap	WebSocket client and server library
+libwnck3	43.3-2	x86_64	7e608b4d4c17a5b64fb064b59efbd9585938900222bc22ae946bc9aff9334c54	421735	glibc glib gtk3 libx11 libxres libxres	X11 window navigation library
+libx11	1.8.14-1	x86_64	788206c2dd72a0e802b1af6a59df72222399b9f934d1f2c30b19306c1916bc35	1136869	glibc libxcb xorgproto	Library for X11 programs
+libxau	1.0.12-1	x86_64	2f72650b9b264917e2701deb1877de76aa2ae2c5798fa769cc56a317a2fd93d2	10119	glibc	X11 library for permissions
+libxaw	1.0.16-1	x86_64	2723a6a276cb6e75d20c4e42640f120150e8a942aaeef04d1618470de8c748b7	404669	glibc libx11 libxext libxmu libxt libxpm libxrender	X11 Athena widget library
+libxcb	1.17.0-1	x86_64	0cbc5fba06107e7ada502ca84ed5dac5eb030c4ad2f9cd756f92481018777a85	580352	glibc libxau libxdmcp	Small library for X11 programs
+libxcomposite	0.4.7-1	x86_64	9a1a9c397b4cfbe0c0ad6b0021dd51764f9cd6fcf2c38799b15eb44054c4fdc6	10374	glibc libx11 libxfixes	X11 library for window effects
+libxcrypt	4.5.2-1	x86_64	136bc03133c0b06d8f1c8893af22696c760de5702bd02cb2cbd8681129beb004	116645	glibc	Password hashing library
+libxcursor	1.2.3-1	x86_64	23ce6f76bde752e8d22b849dbb6ee7d0548a42d498406212a1fbacc51b8fc75a	36631	glibc libx11 libxfixes libxrender	X11 library for mouse pointers
+libxcvt	0.1.3-1	x86_64	bdd5fe2e76cad240c3abb71601c82538c463553aca348d1f3948bdedf8a8e936	9792	glibc	Calculates screen modes
+libxdamage	1.1.7-1	x86_64	55f2c4e05a1a3b78c2cde9f3435bd31b5ea9d5d300685f173bde3df9dbbbfdf5	6100	glibc libx11 libxfixes	X11 library that reports changed areas
+libxdmcp	1.1.5-1	x86_64	21e3af15992eefb8f6920000c9e29ce2ffeaee3b79a723e68f3527b40e566f09	13188	glibc	X11 library for logins over the network
+libxext	1.3.7-1	x86_64	e3c50cab3dac73fa9faf0fe5a03ee301d0085aff204ce019a7a07a0e1ac795ee	60729	glibc libx11	X11 library for extensions
+libxfce4ui	4.20.1-1	x86_64	46c51d8b180a9082ed3dda321ef629749721f86872b05c5f7d892fb632fc76b8	415793	glibc glib gtk3 libxfce4util xfconf libx11 libice libsm	User interface library for Xfce
+libxfce4util	4.20.1-2	x86_64	3bf0e5d9e8a7104782948b15bff425e669b138cba5f066b5fce70f3ad9670f61	121307	glibc glib	Utility library for Xfce
+libxfce4windowing	4.20.6-2	x86_64	2f9586745f82dbc88f855529d91553e16126876ebc176cfe6dd7e3368231eca8	132368	glibc glib gtk3 libwnck3 libdisplay-info libx11 libxrandr wayland wlr-protocols	Window management library for Xfce
+libxfixes	6.0.2-1	x86_64	4a56187efd7e23fdecc60f2db39e9b9a0ab1873ef21d563b6f352bff5dc79fd4	13403	glibc libx11	X11 library for regions and pointers
+libxfont2	2.0.10-1	x86_64	5b9b7f3c3050c82454b2a821df021f81ae89209b669b0c7c695ac5d8ac756deb	112745	freetype glibc libfontenc zlib	X11 library for fonts
+libxft	2.3.9-1	x86_64	21e03571242db338cc03a375309f2870171af4500ab8b91aafa79aece5012330	70028	fontconfig freetype glibc libx11 libxrender	X11 library for smooth text
+libxi	1.8.4-1	x86_64	3161b25a1d843cf4b6e766d8114a64ce2b0efadc40a24b53be98d1840ba29a25	81057	glibc libx11 libxext libxfixes	X11 library for input devices
+libxinerama	1.1.6-1	x86_64	8b219353a1e71658daf76290f0e222af803a4760d79aea20f13122b4964c0f29	8064	glibc libx11 libxext	X11 library for several screens
+libxkbcommon	1.13.3-2	x86_64	a3193e0ddc4ee71efa10a0be213b60a33f188ff2359158de71bf3ea28db7bac9	335778	glibc libxcb libxml2 xkeyboard-config	Reads keyboard layouts
+libxkbfile	1.2.0-1	x86_64	55116a9a42e51abedfb4e6528249f11705db6526dd350f41e9501e39b3a4b0e1	91264	glibc libx11	X11 library for keyboard layouts
+libxml2	2.15.4-1	x86_64	a12f103546c1a613c09233cd83f606239748c28e6c89bd23431c56764ce30dde	719357	glibc readline zlib	XML library
+libxmlb	0.3.30-1	x86_64	99c6f5096f0e9be8ff03ec17ddb54f343d28fed8fa6375fbbe15bf01ee07fa01	106160	glib glibc xz zstd	Library for fast searches in XML files
+libxmp	4.7.4-1	x86_64	6c3356efa2509e5188425d349fde6bf10dcaefe764d18cd8a99148d747a9ee05	372669	glibc	Module music playback library
+libxmu	1.3.1-1	x86_64	0d63f956b9a7c6f594065bcd7d78d0476c3d2561f7b9082a0b77e9c68b245f3e	71251	glibc libx11 libxext libxt	X11 library with small helpers
+libxpm	3.5.20-1	x86_64	e28bebbdba76b13236b8dc80d1446b6ef0c6dbc16b1761771e89ab322ec7accf	64119	glibc libx11 libxext libxcb	X11 pixmap library
+libxrandr	1.5.5-1	x86_64	c6acbf610757524b3c489eafdb9482989ecefd8fe9739e32159dac29c06a9801	28793	glibc libx11 libxext libxrender	X11 library for screens and their sizes
+libxrender	0.9.13-1	x86_64	026e2ad9aa5892002d52636718320c9c1ce7767febb3a518c5639df91c2fa842	32861	glibc libx11	X11 library for transparent drawing
+libxres	1.2.3-1	x86_64	6ecc5167e05e29dd85a89b6f80fe02ff3d9a276eb097ba55121bce4d6629ffd6	8839	glibc libx11 libxext	X11 resource extension library
+libxshmfence	1.3.3-1	x86_64	ea266a9b8319a050f325050b3570d0560f269504ca88f01f274a50b05cff4b41	4422	glibc	X11 library for shared memory
+libxslt	1.1.45-1	x86_64	9d0e178075c11d8a8fba0238ca0e726fc112104bbf256c49a98fe77a45d8657e	260917	glibc libxml2	Changes XML files with style sheets
+libxt	1.3.1-1	x86_64	40d60e3975d83ab2700ca52e83c08a5ebb02cccd363d85c25d69fefa7cdd130f	289548	glibc libice libsm libx11	X11 library for old programs
+libxtst	1.2.6-1	x86_64	255b670f3ef8091d0a16314bdc6d044a7d01bb6ba65d98ec1bc1c01a9697a6b5	18075	glibc libx11 libxext libxi	X11 library for tests and recorded input
+libxv	1.0.13-1	x86_64	22244f06a7ad0743821e16972440a9502c6add3d7ce8c6b69aa15a5089cdb306	23874	glibc libx11 libxext	X11 video extension library
+libxvmc	1.0.15-1	x86_64	1388c59c162a3047b79ce38e835a9ecb8ca3b313305822b2a6590613c60ed1f3	26165	glibc libxv libx11 libxext	X11 video motion compensation library
+libxxf86vm	1.1.7-1	x86_64	a3fddb7a4392073f9ec9b9aeeed0823c8a7ac656362bd5e06e2bcab2a28675b7	15523	glibc libx11 libxext	X11 library for video modes
+libyaml	0.2.7-1	x86_64	b9ff3d68c8621392fce16b4a5477d8f1e93e9981cc9580354c3743e475fd107f	69658	glibc	YAML parsing and emitting library
+libzip	1.12.1-1	x86_64	bd0febe3cfa50fee0edd7cce0acdca1c8c27e8dad5d4041d384d145e96c259a1	117346	bzip2 glibc openssl xz zlib zstd	Reads and writes zip files
+linux	6.18.71-3	x86_64	58e6ca19170e1eda0965da59dc9b65007095a8cd978a7c7ea3d9a12904b36a62	50069707	-	Kernel
+linux-firmware	20261124-5	x86_64	18c7cf60cf1d8cecb8de2f2668ba4d6a22706d72245884814d6325d564d475aa	565830841	filesystem firmware-graphics firmware-network firmware-nvidia firmware-sound firmware-wireless firmware-wireless-intel microcode-amd	All firmware for devices, not free software
+linux-headers	6.18.70-1	x86_64	064e5b4154a9b1a64d9161b396fb633f28983cb6cfcec2686b3251a8d283c4e9	1693757	-	Kernel headers for programs
+llama-cpp	1.2.0-1	x86_64	4ca872a64e8a20e70ccb11f306bd93f5acd35646e3e825c91611f8a905dc90a5	11661898	ca-certificates gcc-libs glibc openssl systemd	Runs language models on your own computer
+lld	23.1.7-1	x86_64	dadfaf91c1b772bf3c891ba483e99893eed5d89fadb92070be6cc38c2b50bf4b	11554841	gcc-libs glibc llvm-libs zlib zstd	Linker of LLVM, also for Windows programs
+llvm	23.1.7-2	x86_64	34f989a9abb83e6c30064886a5b256a458ed7cb67296728fff99ad085a048b63	157978513	gcc-libs glibc libffi llvm-libs zlib zstd	Compiler framework
+llvm-libs	23.1.7-2	x86_64	ab0655874a7c8d189e498a8c0570c089def25a1348063260089781df5b6b2c84	37723789	gcc-libs glibc libffi zlib zstd	Library of LLVM for graphics drivers
+lm-sensors	3.6.2-1	x86_64	76209642f687e76bb0a631a3efd6cd0daae906d4223b3ddf32ccf3cdc59d3f60	135051	glibc perl	Shows temperatures, fans and voltages
+lmdb	0.9.37-1	x86_64	41ba766896bf74cfacdd7db9ffcf210d611bcf60ccf6b32c40046295d984083a	103644	glibc	Small and fast database
+logrotate	3.22.0-2	x86_64	d5dc8ecd74c1bb632cbea7871fb089512d958d54a644dc4401730a9955a7d71f	58610	glibc popt systemd	Keeps log files from filling the disk
+lrzip	0.660-2	x86_64	c2d5fda585ff082109f51252c0f0d69900251197f7ce606b27aea365463ce4e3	196928	glibc gcc-libs bzip2 lz4 lzo zlib bash	Long range file compressor
+lshw	02.20-2	x86_64	bb9caa6977e38696e8b03df0a8fbdfed8d508cd77c9b893ba9bc2fae22c2f7f1	2345115	glibc gcc-libs zlib	Display hardware information
+lsof	4.99.7-2	x86_64	cfcb38b113db84eeef36cfc7cf0b7cf02ac499af7191abd5b63222c7c3683461	129882	glibc libtirpc	Lists open files and connections
+ltrace	0.7.3-1	x86_64	cd23df46aa53ccbd5dfbe5fa24dbabdfc821fe4a41f490ac2294db12439847d8	145070	glibc elfutils	Trace library calls
+lua	5.5.1-1	x86_64	2ae74c6f8be839f4f389914269b09f372c5e053cac134dff0888b10b2168ed73	251571	glibc readline	Small programming language
+lua-lpeg	1.1.0-1	x86_64	5670c2bbf3e3cdd07302c3e1b912c7695d528eca7962fb20d0e926c07adc282f	25795	luajit	Pattern matching for LuaJIT
+lua-luv	1.53.0.1-2	x86_64	b99e64a2f0085bd526e9e6204bbeaf68bee27faaaec9484599a21e962132c1f6	89112	luajit libuv	LuaJIT bindings for libuv
+lua52	5.2.4-1	x86_64	32ae8baf9b0aa27a6ed3fedc6f2068a82364f7efd23b588016ddc16938a06cfb	117424	glibc	Older version of Lua for programs that need it
+luajit	2.1_p20251030-1	x86_64	55f8458b547ca29f0601829919a95923391f0d62961e75f48dd5531684b1c834	488262	glibc gcc-libs	Just-in-time compiler for Lua
+lvm2	2.03.44-1	x86_64	f57b836f5247ed60e3dd52e0ce18f8302a87296281dc172ea1aaa38613af79aa	1981968	glibc libaio readline systemd-libs util-linux	Logical volumes that span several disks
+lxc	7.0.0-3	x86_64	7475f82eda84058d6da201b2a23ef062eea7b7c1a956fe7860848f48466538e3	5599758	glibc libcap libseccomp openssl bash gcc-libs	Linux container management tools
+lz4	1.11.1-1	x86_64	1a86772cf820d5a81b208cb1a847149f6e5d20b9217c1dfa0531c487336748cf	217313	glibc	Very fast compression
+lzip	1.26-1	x86_64	3de08de4d97ae041f49bbc261e7404e937c3076290447f88616ebe5a05e23a9f	103111	glibc gcc-libs	Lzip file compressor
+lzo	2.10-1	x86_64	6000fbdba2364e71793a856d410075f28cbb59f69395a2a936ae0238d2429577	99045	glibc	Fast compression library
+lzop	1.04-1	x86_64	9dc8d97a1c8581f8a3875a0eb906af35fef1348ad408983da2f92870cb786336	76098	glibc lzo	LZO file compressor
+m4	1.4.21-1	x86_64	917e55599f1607edaa1ad9ed463d7b82dc103aa33d294a3c3de0f15f116b36bf	313613	glibc	Macro processor
+make	4.4.1-1	x86_64	96626a5d282424ba6c541218b8c47779749372c6966688a6e094daccc73228c7	548933	glibc	Build tool
+mako	1.11.0-1	x86_64	f069ccf1b4e6e1e43f2c0ee4902ffe5c7aedfdeb48a35af23b7a562b3b4f97f8	54774	cairo glibc pango systemd-libs wayland	Shows notifications
+man-db	2.13.3-2	x86_64	63f2b4ee18535bae00f5beac98fcbf21ff8b9147e97a5de716016a72b659710a	350057	bash gdbm glibc groff gzip less libpipeline zlib	Shows manual pages
+man-pages	6.21-1	x86_64	cf746e72f97923498e07106a75d9c23efcd610dcbb52fdb58bb62eb758811dd0	1884870	filesystem	Manual pages for Linux programmers
+marder-backgrounds	0.1-4	x86_64	1aa51f60685b23d0d8fa5158d79ea3e7ddab8035d64388d94f1d7230cfdc13a2	6449589	filesystem	Backgrounds and name of MarderLinuxOS
+marder-desktop	0.1-16	x86_64	251762f116c81ea487b0b94d1163204ed3f9f643a9147b793eb317c34217fcbe	8138	alsa-utils bluez brightnessctl coreutils dejavu-fonts fastfetch foot fuzzel grim iio-sensor-proxy iwd labwc mako marder-backgrounds marder-view pipewire polkit sed slurp swaybg swayidle swaylock systemd wireless-regdb wireplumber wl-clipboard wlr-randr	Early desktop of MarderLinuxOS
+marder-engine	0.1.0.20261226-4	x86_64	f214ab76a145a05a709a57d7454c73e09854c2f399fefe354fa85c03b445e599	2354412	dejavu-fonts gcc-libs glibc libx11 libxcursor libxkbcommon	Experimental web browser with an engine of its own
+marder-light	0.1-9	x86_64	4de57ea35a0f0b585bdaa7d137979a83a59591b220b8acb97dbb380a80d9eca2	7805	ark breeze-icons discover dolphin firefox flatpak gwenview kate layer-shell-qt marder-desktop mpv noto-emoji nss-mdns plasma-integration polkit-kde-agent python sddm sfwbar steam-devices udisks2 vulkan-loader wvkbd xdg-desktop-portal xdg-desktop-portal-kde xdg-desktop-portal-wlr xdg-user-dirs xdg-utils xwayland zram	The light desktop of MarderLinuxOS, for computers with little memory
+marder-plasma	0.1-11	x86_64	f47176ea6cdd1729f7b9a69af5b3af990967f63aff957f279268e8b028d3eb82	637477	accountsservice alsa-utils ark bluedevil bluez breeze breeze-icons cups cups-filters dejavu-fonts discover dolphin fastfetch ffmpegthumbs filelight firefox flatpak flatpak-kcm gwenview iio-sensor-proxy iwd kate kcalc kde-cli-tools kinfocenter kio-extras kmenuedit konsole krdp kscreen kwallet-pam kwin marder-backgrounds marder-view mesa mpv networkmanager noto-emoji nss-mdns okular partitionmanager pciutils pipewire plasma-desktop plasma-disks plasma-keyboard plasma-nm plasma-pa plasma-systemmonitor plasma-workspace polkit-kde-agent powerdevil print-manager sddm spectacle steam-devices systemsettings udisks2 upower vulkan-loader wireless-regdb wireplumber xdg-desktop-portal xdg-desktop-portal-kde xdg-user-dirs xdg-utils xwayland zram	Look of MarderLinuxOS for KDE Plasma
+marder-view	0.1-2	x86_64	db2c15c6adb062909bd3e5a1865f991c246d22585e8aac86d50befbfd179958d	2319	openssl procps	Shows your desktop on another computer through SSH
+mariadb	13.1.2-3	x86_64	1048960f89db04732e88f1d9e7c2b319dc17899de6645af959c77d8cb4693f34	51515350	bash bzip2 coreutils curl gcc-libs glibc libaio liburing libxcrypt libxml2 lz4 lzo ncurses openssl pam pcre2 systemd-libs xz zlib zstd	Database server, compatible with MySQL
+mc	4.8.33-2	x86_64	83df5e19313104a99cdd37d2e74a07aa5f0dd097f87676df4bc25de3f72010cb	682565	glibc glib ncurses bash	Terminal file manager
+md4c	0.6.0-1	x86_64	eea63a616e8cdab118c480258f75ee4b426dd0f511b8cac689014b57230a59f4	98137	glibc	Reads Markdown
+mdadm	4.6-1	x86_64	2a0e9706fa692a346253a9ef279024ba995455c5f0594bbff4278ead400a1580	453701	glibc systemd-libs	Manages software RAID
+memcached	1.6.47-1	x86_64	fd69bfd650ed6d9d4db8c73693f174026f90b7b825a4b8ea35a065e4d54e7a74	203346	glibc libevent libseccomp openssl	Data store in memory for websites
+mesa	26.3.3-2	x86_64	af673854ce45ff0c9e4e33f02202e222756d49e67d1d47b4c60f3401834dc284	28401426	elfutils expat gcc-libs glibc libdisplay-info libdrm libglvnd libx11 libxcb libxext libxshmfence libxxf86vm llvm-libs spirv-tools wayland xcb-util-keysyms zlib zstd	Graphics drivers for OpenGL and Vulkan
+meson	1.13.1-1	x86_64	e2e4be7792a087741e48cc660c2295d12daadb63784b80aca3d562e0e63eaa3b	820375	python ninja	Build tool
+mgba	0.10.5-2	x86_64	12a5e63506dae021337cad4ad476290ea2f4a277e6aabbf94f448035ab4c2b4b	949480	sdl2-compat libpng zlib glibc gcc-libs	Game Boy Advance emulator
+microcode	1.0-2	x86_64	b61ade4b92bad8452619c9347cc755f121b12673160ef6092fdccbae3df77bb0	1452	bash coreutils grep sed	Loads updates for the processor at the start
+microcode-amd	20261124-5	x86_64	fb44af6fef5d58a99e028105c8faf2033034b808198e9372ea2e01f5ae6d5e77	387729	microcode	Updates for processors from AMD, not free software
+microcode-intel	20261110-1	x86_64	a3e29e6bbad204e1a873c35a0574c3c2c398fe31f29806c409f784a135d05f3b	14874070	microcode	Updates for processors from Intel, not free software
+milou	6.8.4-1	x86_64	31830340605473e53f4c29abe04e4eca4c729b93cedc76405f98713e854cfb77	172688	gcc-libs glibc kconfig kcoreaddons kirigami krunner ksvg libplasma qt6-base qt6-declarative	A dedicated search application built on top of Baloo
+modemmanager	1.24.2-1	x86_64	acdd59cee96cd3cf929b18d8bbe3bbbc85e0a4b980e3d23ac9d945f227149fac	1360985	dbus glib glibc libgudev polkit systemd-libs	Mobile internet through a modem
+modemmanager-qt	6.33.0-1	x86_64	b2a4c7d1ec8f2158a7e136a3bbec06e51f92987509dfc8c25e23d54d1dbdbf03	367516	gcc-libs glibc qt6-base	Mobile internet for KDE programs
+mosquitto	2.1.2-1	x86_64	5153b6bd32668abe6e4c9fb6230b5e12e72e2baf5daeafa0b267ca10250fc970	445284	cjson gcc-libs glibc openssl sqlite systemd-libs	Messages between devices of a smart home (MQTT)
+mpfr	4.2.2-1	x86_64	746d2d8788c86af0b92b27bcdc642f27350f8e4a818965415f53aff743676d19	475387	glibc gmp	Calculates with exact decimal numbers
+mpg123	1.33.7-1	x86_64	0c4679641c9d66a2329d2db3cbc01f7e3d27bb9502734c72dd6480548650cc43	519243	glibc alsa-lib	MPEG audio decoder library
+mpv	0.42.0-2	x86_64	f5846977a672bc2150e909b2cc10f43dcc43fe60da41932c617f9ec0fea182db	1456873	alsa-lib curl ffmpeg glibc hicolor-icon-theme lcms2 libarchive libass libdisplay-info libdrm libglvnd libjpeg-turbo libplacebo libpulse libva libxkbcommon lua52 mesa pipewire vulkan-loader wayland zlib	Plays videos and music
+msgpack-c	7.0.2-1	x86_64	4b5207d769474db7a431e996efbbfec4ea53d2679436783b74e7890b0d386ad5	33597	glibc gcc-libs	MessagePack library for C
+mtdev	1.1.7-1	x86_64	9aad231fdc25ea89af7b9d46b9515722673213788d4d94b72914aed24537257c	18409	glibc	Touch input of older devices
+mtr	0.96-2	x86_64	574c25755950a536a8307cfeaa824bdeef6c6aae3ee1d701d3afc7831d59c773	67877	glibc libcap ncurses	Shows every step to a server and its delay
+multitail	7.1.6-3	x86_64	257cab129e31841115322a69592ea95d0313058d323cb481be90e502cba11d50	160483	glibc ncurses	Monitor multiple log files
+nano	9.4-1	x86_64	f72b9d667ca64f376df4593085b744d623244cfef642ccb8a0bb59fa2edc13fb	712498	file glibc ncurses	Text editor
+nasm	3.02-1	x86_64	a547e02dddb1d29fd810cc1ddfd9c58852020978e8ebda23634b69e2be6b180a	606014	glibc zlib	Assembler for fast parts of media programs
+ncdu	1.22-1	x86_64	468bb9f55fb48f7a5bc79b5a67c10c49b0f2b2909de4f4d126c4b12131205370	53668	glibc ncurses	Disk usage analyzer
+ncmpcpp	0.10.1-2	x86_64	1fdbd7dc4f7d09293b94dd4662de836b2f8c6e4144a774e591c1d3bc507fb384	1013393	glibc boost icu libmpdclient ncurses curl readline	Terminal client for Music Player Daemon
+ncurses	6.6-1	x86_64	9afbe554c7c5c2debb978bc7123b00242e2e8ebd8139ac2baa567fef53ea64c8	973735	glibc	Library for text interfaces
+neatvnc	1.0.4-1	x86_64	5bbc9a1e5e9d992559b5494243db91b99483974bb7f0772d5f194eb489b553ea	82240	aml glibc libjpeg-turbo pixman zlib	Library for VNC servers
+neovim	0.12.2-2	x86_64	e9009299b5c7860563ad34504b114d5a4be045ebe6ab4a7aa5c5c322e03336e5	7781779	glibc gcc-libs luajit libuv msgpack-c utf8proc tree-sitter unibilium libtermkey libvterm lua-luv lua-lpeg bash	Extensible terminal editor
+netavark	2.1.0-1	x86_64	9b3a8b696f6f14d974219c1d0cb6d5a7b5b13433c015c3307b9288ef4b864560	3574786	aardvark-dns gcc-libs glibc nftables	Networks for containers
+netcdf	4.10.1-4	x86_64	3e3a954f2d78d80f6505fac50529ebe250acc609fd7a2731834efd708eaef98f	751020	glibc hdf5 zlib zstd bzip2 libxml2	Network Common Data Form library
+nethogs	0.8.8-1	x86_64	e04df0a1ce96850024c9469d0c5d3c4e2ea1998f439b1c2de2dfb961499a790f	50253	glibc gcc-libs libpcap ncurses	Display network usage by process
+nettle	4.0-1	x86_64	912860c3a47b4484feb4de66e928ff9edf43bd6b9b2dfb9153c634f12cef137a	432842	glibc gmp	Library for encryption
+networkmanager	1.58.1-3	x86_64	9a2b9c8f962f2e4e0e5a5bc551e2c66f82cedbd51962e8e23f6077a5d1f7da7d	4785257	curl dbus glib glibc gnutls iwd libndp polkit readline systemd systemd-libs	Manages WiFi and network connections on the desktop
+networkmanager-qt	6.33.0-2	x86_64	7528b6131e9b8eebe2c7bdfc2b391b5f3773a5719c41c66adfe01b3b63eb8c49	669932	glibc networkmanager qt6-base qt6-declarative	NetworkManager for Qt programs
+nfs-utils	3.2.1-4	x86_64	8fb52f983cd55479b969b492e3a43ab7e1d3eb1984b3aba2df5ca4a8b0374ac9	485964	glibc keyutils libcap libevent libnl libtirpc libxml2 sqlite util-linux	Shares directories in the network with NFS 4
+nftables	1.1.7-3	x86_64	6992f297b847254609cb8b47ebc80b15620abb344a35f61a223f64e37421d73d	458022	glibc jansson libmnl libnftnl	Firewall
+nghttp2	1.72.0-1	x86_64	bad15aff2ae7a686f9f6e31c16ebe5c21a874d22a03964bd9565374b7a0d093c	169363	glibc	Library for HTTP/2
+nghttp3	1.19.0-1	x86_64	6fd7f99c870ef940c798e59d514e40d339b47855d2396f5854b345259cc51052	145042	glibc	HTTP/3 protocol library
+nginx	1.30.9-3	x86_64	3a1cad1ce20ecf7b89a348ccd76f3cdb210c0d22ee4375c742e43cbe5c15b7b9	664526	glibc libxcrypt logrotate openssl pcre2 zlib	Web server
+ngtcp2	1.26.0-1	x86_64	8acfba61efe87230e8fec9d446e67b1d609cde60bc01d3d56feaa05d8a778df5	237795	glibc openssl	QUIC protocol library
+ninja	1.13.2-1	x86_64	1ed2a40468cda503593d9d0fdd06e9235abc741ba5e3f165091be19ba15d3431	172250	glibc gcc-libs	Build tool
+nload	0.7.4-1	x86_64	c5bffc3f331f92f2d3d53442dd2b2a77989fdc4df44a8d4e95edc236f59665cb	89407	glibc gcc-libs ncurses	Display network traffic
+nlohmann-json	3.12.0-1	any	ea5fcef743835d44501cbd09de26dbf295af994ff25c08122b92b05081f0ee03	144185	-	JSON library for C++
+nmap	7.993-1	x86_64	4a17ad469a3ddbce04d629a1d80625108d1797fc5c28129c135d07285b9e1515	6965368	gcc-libs glibc libpcap openssl pcre2 zlib	Finds computers and open ports in your network
+nnn	5.2-1	x86_64	aca57e0e51931edc218b5332440b0cdd55925081b12d0df84c7589b1fe40b228	86831	glibc ncurses readline	Terminal file manager
+nodejs	26.15.1-1	x86_64	ab9276776c4df50f26d5a176198abd38e82bff31d23d2c83d26af8f60fb19d26	25413937	brotli gcc-libs glibc icu libuv openssl zlib zstd	JavaScript on the server, with npm
+noto-emoji	2.051-1	x86_64	99c3f2d451c016d4f6d69568fc248b64c4e61f6776f243a1816ed0746cb2cf3d	9707947	fontconfig	Coloured emoji
+npth	1.8-1	x86_64	7ab817a5cd8766089b7a24e8627e88261415dfacf49927f25a99d4cc4dd9f7e2	23770	glibc	Threads library of GnuPG
+nss-mdns	0.15.1-1	x86_64	59e5a06d7386deefc50aeda0affb9e2e6d0808bf5f359b17ca4c782e58cc80d9	21870	avahi glibc	Programs find devices by names that end with .local
+ntfs-3g	2026.11.30-2	x86_64	2ca72f4fa525bbaf9daba66ccdcbb3d8d56ad737d47f4ccf8816efa3afd65dd3	654410	glibc util-linux	Disks of Windows: check, repair and create NTFS
+nvme-cli	3.3-1	x86_64	9f62bdd2c8028f60a996a5b8752757db5348693461a642975c5e23d3d5220143	754049	glibc json-c keyutils openssl util-linux	State, updates and settings of NVMe disks
+ocean-sound-theme	6.8.4-1	x86_64	0c246f12b80f3571124e7235f2fd3c3a4a598b1af920d49e481d3cc2105f107c	2046455	glibc	Ocean Sound Theme for Plasma
+ocl-icd	2.3.5-2	x86_64	8463f75a5c2c746cd37dfffec67676b045dc436a133c8c7c640b0052f8bd6791	118431	glibc opencl-headers	OpenCL installable client loader
+okular	26.12.0-1	x86_64	e033a3f4e2bd59aea2bf472b9c311920a171daa243245035a814e25d6c774791	8069083	freetype gcc-libs glibc karchive kbookmarks kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash ki18n kiconthemes kio kparts ktextwidgets kwallet kwidgetsaddons kwindowsystem kxmlgui libkexiv2 libtiff poppler qt6-base qt6-declarative qt6-multimedia qt6-speech qt6-svg threadweaver zlib	Shows PDF files and other documents
+ollama	0.40.24-1	x86_64	5e7370073ec04d447673594bc803d7775413625fdf0c0ad1d510b197a4101997	25596301	ca-certificates gcc-libs glibc systemd	Downloads language models and runs them on your own computer
+oniguruma	6.9.10-1	x86_64	b0cb5863c2aa0f4a8403c858da63d7cec8830630eb2e9ca91b6f3bd9fa47daa3	211255	glibc	Library for regular expressions
+openal-soft	1.25.2-2	x86_64	6359750a03f02a4b15c03e35865fc10303dfb02fcd79b41c392a34656fcd6243	885876	glibc gcc-libs alsa-lib pipewire	Software implementation of OpenAL
+opencl-headers	20260512-1	any	91e04aed5a4fb81d99c1675aa57f20c3b8dcb29e3c915f64cb7228f9e939dd38	54037	-	OpenCL API headers
+openexr	3.4.19-1	x86_64	b9a07d55ea40e740e3c8c5ca04add3d09d5b9e6f97c3a6bf55a3efabad819419	1448899	glibc gcc-libs imath zlib	High dynamic range image library
+openh264	2.6.0-1	x86_64	9572c00f43e0232e2335990fbf14dace2f0a9c955324ab79186fe6757d1fe7f6	511781	gcc-libs glibc	Encoder and decoder for H.264 video
+openjdk17	17.0.21.1-1	x86_64	174daf13f1c6d8e8d5fcfd153d1be3ba01bc7ea0b6fff83b15a95d1ad3cebb90	177119562	alsa-lib dejavu-fonts fontconfig gcc-libs glibc libx11 libxext libxi libxrender libxtst zlib	Java 17 for programs and games, built by Eclipse Temurin
+openjdk21	21.0.13.1-1	x86_64	7f54f8bf263e8f449dffb90c6a6560e73ad6a5e28e445ebbb7c09354a90d65c1	188540661	alsa-lib dejavu-fonts fontconfig gcc-libs glibc libx11 libxext libxi libxrender libxtst zlib	Java 21 for programs and games, built by Eclipse Temurin
+openjdk25	25.0.5.1-1	x86_64	ded04355b8692565e8f7a3d3148d148c87820b312240f52c863d327b49fed36d	123043112	alsa-lib dejavu-fonts fontconfig gcc-libs glibc libx11 libxext libxi libxrender libxtst zlib	Java 25, the standard Java for programs and games, built by Eclipse Temurin
+openjdk8	8u514-1	x86_64	403640eae5b78a0241a3a73df36e08a44fafe7950babf40400c6953a9a0345b1	44876008	alsa-lib dejavu-fonts fontconfig gcc-libs glibc libx11 libxext libxi libxrender libxtst zlib	Java 8 for programs and games, built by Eclipse Temurin
+openjpeg2	2.5.4-1	x86_64	a203e9c095dcf13b8fb13e4d904bd41adecce30820f5c24f894a3d2c41ec531b	357300	glibc lcms2 libpng libtiff	JPEG 2000 images, used in PDF files
+openssh	10.6p2-3	x86_64	f998b83cc1c9757ceefaadafba11a74ea59087fa9fe241bfd2e68d29f5be47a3	1503627	glibc libfido2 libxcrypt openssl pam zlib	Remote login
+openssl	3.5.10-1	x86_64	99416596e618ba05c94e5a7cb6cadb43813a5d30a7fb95c654ab11f125cc7c6b	3411361	glibc	Encryption library and program
+openvpn	2.7.10-1	x86_64	5b5d9b2659bcb4a05f6638ab46dcb4361c03657d94a25c5aed81ff9ba027f1d6	624242	glibc libcap-ng libnl lz4 lzo openssl pam systemd-libs	Encrypted network between computers
+opus	1.6.1-1	x86_64	3655f351480938338c14d02061316047d1d09bde6bcb75d6ce765dd1be921bf7	290204	glibc	Sound with good quality and little data
+opusfile	0.12-1	x86_64	f0e4362f1af7feb185d8c5a3069c0113280da638b54db87476b4e7da9c527d35	56594	libogg opus glibc	Ogg Opus decoding library
+osinfo-db	20260812-1	any	53d66be773686705bfc3c916e6f3100c19852b54d26f972427ddf6f4e0194bb4	230683	-	Operating system metadata database
+osinfo-db-tools	1.12.0-1	x86_64	c9fd95d4d1fe6ff6a73753741dd44441348b364da7df2bb3b8b5e256fe8d97ff	51307	glibc glib json-glib libarchive libsoup3 libxml2	Tools for managing OS information databases
+ostree	2026.8-1	x86_64	df7c1559fdc9d79167152cdbb233c3a91d39ec88e8972ab8752866905ea2c10a	614022	curl e2fsprogs fuse3 glib glibc gpgme libarchive openssl systemd-libs util-linux xz zlib	Stores and downloads versions of file trees
+pam	1.7.4-2	x86_64	d268765eb08a5bcdd1fbbbd22cb2037123c7e21b624a21493f111a65f06d4770	345622	glibc libxcrypt	Login modules
+pango	1.59.0-1	x86_64	4d5b1e81b8cde58444473eb86db24b10d0e9c641e281a052cb088c82be82b959	373488	cairo fontconfig freetype fribidi glib glibc harfbuzz	Arranges text in many languages
+pangomm	2.56.2-1	x86_64	92791c0fcafd14b8d5abab925926fe001659843b88f1356ea1c9c9614e94798d	148092	pango glibmm cairomm	Pango C++ bindings
+parallel	20261022-4	x86_64	df81a765b8fbf52c2227765339f438385971ed50fcdc7fa6e9716901f12b997f	2111797	perl bash coreutils	Run jobs in parallel
+parted	3.8-1	x86_64	7a510427994aea9a00ffbea6787b9e9ee2b672b73de55eda76b4937605e455e3	277687	glibc lvm2 readline util-linux	Changes the partitions of a disk
+partitionmanager	26.12.0-1	x86_64	64b1345c0e4efe2d22a114907ebe0d0f5f99ba1234e7e1552126c0ab33b3dfc3	2828130	btrfs-progs dosfstools e2fsprogs gcc-libs glibc kcolorscheme kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons ki18n kio kjobwidgets kpmcore kwidgetsaddons kwindowsystem kxmlgui polkit-qt qt6-base	Creates, moves and formats partitions
+pass	1.7.4-2	x86_64	5ccd15fc5d11773406ef382780783687930e001f6e586996979df525caedbd0d	20028	bash gnupg tree coreutils grep sed findutils	Unix password manager
+passt	2026.12.04-1	x86_64	d09d9319dcbea8b8481ffa93e4eb9e590f330b07e76562123f823cdc0686d1d6	350006	glibc	Network for containers without root
+patch	2.8.1-1	x86_64	46ab2c54bd2ea742b93a50a1ad884becf27f91e4c262c817a4ca4e5eb9f97aaa	114655	glibc	Applies changes to files
+patchelf	0.19.3-1	x86_64	f8765faebe34d7e814ad21f23c650a3f0a393704cb36d48782fdce3652de769a	146131	glibc gcc-libs	Modify ELF program headers
+pavucontrol	6.2-1	x86_64	ec0e740cdff0308096c8569fcaa2acb2b51a4a60425ed8040e249bb8066a7ae2	278225	gtkmm4 libsigc++ libpulse json-glib	PulseAudio volume control
+pcaudiolib	1.3-2	x86_64	b332d21e52ef716c52ac276f5bc64ca6116e1746c6f013611c8e66975f44618f	19392	glibc alsa-lib	Portable audio output library
+pciutils	3.15.0-1	x86_64	cb598e2b5250d0c31e1e81f58494a7535fe406e1bcd9ba86a937973f8a25c722	173618	glibc hwdata kmod zlib	Lists devices on the PCI bus
+pcre2	10.50-1	x86_64	bcc6971acd941f2a2780c5435750dd1999f7b7259a1c80da377664c26a93ffd9	1358034	glibc zlib readline	Regular expressions
+pdfio	1.6.7-1	x86_64	a17edd55f2545a416b489a54c8fd2ddb5ebfea7f179eb274681920e2b910c56c	775084	glibc libpng zlib	Reads and writes PDF files
+perl	5.44.0-1	x86_64	50ac0be2e4bbe881bb9426aa5365ef6976b36385b8664d7b98ffe2c34cc77bf3	16019517	glibc	Programming language
+perl-class-inspector	1.36-1	x86_64	0573bf169f74e29c191fa00429a4edc9ba5707f795d7c98d053719a18c6f4425	16006	perl	Inspect Perl classes
+perl-file-sharedir	1.118-1	x86_64	61875f294ae1d5505f2736bea3a17229a04db4206af33850da30578e3adc7ea1	15753	perl perl-class-inspector	Locate shared files for Perl distributions
+perl-file-sharedir-install	0.14-1	x86_64	fee4132cfba5fbb042f6f41ce8ebdda5eacedae00aa309d1538df00c12d604bc	12714	perl	Install shared files for Perl modules
+perl-inc-latest	0.500-1	x86_64	c94ec4e70ccebc1c281b5ef006c79d937a5283d21f126bd84809f1b4cbe375de	11132	perl	Load newer bundled Perl modules
+perl-mime-base32	1.303-1	x86_64	7a2e5a192c2d70f9a3572e538492c360d45e56b78ef0a8418eb5be29991cec98	4286	perl	Base32 for Perl
+perl-parse-yapp	1.21-1	x86_64	a3e5d808d75446589d85b492e68e421e679878aa6387b7f1b8a888b15b06b551	29700	perl	Perl programs create parsers
+perl-uri	5.40-1	x86_64	96f0e31071013151dcfc9dc51fda75b69fd912226103b344275ec180260e836a	73667	perl perl-mime-base32	Reads addresses of websites in Perl
+perl-xml-parser	2.59-2	x86_64	c2856a39a1cc899bed1759939ad429631c1afeaa434ec8f4a09cd83ad09bc477	154819	perl expat perl-file-sharedir	Perl interface to the Expat XML parser
+php	8.6.1-5	x86_64	532a9c20d5d2a1c8d90aed2a222f307a3453deaff63aef2408070cf75f6c54b0	27385855	bzip2 curl freetype gcc-libs gdbm glibc gmp icu libjpeg-turbo libpng libsodium libwebp libxcrypt libxml2 libzip oniguruma openssl postgresql readline sqlite systemd-libs zlib	Language for web pages
+pigz	2.8-2	x86_64	a542292f2a90e4d3caf5326b3499a95e7e49e5fd552ca8741b352c2adb701183	82715	glibc zlib	Parallel gzip compressor
+pinentry	1.3.3-1	x86_64	9a53fa6609ed50646ad60d22f0236ac095f318c6be5cfc2c0ef6ba3b7f14591f	57910	glibc libassuan libgpg-error ncurses	Asks for the passphrases of GnuPG
+pipewire	1.6.12-3	x86_64	419ac7c86d74071d351bbeb08ccb53335b6416164d1cee2c20eff9544eb67c04	3566879	alsa-lib bluez dbus gcc-libs glib glibc libusb ncurses readline sbc systemd-libs	Sound and screen sharing for all programs
+pixman	0.46.4-1	x86_64	8fbdcd7e8654ce0b24318ac131c2abc549e2a801a4386ee3eb189ef185fe3396	326554	glibc	Draws and mixes pictures
+pkgconf	3.0.11-1	x86_64	c12aa0e394c4c9e59b7e53d52cc204f27edfe2e82c184ae5472824dc817a44a0	132622	glibc	Finds compiler options for libraries
+plasma-activities	6.8.4-1	x86_64	676ffb488e258557ab39638ff12e9f7e96b8d9373829ec86b60fc0bef23560b6	189956	gcc-libs glibc kconfig kcoreaddons qt6-base	Core components for KDE Activities
+plasma-activities-stats	6.8.4-1	x86_64	5614f4649d2d52508422c2ee815a6cfaae5e2ef908a9e49631260bb0eebceeac	150681	gcc-libs glibc kconfig plasma-activities qt6-base	A library for accessing the usage data collected by the activities system
+plasma-desktop	6.8.4-1	x86_64	bafe51743b23e05e8bae0557b1d78f1f459a1f4fce5961c8c89bbe0a79f2eb8d	21264565	attica baloo gcc-libs glibc kbookmarks kcmutils kcodecs kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kdeclarative kglobalaccel kguiaddons ki18n kiconthemes kio kirigami kirigami-addons kitemmodels kjobwidgets kmenuedit knewstuff knotifications knotifyconfig kpackage kpipewire krunner kscreenlocker kservice ksvg kwidgetsaddons kwindowsystem kxmlgui libcanberra libksysguard libplasma libwacom libx11 libxcb libxkbcommon libxkbfile plasma-activities plasma-activities-stats plasma-workspace plasma5support polkit-kde-agent powerdevil qt6-5compat qt6-base qt6-declarative solid sonnet systemd-libs systemsettings wayland xcb-util-keysyms xdg-user-dirs	KDE Plasma Desktop
+plasma-disks	6.8.4-1	x86_64	c41c008641a4117a1da1a8798e765cbab54fa6a99a5509d44db9a513e8b45295	222340	gcc-libs glibc kauth kcmutils kconfig kcoreaddons kdbusaddons kdeclarative ki18n kio kirigami knotifications kservice qt6-base qt6-declarative smartmontools solid	Warns before a disk fails
+plasma-integration	6.8.4-1	x86_64	fdb3d2cea99a73d4efb14f2d2be1557feaae7e7d129f1e25757026ca46c3bbb3	203386	gcc-libs glibc kcolorscheme kconfig kcoreaddons kguiaddons ki18n kiconthemes kio kjobwidgets knotifications kservice kstatusnotifieritem kwidgetsaddons kwindowsystem libxcb libxcursor qqc2-breeze-style qqc2-desktop-style qt6-base qt6-declarative wayland xdg-desktop-portal-kde	Qt Platform Theme integration plugins for the Plasma workspaces
+plasma-keyboard	6.8.4-2	x86_64	3495f6a232c944beee765fc95d46c414e64265dbdcfb91601b92d7fbc3e698ff	447175	gcc-libs glibc kcmutils kconfig kcoreaddons kcrash ki18n kirigami libplasma libxkbcommon qt6-base qt6-declarative qt6-virtualkeyboard qt6-wayland systemd wayland	Keyboard on the touchscreen for KDE Plasma
+plasma-nm	6.8.4-1	x86_64	fcf870816fcba83766f2d68da0bb1b33489c11b4e363f457a93376335eb5442f	2650661	gcc-libs glib glibc kcmutils kcolorscheme kcompletion kconfig kcoreaddons kdbusaddons kdeclarative ki18n kio kirigami kirigami-addons kjobwidgets knotifications kquickcharts kservice kwidgetsaddons kwindowsystem libplasma modemmanager-qt networkmanager networkmanager-qt openssl plasma-workspace prison qcoro qt6-base qt6-declarative qtkeychain solid	Choose networks and WiFi in the panel of Plasma
+plasma-pa	6.8.4-1	x86_64	3208725f9dc1e2eac79119dcb99738d33f6c47812babd5673261d200869aad5e	718377	gcc-libs glib glibc kcmutils kconfig kcoreaddons kdbusaddons kdeclarative kglobalaccel ki18n kirigami kirigami-addons kitemmodels kstatusnotifieritem ksvg libcanberra libplasma libpulse plasma-workspace pulseaudio-qt qt6-base qt6-declarative	Plasma applet for audio volume management using PulseAudio
+plasma-systemmonitor	6.8.4-1	x86_64	bd4a58d6f573dc5be07515c24c22a6429ad776e09bea74dfba7dc2c3b54cac6d	773569	gcc-libs glibc kconfig kcoreaddons kcrash kdbusaddons kdeclarative kglobalaccel ki18n kiconthemes kio kirigami kirigami-addons kitemmodels knewstuff kpackage kquickcharts kservice ksystemstats kwindowsystem libksysguard qt6-base qt6-declarative	Shows processor, memory and running programs
+plasma-wayland-protocols	1.23.0-1	x86_64	3d722dab4b6d9be7d95d7b8e45a33effc4d21f3fd8dc2fd7891dbe1054eb2dbf	55521	glibc	Plasma Specific Protocols for Wayland
+plasma-workspace	6.8.4-2	x86_64	4b7c12b013fcaa520c91f2d9f8a87bac736bbce6a62e1ffff625698b40a65b5a	25121016	accountsservice baloo bash dbus fontconfig freetype gcc-libs glibc icu kactivitymanagerd karchive kauth kbookmarks kcmutils kcolorscheme kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kde-cli-tools kdeclarative kded kfilemetadata kglobalaccel kguiaddons kholidays ki18n kiconthemes kidletime kio kirigami kirigami-addons kitemmodels kjobwidgets knewstuff knighttime knotifications kpackage kparts kpipewire kquickcharts krunner kscreenlocker kservice kstatusnotifieritem ksvg ksystemstats ktexteditor ktextwidgets kuserfeedback kwallet kwayland kwidgetsaddons kwin kwindowsystem kxmlgui layer-shell-qt libcanberra libice libksysguard libplasma libqalculate libsm libx11 libxau libxcb libxcrypt libxft libxtst milou networkmanager-qt ocean-sound-theme plasma-activities plasma-activities-stats plasma-integration prison qt6-5compat qt6-base qt6-declarative qt6-location qt6-positioning qt6-svg qt6-tools qt6-virtualkeyboard solid systemd-libs union wayland xcb-util xcb-util-cursor xcb-util-image xcb-util-wm xrdb xwayland zlib	KDE Plasma Workspace
+plasma5support	6.8.4-2	x86_64	701b11ac399018baf1f1968e18cea12451faf78366b3dae46df4583670db0ad3	1484737	gcc-libs glibc kconfig kcoreaddons kguiaddons kholidays ki18n kidletime kio kjobwidgets knotifications kservice kunitconversion libksysguard networkmanager networkmanager-qt plasma-activities qt6-base qt6-declarative solid	Support components for porting from KF5/Qt5 to KF6/Qt6
+playerctl	2.4.1-1	x86_64	109a98054cad0a4fb5accc3e9586a55394d0e83e15a10634c3bfeb3c177588f2	98283	glibc glib	Control media players over D-Bus
+plocate	1.1.25-5	x86_64	7c52356a7bbff16ca706c6ec37552078c3b8beb0e202c06c178a8ad125c3656f	167891	glibc gcc-libs liburing zstd	Search indexed file names
+podman	6.2.1-2	x86_64	dd44b19577f94dcd7ba870a61a050f725fd013f5917bb1c0e108ac240857dd97	18352006	catatonit conmon crun glibc libseccomp netavark passt shadow sqlite systemd-libs	Runs containers, also without root
+polkit	128-1	x86_64	0a71af8a966710ceebf672f7e10ce2e1b150eeafc2c96a60d9ad0e1aa8c28542	187707	dbus duktape expat glib glibc pam systemd	Decides who may change the system
+polkit-kde-agent	6.8.4-1	x86_64	d6a1deb6e5d0ff365e09cb3287c035d58f2169440c99a7c5b4eacd7962450623	97490	gcc-libs glibc kcoreaddons kcrash kdbusaddons ki18n kirigami knotifications kwindowsystem polkit-qt qt6-base qt6-declarative	Daemon providing a polkit authentication UI for KDE
+polkit-qt	0.201.1-1	x86_64	401cf1742d0ea717679883ac8f97c71df6373a567e43f8694580c9ecd2951563	105612	gcc-libs glib glibc polkit qt6-base	A library that allows developers to access PolicyKit API with a nice Qt-style API
+poppler	26.12.0-1	x86_64	c865ac784a5296170285042e6467c616ef72c5f0237c789fb85774cb972a0f86	2404481	brotli cairo curl fontconfig freetype gcc-libs glib glibc harfbuzz lcms2 libjpeg-turbo libpng libtiff openjpeg2 qt6-base zlib	Shows PDF files
+popt	1.19-1	x86_64	6472752c4f4236b2ff73e6b17ca02bef039e549aff7724fe28367a70454ba488	44810	glibc	Library for command line options
+portaudio	19.7.0-2	x86_64	756759c36c2e880f923ec21eb0a84b276cd3e214d2dc2058ed00ab79d20cd1f3	80422	glibc alsa-lib	Cross-platform audio I/O library
+postgresql	18.7-3	x86_64	f342558fab9dd7543cd265a3f9c059cf74ab64a8b4089ff76733b065bd4874d0	8849766	gcc-libs glibc icu lz4 openssl pam readline systemd-libs tzdata util-linux zlib zstd	Database server
+powerdevil	6.8.4-1	x86_64	e2d14f6072083abe32a0e00afb11e4799c3785b6eb196e6f22bd0cefc090b2f4	2046126	gcc-libs glibc kauth kcmutils kconfig kcoreaddons kcrash kdbusaddons kglobalaccel ki18n kidletime kirigami kitemmodels knotifications kpackage kservice kxmlgui libkscreen libplasma plasma-activities plasma-workspace qcoro qt6-base qt6-declarative solid systemd-libs wayland	Manages the power consumption settings of a Plasma Shell
+powertop	2.15-2	x86_64	6d8581fbbed2af03221d1dbfeab6fdf7073396c515687f3f813da9b7bb834898	250088	glibc gcc-libs ncurses libnl pciutils	Analyze power consumption
+print-manager	6.8.4-1	x86_64	0467af6494dd939668151a4fb4a8ada92e339d9c401215a55dc24b60b5a8b250	774394	cups gcc-libs glibc kcmutils kconfig kcoreaddons kdbusaddons kdeclarative ki18n kio kirigami kirigami-addons kitemmodels knotifications kwidgetsaddons kwindowsystem libplasma qt6-base qt6-declarative	Printers in the settings and in the panel
+prison	6.33.0-1	x86_64	c1dc2653c283395edaa32876fe9b50d6bb34a45958e13fd0ce4f1357633607a2	111025	gcc-libs glibc qrencode qt6-base qt6-multimedia zxing-cpp	A barcode API to produce QRCode barcodes and DataMatrix barcodes
+procps	4.0.8-1	x86_64	baf26c4faa1dfcdbefb0dd4aa902e272857373fb6bbfb07058f234873a9e4624	674625	glibc ncurses	Shows and controls processes
+progress	0.17-1	x86_64	3336a60acc02b132034fab47642246239d8608852723c9759020c199dc4f61d2	26684	glibc ncurses	Display progress of running commands
+protobuf	31.1-1	x86_64	db21fc7f1cd627ef9722455cd53bf765ae3a5ca8fc825690d48f70a74da8e44a	5625749	glibc gcc-libs abseil-cpp zlib	Protocol Buffers compiler and libraries
+protobuf-c	1.5.2-1	x86_64	bf261deeedad2cf026b265cc333c01c2edba09d2952d36ce7f46d84d00c10bc6	150276	glibc gcc-libs protobuf	Protocol Buffers library for C
+proxychains-ng	4.18-1	x86_64	585e88b748ccafbb2158abe6582386f2089336cd056e56bc355fb37cc31b6b52	43939	glibc	Route application TCP connections through proxies
+psmisc	23.7-1	x86_64	8aac5da2a2e905876eaa623a6b671c7cfb4fd5272319033d5df62569a78c4936	135793	glibc ncurses	Process management utilities
+pugixml	1.15-1	x86_64	8f795dacab6600e8dc19b796f523e5f5bde6a533735723d87a32a3a4d01ef003	126470	glibc gcc-libs	Lightweight XML parser for C++
+pulseaudio-qt	1.9.0-1	x86_64	c8893dcc76536a69e6a8b264ca65342e3c0775786dce3eb5f59c6cd1496b118e	169757	gcc-libs glibc libpulse qt6-base	Qt bindings for libpulse
+purpose	6.33.0-1	x86_64	a83a6c89c94f39e56ab865acd5384e7a9221dd160cb2d0937dbcbfef0e47e4dc	578150	gcc-libs glibc kcmutils kconfig kcoreaddons ki18n kio kirigami kitemmodels knotifications kservice kwidgetsaddons prison qt6-base qt6-declarative	Shares files and links from KDE programs
+pv	1.12.7-2	x86_64	613128cbfd7e319b9f465da9ccae833cba9500ee77dc76f8a6f6bdcaea291b89	113432	glibc ncurses	Pipe progress monitor
+pwgen	2.08-2	x86_64	8917073eef0f6a8279b00c1e0ca8d0afe4d312a16ca91508bccff7004d67b289	18195	glibc	Generate passwords
+python	3.14.11-2	x86_64	d75c23c68267fbc9076a77d7b5bc43a13da670077d2fa7b115e951fcbc10ef2f	8968531	bzip2 expat gdbm glibc libffi ncurses openssl readline sqlite util-linux xz zlib zstd	Programming language
+python-acme	5.12.1-1	any	eb872196c1ed3932550266103848d9e1d7a14d63e7b2ad0f67d25ebe351ba880	74056	python python-cryptography python-josepy python-pyopenssl python-pyrfc3339 python-requests	acme Python package
+python-aiohappyeyeballs	2.7.1-1	any	424e63cab4bfc576cddc4bfc14ad7ccb715ede9c96e76fb434044612a83b83df	13270	python	Python aiohappyeyeballs module
+python-aiohttp	3.14.5-1	any	c0683998bfdc9821db198464ebc8c9ef4061b394195c5fe68ab33fd0cd457bd9	204509	python python-aiohappyeyeballs python-aiosignal python-attrs python-frozenlist python-multidict python-propcache python-yarl	Python aiohttp module
+python-aiosignal	1.4.0-1	any	eeecf827f85b67b85fd86838bda531fb6bafba50960e49356417364df1d3e958	6670	python python-frozenlist	Python aiosignal module
+python-alabaster	1.0.0-1	any	c7d2b9ac834b84ac9243523b20c667d3925d81592d23fd2409ee4cd72caf4b40	11650	python	Python alabaster module
+python-amqp	5.4.2-1	any	1ae5bc0255fb9b645b11dfb81c421b083bba36a856cd252927ba0c556825471e	43519	python python-vine	Python amqp module
+python-annotated-doc	0.0.7-1	any	f96f492d7e148cd3cc18bc200a2af020b286add27c2c7ee539b2822900107978	4278	python	Python annotated-doc module
+python-annotated-types	0.8.0-1	any	6ee37c8f34e553008182f06378906ffefd5adc696780ae127c41e219808ba888	11701	python	Python annotated-types module
+python-anyio	4.16.0-1	any	0102d686eda18935b3c6e519d96ea20d43e815c230f475e1f549dcb2097f2fe0	94521	python python-idna python-sniffio python-typing-extensions	Python anyio module
+python-argcomplete	3.9.3-1	any	33cc9b9eafae330cf0e9817f6bfb17cace73515970b87a55d9dda1b63dccb13f	31559	python	argcomplete command line tools
+python-asgiref	3.12.1-1	any	b7861cd8e6de97301f967a8d7fba3783ba96c8e40614527ebface6987431d888	18324	python python-typing-extensions	Python asgiref module
+python-asttokens	3.0.2-1	any	987821b239e8e5604531f4e635e0d9e88d01f60ae0aefc149d9be4ae320a72ff	22758	python	Python asttokens module
+python-attrs	26.1.0-1	any	4f625beb16f254c701c7abf2d2686733d228c5dc002c85863a40bb8253953505	51097	python	Python attrs module
+python-babel	2.19.0-1	any	a9a2fa47973233b66b74d72a62a83cd564d98172ec10916119176effb3d17e87	8374410	python	Python babel module
+python-beautifulsoup4	4.15.0-1	any	e1628796b4bce2a2d40ed3d98356846632211295982257008ef08f97802cce10	150459	python python-soupsieve python-typing-extensions	Python beautifulsoup4 module
+python-billiard	4.3.2-1	any	997e72e5debc595d537730f584d620fae6c57660ff38dc8e278d09dc5f752816	71567	python	Python billiard module
+python-blinker	1.9.0-1	any	80d3f2431e17df584ad7209a03eeb0064d64b8a7a3b574d3a805c7bd83d35e0f	6878	python	Python blinker module
+python-build	1.6.1-2	any	d23fa68f8b688366a1e16a4bd738cbfa7ec4d5ba91297de516ee2da0e1dc9334	23391	python python-packaging python-pyproject-hooks	Python build module
+python-calver	2025.10.20-2	any	acc01b3a7eba38aea5b2b8e7e6c9cfaa7e2aa513cbb3e7bb279afc09b25bdedf	5251	python	Calendar versioning for Python packages
+python-certifi	2026.11.20-1	any	da0b48ff05774a2b66ab6f7c254a7db0e64a6af8cfbd0bf752d986cb7cc999dd	120042	python	Python certifi module
+python-cffi	2.1.1-2	x86_64	a665b22bd1a7d65e97b5b5ae114e2595dcbbc6c436cd7d44d266ca9eeaf632c6	176128	python python-pycparser libffi	Python cffi module
+python-charset-normalizer	3.5.3-1	any	eefe0c6718b9c710f8ff95a7bef6f2c271c016610617b4fbf0a1e043b72e8559	56598	python	Python charset-normalizer module
+python-click	8.4.2-1	x86_64	8d189ca6d917fc3c8156c913a83a3d7df4522ba6ee86e97de44da49a9874d480	98478	python	Python command line toolkit
+python-click-didyoumean	0.3.1-1	any	80bd3709cdd807893a2bc57ceeba1a429bd1ce0890e11fc358bc018b1ffc91fa	2126	python python-click	Python click-didyoumean module
+python-click-plugins	1.1.1.2-1	any	7bd78d4b4080dd83b74a910b86b15f16b4d2ac5485151a018bd116f41708a7f3	5269	python python-click	Python click-plugins module
+python-click-repl	0.4.1-1	any	38a20ef67dd84f3604ce1dd621166eec09d11141fbf5ad8d948bd5dab51c8a5e	10795	python python-click python-prompt-toolkit python-typing-extensions	Python click-repl module
+python-comm	0.2.3-1	any	baf5346f5b323eb9192603d2bf1c0cf9944b4ef31f2239e8617d58bc3050d9be	4980	python	comm Python package
+python-configargparse	1.10.1-1	any	9cbcfd2b9a0b7542099ec67648fb09ac567db8c6c51deab639b34110e30f4c69	38191	python	configargparse Python package
+python-configobj	5.0.9-1	any	c4327e8b46e1e3784eebfd9560d268e2c143a818942fd286a44309f903e9e829	31698	python	configobj Python package
+python-contourpy	1.4.0-2	x86_64	7ef1412a9b1c523c133f6a8e227a636e9d780ea8d6b4edb0096c62fc78ce6624	348013	python python-numpy glibc gcc-libs	Contour calculation for Python
+python-cppy	1.3.1-2	any	980d406dbb8f30e9f24a7dc9ff239422807c30f4e19caf56a53bbeb73f49c51f	5315	python python-setuptools	C++ helpers for Python extensions
+python-cryptography	50.0.0-2	x86_64	3e88a827de2a6789f03dc2180ca618d742807e2f7df8482e4bd54fdac0533ddc	1448374	python python-cffi openssl glibc gcc-libs	Python cryptography module
+python-cycler	0.12.1-1	any	af518bdfabc1f970df006c166771f6fc8b0a3c59c65e69348d411b310c0b1816	6391	python	Python cycler module
+python-cython	3.3.1-1	x86_64	ce5c4a573f1a42ed21806070e4e6717225054e1de60833bdc16e19ecabfac84d	2942601	python	Python cython module
+python-decorator	5.3.1-1	any	e5461ea63269b438a751daf73632d92d0136c5f84a0ae297bcc65efbcaedacc6	8711	python	Python decorator module
+python-defusedxml	0.7.1-1	any	fe1b12a03e35a54538927f34a62580aefec93de5d4046653596c609fd9ba8f5d	8718	python	Python defusedxml module
+python-distro	1.9.0-1	any	14e88e99b07d6433a3e189260ff17d6fdfdd44c6bcdd74c41456071a25336575	16074	python	distro Python package
+python-django	5.2.20-1	any	580a5a44f6698fe62091b2066df262f365e8088d815984c403558deef3d6b1e1	3648494	python python-asgiref python-sqlparse	Python django module
+python-dnspython	2.8.0-1	any	8b84872ec7dbebdca49fc9938b9dc2b334235ffa331f871fa0994f34b5e2d90c	185026	python	Python dnspython module
+python-docutils	0.23.2-1	any	75e9ef37ff457a7060d6bf594248e6e840316c2518cda362ecea91c5c59aefcf	436274	python	Python docutils module
+python-elftools	0.33-1	x86_64	77e97cc65a1594dd496bfb8c1518131fd13d8ef8a15bac3d543369af74363be1	138978	python	Reads ELF files in Python
+python-executing	2.3.0-1	any	e7d912a56b9af47c9641eec7a3664d5252c21ee1a51618b9f0f18b532fe06142	25234	python	Python executing module
+python-fastapi	0.167.0-1	any	c6ec72c81be640331367936a4d2e99975a67abd78885b7d92b65a4269a1ed379	115977	python python-starlette python-anyio python-pydantic python-typing-extensions python-typing-inspection python-annotated-doc python-opentelemetry-api	Python fastapi module
+python-fasteners	0.19-1	any	9687d51005d1ba94deb1d9eec5a3900c3cf3907aa6691bcb2af82606ace813c6	12675	python	Python fasteners module
+python-flask	3.1.3-1	any	b1c24a62d4bbba344156ead218b0aae07665a153834ec821fcb0a993a4cc523f	77155	python python-werkzeug python-jinja python-click python-itsdangerous python-blinker	Python flask module
+python-fonttools	4.69.1-1	any	fb405261d1a9536c3dc756ea7f16d0a9c8c891eddd5c55f1684719a913765b53	959600	python	Font manipulation tools
+python-frozenlist	1.8.0-1	any	ce6a8477dca2202b3bcc37491586321af6835a51b6503382cc95d41c9adb3c03	10994	python	Python frozenlist module
+python-gunicorn	26.0.0-1	any	e32f93b3e57f2536b4c424c6ff0b75e2e4f514deb02a7bda2a2f30d1ffc567e5	155687	python python-packaging	Python gunicorn module
+python-h11	0.16.0-1	any	0970960aa8b3f56f60d36db32b852d2af537260de2640a441a9ca9ab223a7720	43246	python	Python h11 module
+python-httpcore	1.0.9-1	any	f34f65f34d30731b4a431973def670aa8a6baaea6cca567f403855214fb71537	32552	python python-certifi python-h11	Python httpcore module
+python-httpx	0.29.0-1	any	51d8ffb35e974ab6fad89b8682493a92019c9a0bd3aa43914fd7829fa911fe9a	56367	python python-anyio python-certifi python-httpcore python-idna	Python httpx module
+python-idna	3.22-1	any	0236c558f008e309e1333accd862b1dda10e56a8a6fb7dc1e4923026ea500279	48797	python	Python idna module
+python-imagesize	2.0.1-1	any	a3d71d943e07791577fe104081a61204251ca42f65edc1562fd836d69085692c	13923	python	Python imagesize module
+python-iniconfig	2.3.0-2	any	8a072a1c51499c838cd49ac474df0368afff148cfe5bc861b71b3e25e2ef842d	7062	python	Python iniconfig module
+python-ipython	9.18.1-2	any	580598600470b230e102d0d6a7e7d292088b20d9fb35b22a9ab1d8bc268aeac4	497855	python python-prompt-toolkit python-ipython-pygments-lexers python-jedi python-matplotlib-inline python-pexpect python-psutil python-pygments python-stack-data python-traitlets	Python ipython module
+python-ipython-pygments-lexers	1.1.1-1	any	6f5c05c453e7b11e8f5710c58316659f6736f9c27ac0c7e8c47964b3231c4ec9	7274	python python-pygments	Python ipython-pygments-lexers module
+python-itsdangerous	2.2.0-1	any	1d835624bd98a4f69a37dc98a8d4c09a32f54e3a5efda77a29acb06373dedf37	11699	python	Python itsdangerous module
+python-jedi	0.20.2-1	any	0df682a31da80638ea051d5f948039e14bbde238d8b0e556d679781bc2e18dbd	2560434	python python-parso	Python jedi module
+python-jinja	3.1.6-1	x86_64	128036199a35f9995b27aea2860d3c6d13229a006e35a6bd115849266ae5c3d4	111621	python python-markupsafe	Templates for Python
+python-jmespath	1.1.0-1	any	2d8f9484cf1a2fa02eef80f797b8c72463f435b005ed9b015ea491f361b73482	16973	python	Python jmespath module
+python-josepy	2.4.0-1	any	4fb90290e496ece692edd08112bf19586b0754c0248f01dfc7c1b68ccc7bc84c	24513	python python-cryptography	josepy Python package
+python-jupyter-core	5.9.1-1	any	5dcc82cf94898735928d9fe0cad7a2d1ac09ee68b083fdd04f23728196a7f83d	24060	python python-platformdirs python-traitlets	jupyter-core Python package
+python-jupyterlab-pygments	0.3.0-1	any	34ad4519a429c40d9040a56a67591e91658b9e04e9aa181be2c5e6c3b21ad35f	3252	python python-pygments	jupyterlab-pygments Python package
+python-kiwisolver	1.5.1-1	x86_64	2cd9bc2d9df28b80837239c89af9c2b69812ea156836de609b13f3b14db70b29	71792	python glibc gcc-libs	Constraint solver Python bindings
+python-kombu	5.7.0-1	any	3ba7e940df2b598d500660e3192cc1b49fd72f8e1e6cf11d7a412401c74f24fc	201555	python python-amqp python-vine	Python kombu module
+python-libapparmor	4.1.8-1	x86_64	70be343ba4a7d31758409ccc6312e2ac00492ef6ba3f0157e5a22a2386a0555d	46943	libapparmor python	Python bindings for AppArmor
+python-lxml	6.2.1-2	x86_64	ce5598cad106f4b2c455902d8ea416e9529e499eba829e84e7da7b30783949da	1786625	python libxml2 libxslt zlib	Python lxml module
+python-mako	1.4.3-1	x86_64	338dc64e336bebb2103f33214d91f81676eb1a0cbb1bfeedaa7343641d7417e7	62275	python python-markupsafe	Text templates for Python
+python-markdown-it-py	3.0.0-1	any	d3bb1e5b012f509f38e40ab49071182f73e2a51faa937764c134d616339916c8	54656	python python-mdurl python-attrs	Python markdown-it-py module
+python-markupsafe	3.0.4-1	x86_64	8bbe306020c8de4da813d92a2a77cc5c1b9ee32a3e1641e52f913066f46b0f83	5349	python	Safe text for templates
+python-matplotlib-inline	0.2.2-1	any	7b4638014eba9f03c519ad1aaf37320a71f44ac1253c7354f0f38fada09aa239	7187	python python-traitlets	Python matplotlib-inline module
+python-mdurl	0.1.2-1	any	019091ee194fa93eb12c40dcb2f191e5755bf70f1c098dc10461e1dac81611d8	7376	python	Python mdurl module
+python-mpmath	1.4.1-1	any	a4426a803127fc52521b814cea94dec99f3c8eb7c984ecc7195916c9e40b931f	481781	python	Python mpmath module
+python-msgpack	1.2.4-1	x86_64	4f37f625196f46c53639a273e5462759ee180829f88a03715004ed519817ae81	95383	python	Python MessagePack implementation
+python-multidict	7.3.0-2	any	cbea3bd060c37eaa5ec94af72387adacab0bc410a123d4aba7a708d1082fe5a1	19051	python	Python multidict module
+python-nest-asyncio	1.6.0-1	any	3f08473e7c7843c366596f6f403b4492eb092af8fa821c98737ede50b819eb1c	3547	python	nest-asyncio Python package
+python-numpy	2.5.5-3	x86_64	4bf4badbb222d0a4c2f893fe6061d100a2588ef0ee2ce0c68b203b7663a8f099	10395087	python glibc gcc-libs	Python numpy module
+python-opentelemetry-api	1.46.2-2	any	65f9a59c0a1a60bf370f3c6a97a846624f698a38523361c53faacc392baf2d63	44447	python python-typing-extensions	Python opentelemetry-api module
+python-packaging	26.4-1	x86_64	e0fcf80e533928534f949a954bc858938deeb18aea68240e2949a9f6dd9154ea	114769	python	Compares versions of Python packages
+python-parsedatetime	2.7-1	any	a344049d7ee54e07aeed79968b809d062016ec185f5506927d4d2c9430b270bc	33671	python	parsedatetime Python package
+python-parso	0.8.7-1	any	c736bdd5236d01c89c72e8aceecadaab1ca6e3b08cfb40a8b5e86aedd00d28b1	70904	python	Python parso module
+python-pathspec	1.1.1-2	any	c1583fab60ac7cb9614f9f63e95a1446ebb0f3355275e54ab748aac4eee73d22	35327	python	Git ignore pattern matching library
+python-pexpect	4.9.0-1	any	d5a44aeec2f3cdb45510b5a39059e38ac8d5b074a7fe4f98ba3359092c327795	47343	python python-ptyprocess	Python pexpect module
+python-pillow	13.0.0-3	x86_64	7dad3a007d10cdf4fbf36ac4d13e1e3e3a14259cf7341796539633f4fbb819e0	523874	python libjpeg-turbo zlib freetype libtiff libwebp	Python pillow module
+python-pip	26.2.1-2	x86_64	6d3a4d161581d95267670ff1c46d6083e76aed1714b565ebcda896adf119c8b5	1248584	python	Python package installer
+python-platformdirs	4.12.0-1	any	827a0d3f10e5a7e2aa9f9c5d1ac7e0238670c9fdbb1d64592ebba4559e9c4863	22841	python	platformdirs Python package
+python-pluggy	1.6.0-3	any	974ab0e1d78f9ae098de946d863dfeb80c0cf62871a8bdc303fca713e948337b	17198	python	Python pluggy module
+python-prompt-toolkit	3.0.52-1	any	e411cadfe9689a66a3dd862b904aea1c5194e2a1258e15ee29f74e1e580139db	277871	python python-wcwidth	Python prompt-toolkit module
+python-propcache	0.5.4-1	any	661d021c9240a95203674082368b2ae94ce8f3b16fe027ed6c032fbcc6ca972f	13056	python	Python propcache module
+python-psutil	7.2.2-2	x86_64	4534bc92a864e6331893a3fac87beeeb432e8070e18ea6d49dca037d4edaeb3a	93671	python	Python psutil module
+python-psycopg	3.3.6-1	any	578d1bee5366b32a72f7d5f775e1b86ce1ebb066cd927260fe3175b7c5c49dde	143617	python postgresql python-typing-extensions	Python psycopg module
+python-ptyprocess	0.7.0-1	any	908a2a30b0f840b21b8614b164eb2ee60e7bc55414e94c5241da4e9faba68dbc	12261	python	Python ptyprocess module
+python-pure-eval	0.2.3-1	any	47db44b6b27f4eb821195bce0188acd32c04e694f41b6409eb33054d654b31df	8019	python	Python pure-eval module
+python-pybind11	3.0.4-3	any	d7a733be4a4c5b530532ce437337a95e9c769d2ce8b6254c4b86682514046d1c	218651	python python-setuptools	Python bindings for C++ development
+python-pycparser	3.12-1	any	8a480bed9d9d196a928cf17f97abeba3dd34e2e44e4d239b0d229879346d7fc2	50678	python	Python pycparser module
+python-pydantic	2.14.4-1	any	8969cf72743547b2abfeab2c4ed9a75d9ad2b8e183cbc9b8d92fcb4b618f73c5	359081	python python-annotated-types python-pydantic-core python-typing-extensions python-typing-inspection	Python pydantic module
+python-pydantic-core	2.50.5-1	x86_64	9579f8f6112ff50944f8e99421e2df7856c72fea1e1a0df7744cd9dab2c05405	1912368	python glibc gcc-libs python-typing-extensions	Pydantic validation core
+python-pygame	2.6.1-4	x86_64	19c37459a7ed5bc0c5e3655aebc0f82cf573edc3f9794fef5772f1ae177d5eb4	1290552	python sdl2-compat sdl2-image sdl2-mixer sdl2-ttf glibc gcc-libs	Python game development library
+python-pygments	2.21.1-1	any	c004d75d20474b41542c3ff2d8013bdda96edea18ffa3ca21476077cbf3022dc	950097	python	Python pygments module
+python-pymongo	4.20.0-2	x86_64	6e8cbc4a07acecad65a96ca2a5d45199439d7e25663bdb60a2dea24d2e72475f	428832	python python-dnspython	Python pymongo module
+python-pyopenssl	26.4.0-1	any	85f70c6d4940b154faa72a3124d436459975a4534bba20cc0bb819b5f83032da	43927	python python-cryptography	pyopenssl Python package
+python-pyparsing	3.3.4-1	x86_64	ad8025333e0fdd32b17f7d9613878560a438013c7b2e1dfc3f99f909992425cf	103004	python	Python module for reading simple languages
+python-pyproject-hooks	1.2.0-1	any	1e409ee4dd8814a8a93babf18aefa3bd527c5a0c2728b0e066ca0e9dcf8dae49	8059	python	Python pyproject-hooks module
+python-pyrfc3339	2.1.2-1	any	5dc26ad28e2d6f285bf799ac931a8b2a1df1dc4fc6a2c244cd032e54a4e79480	5023	python	pyrfc3339 Python package
+python-pyserial	3.5-1	any	d0810c7c0460f4d234d462b8fcdb2df5e66cb624f6e86e121a89a64112fcb785	64294	python	Python pyserial module
+python-pysocks	1.7.1-1	any	90e812852ef02b4e8a1e9ec59670055a9927ea69499f922dc87f5149c64db08b	10624	python	Python pysocks module
+python-pytest	9.1.1-2	any	9e1b098838ba819059c7fa31870f6b1deb94a108f8afca31d221aad0014157a2	298926	python python-iniconfig python-packaging python-pluggy python-pygments	Python pytest module
+python-pyzmq	27.2.0-1	x86_64	d19fbb46285c7570e53daa67c7f10f91cea70c52b282a625817be2b78fd045eb	213299	python zeromq glibc gcc-libs	Python bindings for ZeroMQ
+python-redis	8.2.1-1	any	2f7e47e0ed601843f79e062d781e513623936cee21aad6240773a1738d91b6ec	500619	python	Python redis module
+python-requests	2.34.2-1	any	5042b4b1fedf01556a0200a5f3afddfa95b0acab873dfc426a9d216212a66dc3	57754	python python-urllib3 python-certifi python-idna python-charset-normalizer	Python requests module
+python-requests-toolbelt	1.0.0-1	any	9746db64ca8e407922f8c769dffdf12c31a1f419e3c0974e758a9c9293193c0c	32660	python python-requests	Python requests-toolbelt module
+python-rich	15.0.0-1	any	6a807ac2d0bd5777c9cc03dffdc503684c9be0c589054962df2315988a4ebd7f	193477	python python-pygments python-markdown-it-py	Python rich module
+python-roman-numerals	4.1.0-1	any	d4ba7278beb97bda4f420c2d41b6d582ba5e58b995add58a2572d6ab598a3a79	6931	python	Python roman-numerals module
+python-setuptools	84.0.0-3	x86_64	d1d63429bd6b474504bfd9909df941689c035295d1a3a05055c58ce235ac1c9d	686259	python	Python packaging utilities
+python-setuptools-scm	9.2.2-2	any	b582a3957fb362986d6f9cee717ac180ebfb5318656fc96b5525bd6ff6009e7e	117592	python python-packaging python-setuptools	Version management from source control
+python-six	1.17.0-1	any	f214c4c9421d8515ecdd9709368ce59e6db90aec9a9831bfba8145dd77b271e5	9389	python	Python six module
+python-sniffio	1.3.1-1	any	714c89ac71cc62a345db2b17ef6b1b744d92b30b62efb954bcd2d2d7761445fd	7157	python	Python sniffio module
+python-snowballstemmer	3.2.1-1	any	a99e72328e026b0f6de22e31fbeec998d73b021db3a9d79daecd0fa01704c7c7	80386	python	Python snowballstemmer module
+python-soupsieve	2.7-1	any	10188aad8f191ef6c41d925930d1e61693f7d6a822dcbee7120df160479d8a74	31032	python	Python soupsieve module
+python-sphinx	9.2.0-2	any	fcb098bd2796983b8a41255377f3097c81c17a3a9bcea671e45e87bdea555721	1613116	python python-sphinxcontrib-applehelp python-sphinxcontrib-devhelp python-sphinxcontrib-htmlhelp python-sphinxcontrib-jsmath python-sphinxcontrib-qthelp python-sphinxcontrib-serializinghtml python-jinja python-pygments python-docutils python-snowballstemmer python-babel python-alabaster python-imagesize python-requests python-roman-numerals python-packaging	Python sphinx module
+python-sphinxcontrib-applehelp	2.0.0-1	any	42df8b3cbd2bf15e55cb991bf8578c1a3d1ef5b8ca0285bfc6e413fdbe55f054	19738	python	Python sphinxcontrib-applehelp module
+python-sphinxcontrib-devhelp	2.0.0-1	any	a747af6cd18b79d5a175d565c58663b78d71e8644708c3fc5c40114502401560	14516	python	Python sphinxcontrib-devhelp module
+python-sphinxcontrib-htmlhelp	2.1.0-1	any	578fde02e9ec8628fefcc5dcde8f97bcaf9e5f686670094dc0a17504909a51a2	23190	python	Python sphinxcontrib-htmlhelp module
+python-sphinxcontrib-jsmath	2.0.0-1	any	8fcf5d41eed055698b7cb2e543e60df6c05fabc155d0408767825a5d9b2d602f	14864	python	Python sphinxcontrib-jsmath module
+python-sphinxcontrib-qthelp	2.0.0-1	any	dfaebe4f325a5392aaec0169158ce470ce34535f470858848631cb675bc203be	17216	python	Python sphinxcontrib-qthelp module
+python-sphinxcontrib-serializinghtml	2.0.0-1	any	51e3c77e74bd2fa92831e00de91466f6b89cc87abbed0e028781f87fc224d00a	18254	python	Python sphinxcontrib-serializinghtml module
+python-sqlalchemy	2.0.54-1	any	8a0cb12668310b83df4da169bcfa52dc38534d76f43694eacd3bc98a6051f53d	1434627	python python-typing-extensions	Python sqlalchemy module
+python-sqlparse	0.5.3-1	any	b331ab95934275147562bc272c1bd050b5aacc782b45bd5cbcbbee571dae8008	31624	python	Python sqlparse module
+python-stack-data	0.6.3-1	any	b34cf844a2980f2d886ded7d51e81ef2599c1466e9923a77f4c572b50ac6a954	15463	python python-executing python-asttokens python-pure-eval	Python stack-data module
+python-starlette	1.10.0-1	any	143969e724eef7dd1bc651ca4907bb7ec232dc9708e8d0e3ad9eb4387a66d217	56633	python python-anyio python-typing-extensions	Python starlette module
+python-sympy	1.14.0-1	any	594adaa1d53937ab5fdf84a72582187101fe5bcd902a15139b8cdeb184fe3791	4866209	python python-mpmath	Python sympy module
+python-systemd	236-1	x86_64	462660698d5c82ea97a2bb87ddc9e640e763b91f7156aac622a782489831ac89	83094	glibc python systemd-libs	Python programs read and write the journal
+python-tomlkit	0.15.3-1	any	33c15e2823f1b0e17a19917f8701834551bf2c57ee678f8bebbfb281edab06fa	46638	python	tomlkit command line tools
+python-tornado	6.6-1	any	98f24e024437b6153b0c675c320989d463d7a25eda4b22a57a1a8536948434a0	400798	python	tornado Python package
+python-tqdm	4.70.2-3	x86_64	9116d32360fd31e36c0c1707149562aea9c6f0327eb6f43dd979674c3183c743	62243	python bash	Python progress bars
+python-traitlets	5.16.1-1	any	05f826d3c4dbd0a95bfc3513e5afdfe6b884d86fb47f5fb108e77bc0a57cca9e	70879	python	Python traitlets module
+python-trove-classifiers	2026.9.21.13-2	any	6d487ed8218175a5450e670ef99c3ab85b7706feb8603fa5abc7b6dd84ca2caf	12343	python	Python package classification data
+python-typing-extensions	4.16.0-1	any	cb760222ae30b0fb84e9fc015cbfc229585550e4e97e3f0a4f0e735ccd92d576	41398	python	Python typing-extensions module
+python-typing-inspection	0.4.5-1	any	a31cee776e0d09f1cfb8ac6f61b771d1351b51565a4b523790649703a92ca1ac	12328	python python-typing-extensions	Python typing-inspection module
+python-tzlocal	5.4.5-1	any	c3a42563589972157e07f39db51ab8c0dfdf6fffebc1d1c0bad39f2cdbb52342	16258	python	Python tzlocal module
+python-urllib3	2.8.1-1	any	53b684cadf984b2591fbedfa3903885f29f72d047e00b8a36318053442318ba6	102971	python	Python urllib3 module
+python-uvicorn	0.58.0-1	any	80c7cd6a102bfbec2ed8ac98ed552f586cc9cbd2fb5435266cae926bea2d2507	54266	python python-click python-h11	Python uvicorn module
+python-vine	5.1.0-1	any	ee2bee8aea694e491faacf9a79e79060c0b2a9ac719ad748931874556eb5ded4	7709	python	Python vine module
+python-wcwidth	0.6.0-1	any	392da99bb8cc9d2a5416c6db77fd42c49bb8ca3d6a4a9b49987db91417369da1	68646	python	Python wcwidth module
+python-werkzeug	3.1.8-1	any	c0e4cf0e0661144790b53530413e60d900c95860033c363c3329280aa7f610e1	171811	python python-markupsafe	Python werkzeug module
+python-wheel	0.48.0-1	x86_64	522c65090a372d6baf5e3d277fd31f75267ad5a4959a070f8a72e9eaff620c5a	26012	python python-packaging	Python wheel format tools
+python-xmltodict	1.1.1-1	any	2618e8909de59dbb585a5e4ee2bac01885e011074e33cb0df335c7a308a5e89c	8412	python	xmltodict command line tools
+python-yaml	6.0.5-1	x86_64	2d86a6cebc48fc42d43429c850666b5f7f8b9c4a3b409e0c3a750b4b08422dd1	37157	python	Reads and writes YAML files in Python
+python-yarl	1.25.1-1	any	d00223468c94a7ab1a01ab6c8b7c74180c950ec338c2cea3b86f5800b19d4161	50948	python python-idna python-multidict python-propcache	Python yarl module
+qca	2.3.12-1	x86_64	682a44598c6c7cb98f70c60f5161114a9f45cfe5d64bfa3e874e5dded8716845	703039	gcc-libs glibc openssl qt6-5compat qt6-base	Encryption for Qt programs
+qcoro	0.13.0-1	x86_64	ac6471bc75adb3b2356f1733ef415dd931304520144a6d834b46fe6e00972813	140670	gcc-libs glibc qt6-base qt6-declarative	C++ Coroutines for Qt
+qhull	2020.2-1	x86_64	442c7400c34d472bdb52a1a4aaa1d6c0395d4b170f46eea32df550c21facd825	1225337	glibc	Qhull convex hull library
+qpdf	12.4.3-1	x86_64	5f398f425ad824bc4c7a4e6c7ae89f424a32834d2f5229e49d087d8d58eabedb	1525577	gcc-libs glibc libjpeg-turbo openssl zlib	Changes and checks PDF files
+qqc2-breeze-style	6.8.4-1	x86_64	24f2f78a12f338618d9c8d7bfc099b002d1903276671d0fc833aaea5b6a60449	884887	gcc-libs glibc kcolorscheme kconfig kguiaddons kiconthemes kirigami qt6-base qt6-declarative	Applications useful for Plasma development
+qqc2-desktop-style	6.33.0-1	x86_64	70d7e9bfcef5821282a0422c293bd53632f502f8dd51a0c57f31ca7334f09775	1031234	gcc-libs glibc kcolorscheme kconfig kiconthemes kirigami qt6-base qt6-declarative sonnet	A style for Qt Quick Controls 2 to make it follow your desktop theme
+qrencode	4.1.1-1	x86_64	a7451bf2ee0e2882de150d49732126fb855102dfdfc5fdb01d9ae09f667f5c41	59953	glibc	Draws QR codes
+qt6-5compat	6.12.1-2	x86_64	27d9a50be5f154ec7b73f8c52d33cf6ea8f348900e9fe3dddaeec1f29bb8e176	706872	gcc-libs glibc icu qt6-base qt6-declarative qt6-shadertools	Module that contains unsupported Qt 5 APIs
+qt6-base	6.12.1-3	x86_64	7c2f8126eea494e78f073b3cede9451e01d5f10f8549ff7557ccebe5df8b3037	19701253	brotli cups dbus double-conversion fontconfig freetype gcc-libs glib glibc harfbuzz icu libdrm libglvnd libice libinput libjpeg-turbo libpng libsm liburing libx11 libxcb libxkbcommon md4c mesa mtdev openssl pcre2 shared-mime-info sqlite systemd-libs wayland xcb-util-cursor xcb-util-image xcb-util-keysyms xcb-util-renderutil xcb-util-wm zlib zstd	A cross-platform application and UI framework
+qt6-declarative	6.12.1-2	x86_64	9851e6364942769c918136be6376c02048810c759833691a310d581b8018cc70	27360602	gcc-libs glibc qt6-base qt6-svg	Classes for QML and JavaScript languages
+qt6-graphs	6.12.1-1	x86_64	a9ee38fa603d8a2d22c567473e7a60d69970e6c568677e001506facf9363667a	1314059	gcc-libs glibc qt6-base qt6-declarative qt6-quick3d	Charts for Qt programs
+qt6-languageserver	6.12.1-1	x86_64	c6d7f8bf59a6e976547a05bd99802543e2e663700dcdcba18fb0ee76e64c0285	597847	glibc qt6-base	An implementation of the Language Server Protocol
+qt6-location	6.12.1-1	x86_64	9f6f3413b72adcc11d26189309385b6726dc0e8a9e5e9813ff87c6b4bf86f163	879186	gcc-libs glibc qt6-base qt6-declarative qt6-positioning	Helps you create viable mapping solutions using the data available from some of the popular location services
+qt6-multimedia	6.12.1-3	x86_64	41211988d100460e1c7c6848e00ba37a0be739fde46f7219095f7eb66eaf8a05	2753283	ffmpeg gcc-libs glibc libglvnd libpulse libva libx11 libxext libxrandr pipewire qt6-base qt6-declarative qt6-quick3d qt6-shadertools	Classes for audio, video, radio and camera functionality
+qt6-positioning	6.12.1-2	x86_64	580136830ae9716035946e5705f6c54f274b29f7c3de8531497ef2ac9133145d	517401	gcc-libs glibc qt6-base qt6-declarative	Provides access to position, satellite and area monitoring classes
+qt6-quick3d	6.12.1-1	x86_64	971ebef43d02dac85ed628495571c713f27a5d339da5bac2153e5d4bd112bd39	10844093	gcc-libs glibc libglvnd qt6-base qt6-declarative qt6-quicktimeline qt6-shadertools zlib	3D graphics for Qt programs
+qt6-quicktimeline	6.12.1-1	x86_64	e7f0ab507e0a3fb27e01ea3c04d50ce9c252b843fa91415b9577da2fc48841ca	110558	glibc qt6-base qt6-declarative	Animations for Qt programs
+qt6-sensors	6.12.1-2	x86_64	5d85414a04821b3e110733d115177d9dabb7556d420c9413c9d39aef23c30498	258198	gcc-libs glibc qt6-base qt6-declarative	Provides access to sensor hardware and motion gesture recognition
+qt6-shadertools	6.12.1-1	x86_64	affc9e1ae04144bd21144a1f4918713b4959fa67db7bbb8c1f188ddbefd935cb	2373607	gcc-libs glibc qt6-base	Provides functionality for the shader pipeline that allows Qt Quick to operate on Vulkan, Metal, and Direct3D, in addition to OpenGL
+qt6-speech	6.12.1-1	x86_64	87e64d91a9663cb069a4fcbaf193d0bb3fe58f19e8cb3b06019e7104711fefdd	134631	gcc-libs glibc qt6-base qt6-multimedia	Qt Speech support
+qt6-svg	6.12.1-1	x86_64	033dbdee17be6ebd16cb31dfa7f07af129f85ee708dc5227fe34a1433d516fb7	372244	gcc-libs glibc qt6-base zlib	Classes for displaying the contents of SVG files
+qt6-tools	6.12.1-2	x86_64	43485e28fd5e4e01859a6e2555e059180c81a4d48577717f958cc536ea82198b	7691634	gcc-libs glibc qt6-base qt6-declarative zstd	A cross-platform application and UI framework (Development Tools, QtHelp)
+qt6-translations	6.12.1-1	x86_64	a69190c3c0bd6510437cd8579ba0fe9a8993c4bf1a7b109a1b219f7161697d36	2436657	glibc	A cross-platform application and UI framework (Translations)
+qt6-virtualkeyboard	6.12.1-1	x86_64	a22bbba1f6e6750cb3e87c6fbd8d97c7c6ed64836dc86a0902de94b3cc8a3d7e	2976461	gcc-libs glibc hunspell qt6-base qt6-declarative qt6-multimedia qt6-svg	Virtual keyboard framework
+qt6-wayland	6.12.1-1	x86_64	f282080f870fee31cbc8293b936328f91177e1c1c2e206c42401e08a5bcfda67	997413	gcc-libs glibc libglvnd libxkbcommon qt6-base qt6-declarative qt6-svg wayland	Provides APIs for Wayland
+qtkeychain	0.18.0-1	x86_64	7cd53dc85b3024ff0b57de30ab4c07293c1e401db96bfc7be24c7e6cbe189146	91779	gcc-libs glibc qt6-base	Lets Qt programs keep passwords in the wallet
+rdfind	1.8.0-2	x86_64	7f72d384a86052a6dfc7a97ad9f22b05ad81ea9703370cc8a1b290aaa779fcf3	56486	glibc gcc-libs nettle xxhash	Find duplicate files by content
+re2	2026.12.08-1	x86_64	2bca4d912076ef544a941a379e747adab3b6bbfe939726beeb41e3c388580bbc	274941	glibc gcc-libs abseil-cpp	Regular expression library
+readline	8.3-2	x86_64	9dd3cd598b7fbf812a59d62e42b43cb289d3fd4081de866916dc6db45a337c24	366783	glibc ncurses	Line editing library
+remmina	1.4.43-4	x86_64	ac7b0ae8e0ddd3a30ea6941e5ffcfee978388bebcff1e2b740013163e0b1268f	517974	glibc gtk3 glib curl pcre2 json-glib libgcrypt libsodium openssl libssh freerdp libvncserver libsecret bash	Remote desktop client for RDP and VNC
+rename	2.02-2	any	2db4a8a026562bdbafee9ac0248850f15eaf4e91de1597809b4bed604bf69463	9383	perl	Rename files with Perl expressions
+ripgrep	16.0.0-1	x86_64	55639d5e2864207b118cb065ef720dd9bf9a01a02c29ef10f0a8ac3cc1dcb772	1682732	gcc-libs glibc pcre2	Searches text in many files, very fast
+rlwrap	0.48-2	x86_64	2cfd91e92185a974371fbfcd3c1f0dd95b8069e96c6a5986ba1597ab50199016	114896	glibc readline ncurses perl python	Readline wrapper for command line programs
+rofi	2.0.0-2	x86_64	d9ea7aad85a7ac4f57cbab0979387aed5039531a71f39c4ad326c6e769967bf7	609670	glibc glib cairo pango gdk-pixbuf libxkbcommon wayland bash	Application launcher for Wayland
+rpcsvc-proto	1.4.4-1	x86_64	04f00472ea2f3637a79b16bdbbf1b7cbea16033ddf1c1daff9581fc223dd6c7d	71269	glibc	Compiler and headers for remote procedure calls
+rsnapshot	1.5.1-1	x86_64	dffb7c5b3b866a085b894389062e8ecd0385edf68e44d7769030dfcf50892170	67655	perl rsync openssh coreutils	Incremental filesystem snapshot utility
+rsync	3.5.2-3	x86_64	62d00a05b8aaa17af87e18980bd5cdf7ef4a6beba75fd641bfee1f35f1abb3dd	426083	acl glibc openssl popt zlib zstd	Copies and synchronises files
+ruby	4.0.10-1	x86_64	3d90589f878ba0fc67ce173749e635e1ab5427fafe3d19d8699fc96550760c86	12039709	glibc gcc-libs libyaml libffi gmp openssl readline zlib libxcrypt	Ruby language runtime
+runc	1.6.1-1	x86_64	cc44fce6e780879e2f76f77e0dfe45980a33bebf45451cc094fb3507beb973e0	2964104	glibc libseccomp	OCI container runtime
+runuser	2.42.4-1	x86_64	e164c8f894f496125c04b71898d4c17de21b981ed52d4277cfb6f03ddefde045	89835	glibc libcap-ng pam	Runs programs as another user or with fewer rights
+rust	1.100.1-1	x86_64	1bbf4c5554a07a60f9182c12c86b800c84b21d5d7d9e2eda706cf6607214770c	185753791	gcc gcc-libs glibc zlib	Compiler for Rust, made by the Rust project
+samba	4.25.4-3	x86_64	ccfc1c63a0b3997a2d68a0b2260a2ddb9f9d002ee9abc593910f2253aedff98f	1642729	acl attr dbus glibc gnutls icu jemalloc libcap libtirpc liburing libxcrypt lmdb ncurses pam popt readline samba-libs systemd-libs talloc zlib	Shares directories with Windows, Linux and macOS
+samba-libs	4.25.4-3	x86_64	061202ab91da3cfd95415fbdec42b6359b62dbdbb4a00089c16a882e50a8d858	8982486	acl attr dbus glibc gnutls icu jemalloc libcap libtirpc liburing libxcrypt lmdb ncurses pam popt readline systemd-libs talloc zlib	Libraries of Samba
+sane-backends	1.4.0-2	x86_64	b017973c5940557137999a4165d31f16de7a84953656bf7fb92aa97a98b714d9	4490890	glibc libusb libjpeg-turbo libpng libtiff libxml2 bash	Scanner Access Now Easy backends
+sbc	2.2-1	x86_64	db09ca1b52731382de7de1a90cf525dd73b819bb2e598bafda352f09289ea5eb	53303	glibc	Sound format of Bluetooth headphones
+scdoc	1.11.5-1	x86_64	0da7e002acdc30689b4f520adea2a302d100f3d9f57c4eb64f77c110636dc6e7	14375	glibc	Generate manual pages from scdoc markup
+screen	5.0.3-1	x86_64	885ab84e869a52ef45aed1e8f5fc3195f227c65223f30b9751786fa26d5e9411	629397	glibc libxcrypt ncurses pam	Keeps programs running when the connection ends
+scummvm	2026.3.0-2	x86_64	679aba11e46e05da1f31a8db881776f9d40f0a3496310fee9c2c8b468a66a554	61377251	glibc gcc-libs sdl2-compat libpng zlib libvorbis flac freetype curl	Adventure game engine interpreter
+sddm	0.21.0-1	x86_64	20bd3c59fdbc250d4e74f83b1caa333977051cbc0b0330646500dc141d9cdc32	3764044	bash dejavu-fonts gcc-libs glibc libxau libxcb pam qt6-base qt6-declarative systemd-libs xauth	QML based X11 and Wayland display manager
+sdl2-compat	2.32.76-3	x86_64	69dba4e5956b43adf547e64d01c7a2b6366d01fd5caaafad127f2051fb19b26d	554847	glibc sdl3 bash	SDL 2 compatibility layer using SDL 3
+sdl2-image	2.8.12-1	x86_64	70946b721f05cdb9aaa5ee8f94b44d00c4915c8f930dd139af54d20f2de1cd2d	146748	sdl2-compat libpng libjpeg-turbo	SDL2 image loading library
+sdl2-mixer	2.8.2-3	x86_64	6356e372d5ea085c7ea412944a1804e20ef6d3587e4ccfcf8bd859bc88486185	87527	sdl2-compat libvorbis	SDL2 audio mixing library
+sdl2-ttf	2.24.0-2	x86_64	948a06bb330f4dfa0621da8d04f788947733f20fbeb6869d4a16759bbbf20bac	59277	sdl2-compat freetype harfbuzz	SDL2 font rendering library
+sdl3	3.4.22-3	x86_64	8312bcd2ca53068f6e04ef0907fd409cfb08da9cd38c926487162daa664dbd2b	2139846	glibc gcc-libs alsa-lib libx11 libxext libxrandr libxcursor libxi libxfixes wayland libxkbcommon libglvnd	Simple DirectMedia Layer 3
+seabios	1.17.0-1	x86_64	5a91eef27282481203e0d686a4d066216c5e8841c0efa0cbca65c9a754086194	123131	-	Legacy BIOS firmware for virtual machines
+seatd	0.9.3-1	x86_64	0736aea7d24236df7d30e989c54fb2edae37dbc17f7abcf26b8f72ddcc434738	23862	glibc systemd-libs	Gives the screen to the user who is logged in
+sed	4.10-1	x86_64	f483baaa7a4944df83a3b33b5b4b880fe4865d2cbdb3fda48141fe0570d29ee0	248064	glibc	Edits text streams
+server	1.0-1	x86_64	aa030fd463128788c8521f8cc98c0e1a1a5252d514f5dda07378e5cb3ccc4c8e	1075	base openssh	Server edition
+sfml	2.6.1-4	x86_64	06e241f24c191b6b966bbdb1012a6e4d5e042786359c8169b286e6edd5f6f16a	611611	glibc gcc-libs libx11 libxrandr libglvnd freetype libjpeg-turbo openal-soft flac libogg libvorbis libxcursor libxi libxext libxfixes systemd-libs	Multimedia libraries for C++
+sfwbar	1.0_beta16.1-2	x86_64	1cfd4b235503a0bd1e99e14915bda1eadf2e8908046a509580161df0518009c9	309196	glib glibc gtk-layer-shell gtk3 json-c libpulse librsvg libxkbcommon wayland	Panel with a start menu, windows, sound and WiFi
+shadow	4.20.5-4	x86_64	2fe47acadd1a604d13811a2d04ad7948c1dd7da1cde583b8bc30367d84e796b5	357434	glibc pam libxcrypt	Users, groups and login
+shared-mime-info	2.5.1-1	x86_64	d988c054b2f62ef1fdcef8a25f35e9c0cc5634201d710772701ab927cc3b4579	942820	gcc-libs glib glibc libxml2	Recognizes the types of files
+skopeo	1.25.2-1	x86_64	8a969a4b2f995e1abe6f434db9b842bfa53d5a6639d0fa560b44fde5769b69af	9312704	glibc	Inspect and copy container images
+sl	5.02-1	x86_64	a5313166f80364d413edfc17ddc8bb1f8cd9216397a34d0271a97981a9678de1	6826	glibc ncurses	Steam locomotive animation
+slurp	1.5.0-1	x86_64	f79b6ab7d606637452b0476c5f72df2f5ec174cf8d4ad78836a9ffe27837b295	18040	cairo glibc libxkbcommon wayland	Selects a part of the screen
+smartmontools	7.5-1	x86_64	a4eac66e281a51727cf0ad77708b58f95380212db32d42ab618ebf92a12673ef	707134	gcc-libs glibc libcap systemd-libs	Watches the health of disks
+snappy	1.2.2-1	x86_64	846a2b8047e0f603f5de68b173ade4fd8a0119df6622da853fb165796774fb96	38844	glibc gcc-libs	Fast compression library
+socat	1.8.1.3-1	x86_64	af214c44dfa9668f03b7e51c2e833df52d545e4c2a62767132b7caf0a8a3647f	277982	glibc openssl readline	Connects two data streams
+solid	6.33.0-1	x86_64	dd6651cea3b63f8fd92f8a158afc5e9fea357a0f344479b316933829269fe446	650474	gcc-libs glibc qt6-base systemd-libs upower util-linux	Hardware integration and detection
+sonnet	6.33.0-2	x86_64	dd650165bfbfdfd2dbdbc4544942367dd55422892765fe6aec481157264a1095	454058	gcc-libs glibc hunspell qt6-base qt6-declarative	Spelling framework for Qt
+sound-theme-freedesktop	0.8-1	x86_64	d17709129a18cb24efddf7f1bf679f30ea9327899024813cfee5b7adbf29c004	379101	filesystem	Sounds for events
+soxr	0.1.3-1	x86_64	107012dbae63314d4446664396c3c9672fb5a9447c39809703259b8be7d4d2c9	171646	glibc gcc-libs	Audio resampling library
+spdlog	1.17.0-2	x86_64	b11c0ab1b4a8ff03a093c71350cdcacfcb0ad24b1ad886b9f8f2438769486159	203909	glibc gcc-libs fmt	Fast C++ logging library
+spectacle	6.8.4-1	x86_64	4e67857217a111db36b7d68117a2a0c61f39d5b66f004bb8d6c367678f85f254	2572391	gcc-libs glibc kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kglobalaccel kguiaddons ki18n kio kirigami kjobwidgets knotifications kpipewire kquickimageeditor kservice kstatusnotifieritem kwidgetsaddons kwindowsystem kxmlgui layer-shell-qt libxcb prison purpose qt6-base qt6-declarative qt6-multimedia tesseract wayland xcb-util xcb-util-cursor xcb-util-image	Takes pictures and videos of the screen
+speex	1.2.1-1	x86_64	f7599956acb6a24b99b532e9afc41d1b89f5ca8498325a8560e5fce61f3fe74c	503394	glibc libogg speexdsp	Speech compression library and tools
+speexdsp	1.2.1-1	x86_64	257a88cc37116d9a6404e274e42a66c021d5eefe88aa29015b491504acbd36f5	469047	glibc	Speech signal processing library
+spirv-headers	1.4.370.0-1	x86_64	4c18ee951aed8fe51a6d874916aae869d57dc6fd67471f11025d9b0d43234a4b	240999	filesystem	Headers of the SPIR-V format for graphics cards
+spirv-llvm-translator	23.1.4-1	x86_64	9ca90b76aa45e0492ef4282a3e706662dd29b3d801c34c9bcca8df7397b81afa	1346927	gcc-libs glibc llvm-libs spirv-tools	Translates between LLVM and SPIR-V
+spirv-tools	1.4.370.0-1	x86_64	d8c4ed67a7ad43304beb52accf0433472b14da94792e38a4e8db2adeb7785316	2520501	gcc-libs glibc	Checks and optimizes SPIR-V programs
+sqlite	3.55.0-1	x86_64	2cc7b11ac607dd17d9c6b560875f82267720e95ae092d6e35469f98d5037c969	1644547	glibc readline zlib	Small SQL database
+squashfs-tools	4.7.5-1	x86_64	796f9ce9b7ac4d8e0ceeed522bb45899b3d9b4768d6052e34621f51eddca34b6	246495	glibc lz4 lzo xz zlib zstd	Packs directories into compressed read-only images
+steam-devices	0.20260625-1	x86_64	6b538f327ce34e966b96a4cdb7a0d59d834e55891da18b8e34b2f2a1ffa2f2e2	3428	systemd	Lets Steam use game controllers and VR headsets
+stow	2.4.1-1	x86_64	d25f1a2d4d618b3db384100a275d1ad5f7e6af78be3d4f57d525a60c59b5c352	117471	perl	Symlink farm manager
+strace	7.4-2	x86_64	f6b6d6324f776f1feb4112241163d7cc3a1e7d2e085921e884ae7dfbf720b477	613853	elfutils glibc ncurses	Shows the system calls of a program
+stress-ng	0.22.03-6	x86_64	10eb64e197a4dcc82eb6ade4bb8d2733a1f7bfdc7d8967ac3efcfdea83ac98a5	4040747	glibc gcc-libs libxcrypt zlib xz acl	System stress testing tools
+sudo	1.9.17p2-1	x86_64	a1abe6783befcf690472b7c46180b869f0f58f40dbc355d1f3b73bee947c2f15	1509514	glibc pam zlib openssl	Runs commands as another user
+sway	1.12-2	x86_64	486c1fca1a7366ccc4fa2f1762d5c2cba0ec61b7b5228d6bed74a4e494128128	5389449	glibc wlroots json-c pcre2 wayland libxkbcommon cairo pango gdk-pixbuf pixman libevdev libinput libdrm systemd-libs libxcb xcb-util-wm	Wayland tiling compositor
+swaybg	1.2.2-2	x86_64	0d7610faeb14a6766b9b9429caae2030e157a0df6eee8ffff3901e544a5f21c6	15199	cairo gdk-pixbuf glib glibc wayland	Shows a picture behind the windows
+swayidle	1.9.1-1	x86_64	3b524da0579090bf753a9687ef921822a49d68d3b65d9a9aaf2bcd2164f36f82	14539	glibc systemd-libs wayland	Does something when nobody uses the computer
+swaylock	1.8.6-1	x86_64	b37a707a93d711d6e6487751b98f884e898aad17682b509bc9514fe4be54c36a	30204	cairo glibc libxkbcommon pam wayland	Locks the screen
+swig	4.5.1-2	x86_64	10adf970b75e0e040366203a1b28bc26fb31d80da94309f398cddf196e1a8c33	1402915	glibc pcre2 gcc-libs	Generate scripting language bindings for C and C++
+syndication	6.33.0-1	x86_64	676521d2653ec6c53ad0e486444da197edb873b723515e65d99688ccfa4f3a36	307408	gcc-libs glibc kcodecs qt6-base	RSS/Atom parser library
+syntax-highlighting	6.33.0-2	x86_64	1e97e20f1922ab269a6c0261e97ac2cccdea15c0ceaddd6cb5434c3e1d0d5e57	1897024	gcc-libs glibc qt6-base qt6-declarative	Syntax highlighting engine for structured text and code
+sysbench	1.0.20-1	x86_64	5717dec428408ddeaaa3a5dfee75d2cb6b0c2742972355f1c10bf1b5ebc8a688	131338	glibc luajit ck libaio mariadb	Scriptable system and database benchmarks
+sysstat	12.7.8-3	x86_64	aa50b4174446617b8bfda384df7b28c0860407978cdfa7d6fa510562e24ffcb6	413519	glibc bash	System activity statistics tools
+systemd	263-6	x86_64	a2d1b1cd4d8dbee8e9f430a27d54a4e38fac13ce548eb57787a13aa001e50e8e	10338436	glibc gcc-libs kmod libcap libseccomp libxcrypt openssl pam systemd-libs util-linux xz zstd	Starts and manages the system
+systemd-libs	263-6	x86_64	de5820c772ecf7f02ef6c750f3c354f83021e59c8e0a405e545e9331789456c4	825507	glibc	Libraries for programs that talk to systemd
+systemsettings	6.8.4-1	x86_64	350eb2b1ca8a5b8947407968872ef36746a01f493e1e98cbc8206f7d573b2ee9	483359	gcc-libs glibc kauth kcmutils kcolorscheme kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons ki18n kio kirigami kitemmodels kitemviews kjobwidgets krunner kservice kwidgetsaddons kwindowsystem kxmlgui plasma-activities qt6-base qt6-declarative	KDE system manager for hardware, software, and workspaces
+taglib	2.3.2-1	x86_64	00d093059ce8bc3a9aeb928ec2d9d2c339c1f13487d895479f73b4368319d8c5	747073	gcc-libs glibc zlib	Library for the names and covers in music files
+tailscale	1.106.8-1	x86_64	011d938c00a4a3171411b2cfc42ce1ae137f04ec1f553088228c035b2f664765	17752996	ca-certificates glibc iproute2 nftables systemd	Connects your computers through a private network
+talloc	2.6.0-1	x86_64	13d9de8f9e06172f0a31d786f593a45fd8bcce7276e3fb26f9f1cfa515e93626	43815	glibc libxcrypt	Library that manages memory in trees
+tar	1.35-1	x86_64	5e54bf40a2a21e5e6346d8c4605fac98169a003932a26f60e1c8c43340f0dd40	834930	glibc	Archive program
+tcpdump	4.99.7-1	x86_64	0853e2579574ef08b0802a4684413d1799b729c9f6f25f37e6b88e7c40a496dc	515386	glibc libpcap openssl	Shows network packets
+tesseract	5.5.6-1	x86_64	167bd22f80b72c71b9c77269579ca58a427181f0299c1ac7239c605aa18fbe88	2081758	gcc-libs glibc leptonica libtiff	Reads the text in pictures
+texinfo	7.3-1	x86_64	56de93d2b3e0c657e06ec1edc98e121f9ab80f3cd589a52a2890178bedc916fb	2415245	glibc perl ncurses	Documentation format of GNU
+threadweaver	6.33.0-1	x86_64	128ba3903bab1551f3f27b5eed3ca34401470ee0472aea13a2af2133f9662adc	112332	gcc-libs glibc qt6-base	Runs work of KDE programs side by side
+thunar	4.20.8-2	x86_64	d7748832b2976966f17ca3dfd9631c9be0ca4ba59657b3b17c7b7d32120617dc	1858265	glibc glib gtk3 exo libxfce4util libxfce4ui xfconf pango libnotify libgudev tumbler bash	File manager for Xfce
+tig	2.6.1-1	x86_64	b26b94b7bf1eeba0dfb8ff12218e47c76f7fb005a7d37b8c8be5b92bfe21e42a	269300	glibc ncurses pcre2 git	Text mode interface for Git
+time	1.10-1	x86_64	f087565ca40810b3a2836da91b3c3db12efa36990b9389ab9c47b825979216fb	35583	glibc	Measure command resource usage
+tinyxml2	11.0.0-1	x86_64	e5c136c79fa40c4181e61606aeac0c09435fc4718b45e8f92d52d969ad9133d5	55791	glibc gcc-libs	Small XML parser for C++
+tllist	1.1.0-1	x86_64	73be9309983ffa1b415b38ddba5582ecf6b390a69b8796d7740502bb5a04f5ea	6797	-	Typed linked lists for C
+tlp	1.11.0-1	any	bdabe6b93cad4f746815e0a012eaf0a6f50a17b95778522e10abe133ba1502e3	108586	bash perl usbutils grep coreutils sed	Laptop power management tools
+tmux	3.8a-1	x86_64	0184ccc1ff6a4f24124513a0ac4c4e3dbc838b94732310a3c50cbe27f056a17a	663598	glibc libevent ncurses	Several terminals in one window
+tomlplusplus	3.4.0-1	any	d44f6b4a4a8fe0ab2f9ddc698e5dd4df0cc5aac18b24d4a7e162ed0c03577e44	103658	-	TOML parser for C++
+tor	0.4.9.18-2	x86_64	1d021a3d7d5948ef0611f06e51ee6ce7d4293ee8b3089298661b7b9cc7362fb8	5568518	glibc libevent openssl zlib libseccomp bash libcap systemd-libs	Anonymous network client and relay
+traceroute	2.1.6-1	x86_64	bcd65571bfe5b5e9e87beee5ef113bc85ff41b9d68f81071e82d2dae432cae72	56973	glibc	Shows the way of packets to a server
+tree	2.3.2-1	x86_64	8f703bc7b0c49e806fb8d9e4e0e0ab593dbbc7b088696ec1a4542e049d69302b	57808	glibc	Shows directories as a tree
+tree-sitter	0.27.1-1	x86_64	1c88906485bfa8f08b1b4e439afa6e7cc50082217013f4edc5a41610837bbf83	132287	glibc	Incremental parsing library
+tumbler	4.20.1-2	x86_64	906078b7504b294abf9153391f119b0e0ebcc9d9bb0ebc40a2869bc77100e489	191926	glibc glib libxfce4util gdk-pixbuf freetype dbus curl	Thumbnail management service for Xfce
+tzdata	2026f-1	x86_64	8a3893d14829bef16130082dbad7c2e74e0e318ab6c024361daafd80472e91c1	142891	filesystem	Time zones
+udisks2	2.12.1-1	x86_64	8f87681866f52ecc18c7a0db2a3ff2e72fdcf8bd6cc6cb836099e54c901df1aa	1082579	acl dbus dosfstools e2fsprogs glib glibc libblockdev libgudev polkit systemd-libs util-linux	Mounts USB sticks and disks for normal users
+unibilium	2.1.4-1	x86_64	bf70f2baa43cfb23fdbd73756d613dd2a36dcdb6a624217b7d1582d419e7b15c	96212	glibc	Terminal capability database library
+union	6.8.4-1	x86_64	63c7b008452594f29fbd4f2e67c5af8ebd5dfead1545cc58d92beead5c1c3481	1360882	cxx-rust-cssparser glibc kcolorscheme kconfig kcoreaddons kguiaddons kiconthemes kirigami qt6-base qt6-declarative zlib	Style of the Plasma desktop
+units	2.23-2	x86_64	71644c0aece45a1099cebdd0b39e71644ff3a4d1d8c5082bf7592d10d37f780e	293429	glibc readline	Convert units of measurement
+unixodbc	2.3.14-2	x86_64	0335e11674baa007323e2fe52e0c23ada69332833c61cae19baff6d3bfb797d6	288331	glibc readline libtool	ODBC driver manager
+unl0kr	3.2.0-1	x86_64	5f3579ddceb0408e8a163bafea98502c783ea6edb05c12528c69f2e7df602539	328396	glibc inih initramfs libinput libxkbcommon systemd systemd-libs xkeyboard-config	Question for the passphrase of an encrypted disk on a touchscreen
+upower	1.91.6-1	x86_64	fe2d3905f2a929b72329c09c965bb717f4cc72529e0d90a4b8fad51af7f66f8e	153345	dbus glib glibc libgudev polkit systemd	Battery and energy settings
+usbredir	0.14.0-1	x86_64	7961cdde36844ffa15e4f88d6f86619c6c2735ac5793636d557576d78d021997	62730	glibc glib libusb	USB redirection libraries and tools
+usbutils	020-2	x86_64	2e250d28c2e681d7baad7f668a55ae47be116830969883df12f26d05039ea8f1	111659	glibc hwdata libusb systemd-libs	Lists USB devices
+utf8proc	2.12.0-1	x86_64	6ee21e39b572f2f9462451a5ac0e729e7a42a7c93ccd4a652a6c525e223df078	97677	glibc	Compares and splits Unicode text
+utfcpp	4.0.6-1	x86_64	014f25922afa7beb3c3f8734cd61ab34e57e0b778013554ee3b9253b32f9fcec	11094	-	Headers for UTF-8 text in C++
+util-linux	2.42.4-3	x86_64	b3ac10f271f79069835e9e235aa6b19439a4f413a9227879278cc916f0785b3f	4471084	file glibc libxcrypt ncurses readline systemd-libs zlib	System programs for disks, consoles and more
+util-macros	1.20.2-1	x86_64	5312c918cd530f2b628531d79cbdc3f4b14ddd48f5cca42b72dfde4d7cb04cbb	23552	-	X.Org build macros
+valgrind	3.25.1-2	x86_64	2206c8dd450d8b73810744b1df9f550e1d28ded0ec508134744b4927b4c467a0	10697495	glibc gcc-libs bash perl python	Memory and performance analysis tools
+valkey	9.2.2-2	x86_64	d01ed862875febdd2c40f17979d3172adb18378ec4fcbe51928b3f19331c1987	2427947	gcc-libs glibc openssl systemd-libs	Fast store for data in memory, compatible with Redis
+vifm	0.14.5-4	x86_64	2d8fd6148dff444704c60f8c4e13d3839d73966bdcc20f8e4fe567de1104c00b	1117327	glibc ncurses file perl bash coreutils	Terminal file manager with vi bindings
+vim	9.2.1571-3	x86_64	5753a9e8f42ac003e58744b5dce3652d2518c2729ffd77a3dae3155ec8b4efa6	9430648	acl glibc ncurses	Text editor
+vulkan-headers	1.4.370.0-1	x86_64	2d144bf6d7a75409a0951308e00ad85cf101629137e87dc78047fe3c9e58fe8b	2207589	filesystem	Headers of Vulkan
+vulkan-loader	1.4.370.0-1	x86_64	ca38e60096ac5b05157b4bb6ce87f17625986562bc54646e48f838eacf98fbd7	212597	glibc	Finds the Vulkan drivers
+vulkan-tools	1.4.372-3	x86_64	2d6db0afbc2388d6ccb4d58f859ac4684734e73731dfc67d469ca1366c394137	520995	glibc gcc-libs vulkan-loader libx11 libxcb wayland libxrandr	Vulkan diagnostic tools
+vulkan-utility-libraries	1.4.372-3	x86_64	57d2d1c06037ca42468c8578d1295b957450a4b045a8b60a52ae7b18c16e1fdb	800910	glibc gcc-libs vulkan-headers python	Vulkan utility libraries
+wayland	1.26.0-1	x86_64	8c3947a06de02e4633baa6d3fa3e6393739ffd9bf0b59d324181ed47f86f2691	170687	expat glibc libffi libxml2	Protocol between programs and the screen
+wayland-protocols	1.50-1	x86_64	75fd98394fbcb79458fbe60ab69c76e9014e6ed8f967450707260494a40ae9a1	152892	-	Extensions of the Wayland protocol
+wayland-utils	1.3.0-1	x86_64	0fb68038cbb99d4574afa594e5c015078b907d99d369617472dda5b393f3ef10	25328	glibc wayland libdrm	Wayland diagnostic utilities
+wayvnc	0.10.2-1	x86_64	f05a5b119d0f36eb2d787ac757edb05b442b4417f0073eb48010d5f18d348d57	86226	aml glibc jansson libdrm libxkbcommon neatvnc pixman wayland	Shows the small desktop on another computer
+weston	16.0.0-1	x86_64	23488f4814d13f9863bf07a178b964bb9e8108c0d077894eb012d87807353987	991625	glibc libdrm libinput libdisplay-info seatd pixman wayland libxkbcommon cairo pango libjpeg-turbo libwebp mesa systemd-libs	Reference Wayland compositor
+wev	1.1.0-2	x86_64	be71c8aec727ab6c6cf34811fb33fb2660160de31ec090a33886b7a98a15db9f	19015	glibc wayland libxkbcommon	Inspect Wayland input events
+wget	1.25.0-1	x86_64	a5bdb50487e4c770c69ef672a9e6e9fd5729c0a66b50ec45f7e670da25cae790	325007	glibc openssl pcre2 util-linux zlib	Downloads files
+which	2.26-1	x86_64	1052b6941c596e5795bdc9ab0bff5ab15864770b9f56c644750c7e80573ce92d	28471	glibc	Shows where a program is
+whois	5.6.6-1	x86_64	c37b34a45af7716fcc6ceba88ac3549b928944f4535ec02d7e47711d4eea2f1c	54023	glibc libidn2 libxcrypt	Query registration information
+wine	11.21-1	x86_64	412c327e57ebd8af2b66e0f58994a1134dcbfb273967d9a30b8a6c0002eb8d05	101782798	alsa-lib bash cups dbus fontconfig freetype gcc-libs glibc gnutls gst-plugins-base gstreamer libpulse libusb libx11 libxcomposite libxcursor libxext libxi libxinerama libxkbcommon libxrandr libxrender libxxf86vm mesa perl systemd-libs vulkan-loader wayland	Runs Windows programs and games
+wireguard-tools	1.0.20260223-1	x86_64	3606d9ca6d4c21c822465b1c0200b501a8aa4c5453fec60775a09a7156510443	64313	bash glibc iproute2 nftables	Fast and simple VPN
+wireless-regdb	2026.09.03-1	x86_64	a803b7a8b50d8a33f4630df731d95279c24182dba19041ecb7abbb2a07790fd0	5002	filesystem	Radio rules of all countries
+wireplumber	0.5.21-1	x86_64	018dc8182fab4ebadac5680f3498a4afc660f4bbd953a1026746982fdd6b5587	686198	glib glibc lua pipewire systemd-libs	Decides where sound goes
+wireshark	5.0.1-2	x86_64	27bdd0b1b059cd2108ac6bd95018f5d4c3ce10ee17a8286461ca260c56c52a31	43285702	glibc glib libgcrypt libgpg-error libpcap libxml2 pcre2 qt6-base qt6-svg gnutls libssh libnl libcap zlib zstd brotli lz4 nghttp2 lua snappy bcg729 c-ares libmaxminddb speexdsp	Network protocol analyzer
+wl-clipboard	2.3.0-1	x86_64	9cbb07b11eb924b49934428bc31b883fe5904a8ec87548a4a009dfb2e222869c	51760	glibc wayland	Copy and paste in the terminal
+wlr-protocols	0_git20250702-1	any	c3bac69fd34f74bd33f33268de0919e460cbd34d78024fb6718f4d9626cea884	21155	-	Wayland protocol extensions for wlroots
+wlr-randr	0.5.0-1	x86_64	059b71f7592dbe9149f73892db7b2fe1c6c9be52185dc4c8a507d194501153e7	11874	glibc wayland	Size and position of screens
+wlrctl	0.2.2-1	x86_64	c4d94a159b3792740d229fa9d740b071e52ed159c58c46e0a3d94ff3a20fbdd6	19922	glibc wayland libxkbcommon	Control wlroots Wayland compositors
+wlroots	0.20.3-3	x86_64	a8fa146545b65057fb373f717df179bc8b500cc791c18ee929278738da0c7bc3	568954	glibc libdisplay-info libdrm libinput libxcb libxkbcommon mesa pixman seatd systemd-libs wayland xcb-util-wm	Building blocks for a Wayland desktop
+wlsunset	0.4.0-1	x86_64	2f4de9feb990f95e175d24a63e8e132a46927d6a719e9c35ec53ea4ed5aecf59	14195	glibc wayland	Adjust display color temperature on Wayland
+wtype	0.5-1	x86_64	e40213aff23b6ddffd16af4b41dd652f9034af2032d24486461dc8e68f64e695	9726	glibc wayland libxkbcommon	Type text through Wayland virtual keyboards
+wvkbd	0.21.1-2	x86_64	d9dcdd72abe16abfb944147518cb79e37c87a5c92f18a987ca1fb17b64e3e195	77738	cairo fontconfig glib glibc libxkbcommon pango wayland	Keyboard on the touchscreen for the light desktop
+xauth	1.1.5-1	x86_64	9047e21375020b6bf5b694d657411fdb0525e6592e32556e1a906246bc4e7da1	28142	glibc libx11 libxau libxext libxmu	Permissions for X11
+xcb-imdkit	1.0.9-1	x86_64	4ab0082fa41a1e3dd696303318f2eb314d5dcfdf6fae5bceb7f25287c8d37633	406125	glibc libxcb xcb-util xcb-util-keysyms	XCB input method development kit
+xcb-proto	1.17.0-1	x86_64	3ed6434e944db7eba89d306e9d72b9c886b367b768376276b879d8f6fea9d9d7	143163	filesystem	Descriptions of the X11 protocol
+xcb-util	0.4.1-1	x86_64	0afb34a1840a8ff4c6ea21f3f59dec2a1156dda63b358dc8b3190cc33d0d5274	11683	glibc libxcb	Tools for libraries that use xcb
+xcb-util-cursor	0.1.6-1	x86_64	95c5a5a4914a3d3dd5566fdd77edb1b5165a160578bd88a33b1b3bfcb37fff70	11391	glibc libxcb xcb-util-image xcb-util-renderutil	Mouse pointers for xcb
+xcb-util-image	0.4.1-1	x86_64	acad80c1bbae3f6ad12c52f9557e3b3950dc98a763c2442508a86747818d0f31	18085	glibc libxcb xcb-util	Pictures for xcb
+xcb-util-keysyms	0.4.1-1	x86_64	a9201496297aa3c60daec29e462f7f2a5b69caea36688157626553c765d7155b	6389	glibc libxcb	Names of keys for xcb
+xcb-util-renderutil	0.3.10-1	x86_64	9e50f4cdaae74fa757e0bbdc81639ae2b98935f3aac2df650660c21efd515098	8851	glibc libxcb	Drawing functions for xcb
+xcb-util-wm	0.4.2-1	x86_64	26c51c9610589087be51136900dcd1f79e982c931af4727b6841495371e7ae53	35928	glibc libxcb	Window manager functions for xcb
+xcb-util-xrm	1.3-1	x86_64	da97d34b21002407403369909744c5c0e02aec258c2b0392fa92a02a5a69ece1	16006	glibc libxcb libx11 xcb-util	XCB resource manager utilities
+xclip	0.13-2	x86_64	65ae7ca1231df4dc3910a30ab9a20c1b46f621d196871e3918f4d219e8fbd9c4	21225	glibc libx11 libxmu bash	X11 clipboard command line tool
+xdg-dbus-proxy	0.1.9-1	x86_64	e1a1fb3cb71ee4f363a7e6566b55e00099515b82542abf76807f409ce0a14290	35847	glib glibc	Lets programs in a sandbox use only parts of D-Bus
+xdg-desktop-portal	1.22.2-1	x86_64	4b0817d1739a92ca3b33100626e38b0cb2b634a165d508dc169f05649dddaa36	583145	bubblewrap dbus fuse3 gdk-pixbuf glib glibc gst-plugins-base gstreamer json-glib libgudev pipewire systemd-libs	File windows and screen sharing for programs such as Firefox
+xdg-desktop-portal-kde	6.8.4-1	x86_64	a1d61d62d8c16ea3aabe1d803f3a4f9d038ff671cf33c510dce0e92287e2d03e	1045727	gcc-libs glibc kcmutils kconfig kcoreaddons kcrash kdeclarative kglobalaccel ki18n kiconthemes kio kirigami kirigami-addons kitemviews knotifications kpipewire kservice kstatusnotifieritem kwayland kwindowsystem libxkbcommon qt6-base qt6-declarative wayland	A backend implementation for xdg-desktop-portal using Qt/KF5
+xdg-desktop-portal-wlr	0.9.0-1	x86_64	62f19428a3e831e785ae8de04c23fb5b1de968ed61103e9e8df2caccd2247d9e	62237	fuzzel glibc inih libdrm mesa pipewire systemd-libs wayland xdg-desktop-portal	Lets programs record and share the screen of the light desktop
+xdg-user-dirs	0.20-2	x86_64	e9c6bbe0a3f46dc68e0d05cf508ff8d82bcb7368160bcc9acf98b0516d1f67a6	50382	glibc	Creates directories such as Downloads and Pictures
+xdg-utils	1.2.1-1	x86_64	f89cf10250460d964099e7a6486edbe6a38deda23cdd4c5e2c5c1167ef70707e	30770	bash file	Opens files and addresses with the right program
+xfce4-appfinder	4.20.0-1	x86_64	b0ae59b39c92047ea1c515b82382fb47ded55ad8e08acd48fa95ad050337bcb3	203780	glibc glib gtk3 libxfce4util libxfce4ui garcon xfconf hicolor-icon-theme	Application finder for Xfce
+xfce4-taskmanager	1.6.0-1	x86_64	d42e4b793ec21f79f8e605bcfb0d0d1e1773e4399c27d9324a4da699e2349342	146702	glibc gtk3 libxfce4ui libxfce4util libxmu	Task manager for Xfce
+xfconf	4.20.0-1	x86_64	4c61f56d4c6f1304d13da8abdc1e22f48c98ddbd6dbb19672da417602b5f25c4	216736	glibc glib libxfce4util dbus	Xfce configuration service
+xfsprogs	7.3.0-1	x86_64	e809fae4f27124315e7329bf9296ff90f82f2e65860b252c94cfd248fe3bfa57	1259914	glibc inih liburcu util-linux	Tools for XFS file systems
+xfwm4	4.20.0-1	x86_64	d63e7690d27f60e439e2bf6c3f8b1529eb633fe66ec166339f6851e5f01df33b	559558	glibc glib gtk3 libxfce4util libxfce4ui xfconf libwnck3 libx11 libxinerama libxcomposite libxdamage libxfixes libxrender libxrandr hicolor-icon-theme	Xfce window manager
+xinit	1.4.4-1	x86_64	4ae27e8a072c60831e3bdb8a054ee774206ee8781f73230dc489139aef502d09	16009	glibc bash libx11 libxext libxmu libxt libxcb libxau xauth	Start X sessions from a terminal
+xkbcomp	1.5.0-1	x86_64	3c2d07198c5d1c3e33492019becfad257264b88651b264f6c3d32845c3164141	106486	glibc libx11 libxkbfile xkeyboard-config	Translates keyboard layouts for X11
+xkeyboard-config	2.49-1	x86_64	898a1c2ff06bba88daf3c39130f166add00ab624866698d8cf9ffceb64cf5394	1068589	-	Keyboard layouts for graphical programs
+xorgproto	2026.1-1	x86_64	612478ac2babb3ec3a9c92c2f8eb20910560377d7659a617108db7d4cf87f0f6	594901	filesystem	Headers of the X11 protocol
+xprop	1.2.8-1	x86_64	111888e87c10b69b5466209aa5a3ab7da1f67eab4a4ec241bd70f4767585fee1	27973	glibc libx11	Shows the properties of X11 windows
+xrdb	1.2.3-1	x86_64	7cee7df56e7cd857dd01f8f95014f2225c2f079f5b7bbe07a8b9ea9d954f4b5a	20310	glibc libx11 libxmu	Loads settings of X11 programs
+xsel	1.2.1-1	x86_64	209293065b81fd3f6d364792c5e005a0d817be285a6138a33c0a720c837ebff9	18270	glibc libx11 libxt	Access the X11 selection
+xterm	415-1	x86_64	2767497ff23a312a603f8d95d9de491e3e95f5aa32421079c0b2f1ffa82d0b88	482008	glibc libx11 libxaw libxft libxt ncurses bash	Terminal emulator for X11
+xtrans	1.6.0-1	x86_64	1bd62d3f220c4dd2ae9ee771eca0d72ebd84041fb4ea60dda79d6c7ce0321be8	35840	filesystem	Connections of X11, only for building
+xwayland	26.1.0-2	x86_64	d6e0fb820db95fa91e4208e033c32ff1d8533ffe6645ee8eea8bb929e42e5682	1196283	glibc libdrm libepoxy libxau libxcvt libxdmcp libxfont2 libxshmfence mesa openssl pixman wayland xkbcomp xkeyboard-config	Runs X11 programs on a Wayland desktop
+xxhash	0.8.3-1	x86_64	69f20a1b7dba1ed8394434b5652c7593114e352e8b7df543173ffecab5e8e7c5	111475	glibc	Fast non-cryptographic hash utilities
+xz	5.8.5-1	x86_64	e7c57a932c5caa20017fe6104aef72ba1a6350b20657ad91cc14691f6cfa5e99	324633	glibc	Compression program and library
+yajl	2.1.0-2	x86_64	ae6caa2f03e1e9db47f383f718e1ba96744e5698907830923ab67f240599b9b9	42766	glibc	Streaming JSON parser library
+yaml-cpp	0.9.0-1	x86_64	4be0cfbb6fef223f542fd528667135db928e5b75b3e74e1a1a6656ce48604eb7	251091	gcc-libs glibc	Library that reads and writes YAML files
+yq	4.4.5-1	any	6a4992f25ab3f27a5bb3916cd8920ece015b1f9647a6bdd3503cbeebe99bfd0e	22533	python jq python-argcomplete python-yaml python-tomlkit python-xmltodict	yq command line tools
+zeromq	4.3.5-2	x86_64	b3c0d2f3af1b2e97548624d490a51e8122dad0e6dce997f063933c1070253d4f	391979	glibc gcc-libs	Asynchronous messaging library
+zlib	1.4-1	x86_64	76476f1c04e168a7e706cd51f2bbd167befd6a5d5b852f923a2e95cae31bc6c4	92172	glibc	Compression library
+zoxide	0.9.9-1	x86_64	e50d0d6d70b3b9fb554f1cbb67b502fedf682e3c180540e791b149444d3dcc2a	463209	glibc gcc-libs	zoxide command line utility
+zram	1.0-2	x86_64	b98158e2d3a8056ad136c95177a0516b2a5bd4e9d14b2ecd5937769bf50a8baf	1972	bash gawk kmod systemd util-linux	Compressed memory, helps computers with little of it
+zsh	5.9.3-1	x86_64	f161a2e9f9cf14c286fa0272957cd463aab8a8c13dc595396071f433f24760ab	2651497	gdbm glibc libcap ncurses pcre2	Shell with good completion
+zstd	1.6.0-1	x86_64	08cb8f01b0a3490e1672545a041739e312b9f1ea902272c8340a4f858badeadd	510335	glibc zlib xz	Fast compression program and library
+zxing-cpp	3.1.1-1	x86_64	23906369eb60f3249ec9277efaad1f35ab073125d685e9a19babe5ce47111c71	984079	gcc-libs glibc	Reads and writes barcodes

@@ -1,0 +1,70 @@
+name: Publish
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      # The script and the keys always come from main, never from the new files
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: main
+          path: tools
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: ${{ github.sha }}
+          path: new
+      - name: Check signature and checksums
+        id: check
+        run: |
+          set -o pipefail
+          rm -rf new/.git
+          mkdir online
+          read -r _ _ channel arch _ < new/index
+          case $channel-$arch in rolling-x86_64|stable-x86_64) ;; *) echo "unknown target" >&2; exit 1 ;; esac
+          tag=$channel-$arch
+          gh release view "$tag" >/dev/null 2>&1 ||
+            gh release create "$tag" --target main --title "$tag" --notes "Packages for emperor. Do not download them by hand, see the README."
+          gh release view "$tag" --json assets --jq '.assets[] | select(.digest != null) | .name + " " + (.digest | sub("sha256:"; ""))' > online/published
+          # Only a release without an index is new, a failed download is an error
+          gh release view "$tag" --json assets --jq '.assets[].name' > assets
+          if grep -qx index assets; then
+            gh release download "$tag" --pattern index --dir online
+          else
+            : > online/index
+          fi
+          [ "$(sh tools/receive.sh new tools/keys online)" = "$tag" ]
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Upload the packages first and the index last
+        env:
+          TAG: ${{ steps.check.outputs.tag }}
+        run: |
+          cd new
+          while read -r file; do
+            gh release upload "$TAG" "$file"
+          done < ../online/upload
+          gh release upload "$TAG" index.sig index --clobber
+      - name: Remove packages that neither this nor the last index names
+        env:
+          TAG: ${{ steps.check.outputs.tag }}
+        run: |
+          names() { tail -n +2 "$1" | awk -F '\t' '{ print $1 "-" $2 "-" $3 ".emperor.tar.zst" }'; }
+          { names new/index; names online/index; } | sort -u > keep
+          gh release view "$TAG" --json assets --jq '.assets[].name' | grep '\.emperor\.tar\.zst$' | sort > have || true
+          comm -13 keep have | while read -r file; do gh release delete-asset "$TAG" "$file" --yes; done
+      - name: Remove the branch with the new files
+        run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"

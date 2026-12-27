@@ -66,6 +66,6 @@ The workflow checks everything, uploads the packages and puts the new index onli
 
 ## Licenses and sources
 
-Every package keeps the license of its software, see `/usr/share/licenses` on an installed system. The recipe of a package names the address and the checksum of its source. The exact source archives are in the release `sources`. The workflow *Sources* fetches them from the original addresses and compares the checksums. It starts when the file `recipes` names the commits that the published packages were built from, one line for each of the three repositories.
+Every package keeps the license of its software, see `/usr/share/licenses` on an installed system. The recipe of a package names the address and the checksum of its source. The exact source archives are in the releases `sources`, `sources-2` and so on. The workflow *Sources* fetches them from the original addresses and compares the checksums. It starts when the file `recipes` names the commits that the published packages were built from, one line for each of the three repositories.
 
 Packages whose name begins with `firmware-` and `linux-firmware` contain firmware that is not free software. It may be passed on, but not changed.

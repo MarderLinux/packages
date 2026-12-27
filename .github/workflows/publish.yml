@@ -14,7 +14,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
@@ -76,15 +76,27 @@ jobs:
           for list in moves-*; do
             [ -s "$list" ] || continue
             gh release download "$TAG" --dir moving $(sed 's/^/--pattern /' "$list")
-            for number in $(grep -wFf "$list" plan | cut -d ' ' -f 3 | sort -u); do
+            for number in $(awk 'NR == FNR { wanted[$0]; next } $1 == "move" && ($4 in wanted) { print $3 }' "$list" plan | sort -u); do
               (cd moving && gh release upload "$(release "$number")" --clobber $(awk -v n="$number" '$1 == "move" && $3 == n { print $4 }' ../plan | grep -xFf "../$list"))
             done
             while read -r file; do remove 1 "$file"; done < "$list"
             rm -f moving/*
           done
+          # GitHub allows a number of requests in an hour, so a refused upload waits and goes on
+          upload() {
+            tries=0
+            until (cd new && gh release upload "$@" --clobber); do
+              tries=$((tries + 1))
+              [ "$tries" -lt 25 ] || return 1
+              echo "Upload refused, next try in ${PAUSE:-300} seconds"
+              sleep "${PAUSE:-300}"
+            done
+          }
           for number in $(awk '$1 == "upload" { print $2 }' plan | sort -u); do
-            awk -v n="$number" '$1 == "upload" && $2 == n { print $3 }' plan | (cd new && xargs -n 20 gh release upload "$(release "$number")" --clobber)
+            rm -f part-*
+            awk -v n="$number" '$1 == "upload" && $2 == n { print $3 }' plan | split -a 4 -l 20 - part-
+            for part in part-*; do upload "$(release "$number")" $(cat "$part"); done
           done
-          (cd new && gh release upload "$TAG" index.sig index --clobber)
+          upload "$TAG" index.sig index
       - name: Remove the branch with the new files
         run: gh api -X DELETE "repos/$GH_REPO/git/refs/heads/incoming"
